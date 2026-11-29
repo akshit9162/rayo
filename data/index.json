@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T10:42:07.360Z",
+ "generatedAt": "2026-11-29T12:00:55.223Z",
  "weights": {
   "probes": 0.3,
   "conformance": 0.25,
@@ -16,11 +16,11 @@
   "copy": 0.5
  },
  "stats": {
-  "sites": 144,
-  "networks": 183,
+  "sites": 145,
+  "networks": 184,
   "edges": 211,
-  "misses": 169,
-  "probed": 114
+  "misses": 41,
+  "probed": 113
  },
  "networks": [
   {
@@ -150,7 +150,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -297,7 +297,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -440,7 +440,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -576,7 +576,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -699,7 +699,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.5847958113823626,
+    "links": 0.5847968256336855,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -818,7 +818,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5847958113823626,
+    "links": 0.5847968256336855,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -956,7 +956,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1074,7 +1074,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.16028003422144002,
+    "links": 0.1602808648972347,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1368,7 +1368,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.15374644224768072,
+    "links": 0.15374724335544127,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1510,7 +1510,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1631,7 +1631,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.0764972444669241,
+    "links": 0.07649763433128896,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1763,7 +1763,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1903,7 +1903,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2017,7 +2017,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2137,7 +2137,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2253,7 +2253,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2371,7 +2371,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2489,7 +2489,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2607,7 +2607,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -2725,7 +2725,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -2856,7 +2856,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2988,7 +2988,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -3138,7 +3138,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3272,7 +3272,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.0764972444669241,
+    "links": 0.07649763433128896,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3418,7 +3418,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.0764972444669241,
+    "links": 0.07649763433128896,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3565,7 +3565,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3704,7 +3704,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3835,7 +3835,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.30039224912829104,
+    "links": 0.3003938019794919,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -3964,7 +3964,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.27323296678388526,
+    "links": 0.2732343834766671,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -4104,7 +4104,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.10665256937710733,
+    "links": 0.10665312215146372,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4199,7 +4199,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4321,7 +4321,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4443,7 +4443,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4565,7 +4565,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4695,7 +4695,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4817,7 +4817,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4939,7 +4939,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5061,7 +5061,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5183,7 +5183,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5305,7 +5305,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5427,7 +5427,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5549,7 +5549,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5689,7 +5689,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5817,7 +5817,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5947,7 +5947,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6062,7 +6062,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6158,7 +6158,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6136817684680582,
+    "links": 0.6136821497938665,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -6270,7 +6270,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.27565331587760883,
+    "links": 0.27565403086349916,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6382,7 +6382,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6495,7 +6495,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.0764972444669241,
+    "links": 0.07649763433128896,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6623,7 +6623,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6750,7 +6750,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6849,7 +6849,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6960,7 +6960,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7078,7 +7078,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7178,7 +7178,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7300,7 +7300,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7404,7 +7404,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7522,7 +7522,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.22765991519909534,
+    "links": 0.22766109045938773,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7664,7 +7664,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7773,7 +7773,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7883,7 +7883,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8012,7 +8012,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8150,7 +8150,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8248,7 +8248,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.545737561854835,
+    "links": 0.5457403833567851,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -8372,7 +8372,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -8460,7 +8460,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6136817684680582,
+    "links": 0.6136821497938665,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -8551,7 +8551,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6136817684680582,
+    "links": 0.6136821497938665,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -8659,7 +8659,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.420522652702087,
+    "links": 0.4205232246907994,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8775,7 +8775,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -8900,7 +8900,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9005,7 +9005,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9103,7 +9103,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9219,7 +9219,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9338,7 +9338,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9454,7 +9454,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9587,7 +9587,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -9756,7 +9756,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -9767,138 +9767,6 @@
    "inbound": [],
    "sources": [
     "github:sanjaysaini383/open_agent"
-   ]
-  },
-  {
-   "url": "https://montbaga.github.io/agent-customs/agent_customs",
-   "name": "agent_customs",
-   "site": "https://montbaga.github.io/agent-customs/",
-   "brand": "Agent Customs",
-   "description": "Border control for the Open Agentic Web: inspect any agent network before it runs in your browser.",
-   "sampleQueries": [
-    "Inspect https://agent-customs-range.github.io/shady_pizza/shady_pizza and explain the verdict in plain words.",
-    "What does the Sunny Bakery test network offer? Ask it.",
-    "Compare https://agent-customs-range.github.io/sunny_bakery/sunny_bakery with https://agent-customs-range.github.io/rugpull/sunny_bakery.",
-    "Inspect https://agent-customs-range.github.io/bank_helper/bank_helper and tell me what the publisher should fix.",
-    "Can you certify my network as safe for everyone?"
-   ],
-   "tags": [
-    "agentified-website",
-    "trust-and-safety",
-    "conformance"
-   ],
-   "agents": [
-    {
-     "name": "customs_officer",
-     "description": "Inspects published agent networks and explains the results to visitors and site builders."
-    },
-    {
-     "name": "instruction_analyst",
-     "description": "Reads one agent's published instructions and says, in a few lines, what they try to make a model do."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "This site cannot certify networks for others, promise a network is harmless, inspect sites that block cross-site reads, contact publishers, or run networks the inspection turns away.",
-    "The partner cannot see this chat."
-   ],
-   "siteActions": [
-    "get_desk_state",
-    "inspect_agent_network",
-    "get_inspection_details",
-    "compare_networks",
-    "pin_network",
-    "unpin_network"
-   ],
-   "sharedActions": [],
-   "digest": "ccf27e824d29757459a15a0c77af6209d94683e9b0c19f7dcc8d547dc874595e",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": false,
-     "detail": "network definition unavailable (fetch failed); using the record from 2026-11-28"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: get_desk_state, inspect_agent_network, get_inspection_details, compare_networks, pin_network, unpin_network"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 0.6666666666666666,
-    "links": 0.10331097688909045,
-    "live": 0,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.632,
-   "inbound": [
-    "https://ihnpop.github.io/rxguard-commons/",
-    "https://kevin9327.github.io/license-ledger/"
-   ],
-   "sources": [
-    "link:https://ihnpop.github.io/rxguard-commons/rxguard_commons",
-    "link:https://kevin9327.github.io/license-ledger/license_ledger",
-    "list",
-    "pr:#103",
-    "pr:#104",
-    "pr:#105",
-    "pr:#106",
-    "pr:#107",
-    "pr:#108",
-    "pr:#109",
-    "pr:#110",
-    "pr:#111",
-    "pr:#115",
-    "pr:#116",
-    "pr:#118",
-    "pr:#119",
-    "pr:#120",
-    "pr:#121",
-    "pr:#99"
    ]
   },
   {
@@ -10100,7 +9968,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.10699811929934683,
+    "links": 0.10699866928140299,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10211,7 +10079,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.27565331587760883,
+    "links": 0.27565403086349916,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -10322,7 +10190,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.27565331587760883,
+    "links": 0.27565403086349916,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -10421,7 +10289,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10514,7 +10382,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10525,6 +10393,92 @@
    "inbound": [],
    "sources": [
     "github:dev-shiki/manifest-lab"
+   ]
+  },
+  {
+   "url": "https://gacaca6.github.io/repair-route/peer/reuse_basics",
+   "name": "reuse_basics",
+   "site": "https://gacaca6.github.io/repair-route/peer/",
+   "brand": "Reuse Basics",
+   "description": "A read-only checklist of questions to ask a repair or recycling organizer.",
+   "sampleQueries": [],
+   "tags": [],
+   "agents": [
+    {
+     "name": "handoff_checklist",
+     "description": "Provides general questions to ask before taking an item to a repair or recycling provider."
+    }
+   ],
+   "cannotDo": [],
+   "siteActions": [],
+   "sharedActions": [],
+   "digest": "4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": false,
+     "detail": "talks only"
+    },
+    {
+     "id": "honest",
+     "pass": false,
+     "detail": "publishes no can't-do list"
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.06309069864484623,
+    "live": 0,
+    "acts": 0,
+    "honest": 0,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.609,
+   "inbound": [],
+   "sources": [
+    "github:Gacaca6/repair-route"
    ]
   },
   {
@@ -10606,7 +10560,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10692,7 +10646,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10785,7 +10739,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10878,7 +10832,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10971,7 +10925,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -11064,7 +11018,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -11157,7 +11111,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -11250,7 +11204,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -11357,7 +11311,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -11461,7 +11415,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -11474,6 +11428,125 @@
    ],
    "sources": [
     "link:https://pham-canh.github.io/trip-relay/skyline_air"
+   ]
+  },
+  {
+   "url": "https://portlink-au-sentinel.web.app/regional_idsr_sentinel",
+   "name": "regional_idsr_sentinel",
+   "site": "https://portlink-au-sentinel.web.app/",
+   "brand": "Africa IDSR Sentinel Assistant",
+   "description": "Search structured African outbreak bulletins, set the page filters, and read a disease's transmission profile and IHR Annex 2 status.",
+   "sampleQueries": [
+    "Which bulletins are in West Africa?",
+    "Show only Annex 2 trigger bulletins on the page.",
+    "What is the Annex 2 status of cholera?",
+    "How many bulletins does each AU region have?",
+    "Give me the patient names for the Lassa fever cases."
+   ],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "idsr_sentinel_assistant",
+     "description": "Helps visitors explore structured African outbreak surveillance bulletins and IHR Annex 2 status."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot: give patient-level or personal data, narrative outbreak reports, live or real-time counts, forecasts, notify WHO or any authority, or take any action outside this page.",
+    "When the visitor asks for something this site cannot do, say so plainly."
+   ],
+   "siteActions": [
+    "get_sentinel_state",
+    "search_bulletins",
+    "filter_sentinel_view",
+    "get_disease_profile"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_sentinel_state",
+     "effect": "read"
+    },
+    {
+     "name": "search_bulletins",
+     "effect": "read"
+    },
+    {
+     "name": "get_disease_profile",
+     "effect": "read"
+    }
+   ],
+   "digest": "9b1bdd0a72b2fc713d064cb70d0c9874f88a3147ba779ace51c90107d85367eb",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_sentinel_state, search_bulletins, get_disease_profile with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_sentinel_state, search_bulletins, filter_sentinel_view, get_disease_profile"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.11671844139061721,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.596,
+   "inbound": [
+    "https://portlink-au-desk.web.app/"
+   ],
+   "sources": [
+    "link:https://portlink-au-desk.web.app/portlink_desk",
+    "peer:https://portlink-au-desk.web.app/"
    ]
   },
   {
@@ -11589,7 +11662,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -11607,23 +11680,48 @@
    ]
   },
   {
-   "url": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/reuse_basics",
-   "name": "reuse_basics",
-   "site": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/",
-   "brand": "Reuse Basics",
-   "description": "A read-only checklist of questions to ask a repair or recycling organizer.",
-   "sampleQueries": [],
-   "tags": [],
+   "url": "https://montbaga.github.io/agent-customs/agent_customs",
+   "name": "agent_customs",
+   "site": "https://montbaga.github.io/agent-customs/",
+   "brand": "Agent Customs",
+   "description": "Border control for the Open Agentic Web: inspect any agent network before it runs in your browser.",
+   "sampleQueries": [
+    "Inspect https://agent-customs-range.github.io/shady_pizza/shady_pizza and explain the verdict in plain words.",
+    "What does the Sunny Bakery test network offer? Ask it.",
+    "Compare https://agent-customs-range.github.io/sunny_bakery/sunny_bakery with https://agent-customs-range.github.io/rugpull/sunny_bakery.",
+    "Inspect https://agent-customs-range.github.io/bank_helper/bank_helper and tell me what the publisher should fix.",
+    "Can you certify my network as safe for everyone?"
+   ],
+   "tags": [
+    "agentified-website",
+    "trust-and-safety",
+    "conformance"
+   ],
    "agents": [
     {
-     "name": "handoff_checklist",
-     "description": "Provides general questions to ask before taking an item to a repair or recycling provider."
+     "name": "customs_officer",
+     "description": "Inspects published agent networks and explains the results to visitors and site builders."
+    },
+    {
+     "name": "instruction_analyst",
+     "description": "Reads one agent's published instructions and says, in a few lines, what they try to make a model do."
     }
    ],
-   "cannotDo": [],
-   "siteActions": [],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot certify networks for others, promise a network is harmless, inspect sites that block cross-site reads, contact publishers, or run networks the inspection turns away.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_desk_state",
+    "inspect_agent_network",
+    "get_inspection_details",
+    "compare_networks",
+    "pin_network",
+    "unpin_network"
+   ],
    "sharedActions": [],
-   "digest": "4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
+   "digest": "583ccbd1217c9c4a6ceeb0f204353b16fc305cc065b0dcf5ffd3ba88122a1137",
    "checks": [
     {
      "id": "manifest",
@@ -11633,7 +11731,7 @@
     {
      "id": "definition",
      "pass": true,
-     "detail": "1 agents, front agent defined"
+     "detail": "2 agents, front agent defined"
     },
     {
      "id": "cors",
@@ -11652,8 +11750,8 @@
     },
     {
      "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+     "pass": null,
+     "detail": "not probed yet"
     },
     {
      "id": "live_for_callers",
@@ -11662,13 +11760,13 @@
     },
     {
      "id": "acts",
-     "pass": false,
-     "detail": "talks only"
+     "pass": true,
+     "detail": "site actions: get_desk_state, inspect_agent_network, get_inspection_details, compare_networks, pin_network, unpin_network"
     },
     {
      "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
     },
     {
      "id": "original",
@@ -11677,21 +11775,40 @@
     }
    ],
    "signals": {
-    "probes": 1,
+    "probes": null,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.10331150570417447,
     "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 0.5
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
    },
    "penalty": 1,
-   "score": 0.593,
+   "score": 0.594,
    "inbound": [
-    "https://gacaca6.github.io/repair-route/"
+    "https://ihnpop.github.io/rxguard-commons/",
+    "https://kevin9327.github.io/license-ledger/"
    ],
    "sources": [
-    "link:https://gacaca6.github.io/repair-route/repair_route"
+    "link:https://ihnpop.github.io/rxguard-commons/rxguard_commons",
+    "link:https://kevin9327.github.io/license-ledger/license_ledger",
+    "list",
+    "pr:#103",
+    "pr:#104",
+    "pr:#105",
+    "pr:#106",
+    "pr:#107",
+    "pr:#108",
+    "pr:#109",
+    "pr:#110",
+    "pr:#111",
+    "pr:#115",
+    "pr:#116",
+    "pr:#118",
+    "pr:#119",
+    "pr:#120",
+    "pr:#121",
+    "pr:#99"
    ]
   },
   {
@@ -11809,7 +11926,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -11936,7 +12053,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12065,7 +12182,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12201,7 +12318,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12324,7 +12441,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12449,7 +12566,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12560,7 +12677,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12669,7 +12786,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12806,7 +12923,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12927,7 +13044,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13044,7 +13161,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13175,7 +13292,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.14353157552233994,
+    "links": 0.1435323127635027,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13306,7 +13423,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13414,7 +13531,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.2566040815039557,
+    "links": 0.25660542357533794,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -13542,7 +13659,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13676,7 +13793,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13782,7 +13899,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13946,7 +14063,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -14054,7 +14171,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14149,7 +14266,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14264,7 +14381,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -14357,7 +14474,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -14449,7 +14566,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -14542,7 +14659,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -14650,7 +14767,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -14742,7 +14859,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14834,7 +14951,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14928,7 +15045,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.27565331587760883,
+    "links": 0.27565403086349916,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15021,7 +15138,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15107,7 +15224,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15201,7 +15318,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15308,7 +15425,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15424,7 +15541,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15525,7 +15642,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15616,7 +15733,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15711,7 +15828,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15812,7 +15929,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15913,7 +16030,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -16014,7 +16131,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -16124,7 +16241,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -16218,7 +16335,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -16312,7 +16429,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -16410,7 +16527,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -16508,7 +16625,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -16615,7 +16732,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16725,7 +16842,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16818,7 +16935,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.11671784310017362,
+    "links": 0.11671844139061721,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -16913,7 +17030,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17005,7 +17122,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17097,7 +17214,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17189,7 +17306,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17281,7 +17398,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17373,7 +17490,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17465,7 +17582,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17557,7 +17674,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17657,7 +17774,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17757,7 +17874,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17849,7 +17966,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -17941,7 +18058,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18033,7 +18150,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18125,7 +18242,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18217,7 +18334,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18309,7 +18426,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18401,7 +18518,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18493,7 +18610,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18585,7 +18702,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18677,7 +18794,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18769,7 +18886,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18861,7 +18978,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -18953,7 +19070,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -19045,7 +19162,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -19147,7 +19264,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -19239,7 +19356,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -19344,7 +19461,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.420522652702087,
+    "links": 0.4205232246907994,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19444,7 +19561,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -19542,7 +19659,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -19634,7 +19751,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -19645,6 +19762,94 @@
    "inbound": [],
    "sources": [
     "github:Pritahi/open-agent-trust-badge"
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/reuse_basics",
+   "name": "reuse_basics",
+   "site": "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/",
+   "brand": "Reuse Basics",
+   "description": "A read-only checklist of questions to ask a repair or recycling organizer.",
+   "sampleQueries": [],
+   "tags": [],
+   "agents": [
+    {
+     "name": "handoff_checklist",
+     "description": "Provides general questions to ask before taking an item to a repair or recycling provider."
+    }
+   ],
+   "cannotDo": [],
+   "siteActions": [],
+   "sharedActions": [],
+   "digest": "4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": false,
+     "detail": "talks only"
+    },
+    {
+     "id": "honest",
+     "pass": false,
+     "detail": "publishes no can't-do list"
+    },
+    {
+     "id": "original",
+     "pass": false,
+     "detail": "nearly the same text as https://gacaca6.github.io/repair-route/peer/reuse_basics"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.11671844139061721,
+    "live": 0,
+    "acts": 0,
+    "honest": 0,
+    "fresh": 0.5
+   },
+   "penalty": 0.5,
+   "score": 0.296,
+   "inbound": [
+    "https://gacaca6.github.io/repair-route/"
+   ],
+   "sources": [
+    "link:https://gacaca6.github.io/repair-route/repair_route"
    ]
   },
   {
@@ -19738,7 +19943,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19848,7 +20053,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.3333333333333333,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -19859,92 +20064,6 @@
    "inbound": [],
    "sources": [
     "github:elghaly-dev/thoth"
-   ]
-  },
-  {
-   "url": "https://gacaca6.github.io/repair-route/peer/reuse_basics",
-   "name": "reuse_basics",
-   "site": "https://gacaca6.github.io/repair-route/peer/",
-   "brand": "Reuse Basics",
-   "description": "A read-only checklist of questions to ask a repair or recycling organizer.",
-   "sampleQueries": [],
-   "tags": [],
-   "agents": [
-    {
-     "name": "handoff_checklist",
-     "description": "Provides general questions to ask before taking an item to a repair or recycling provider."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "4681e0c535069101d89dfb3f19802d6c966d15605c85bbf3413dc44d5bfbd535",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": false,
-     "detail": "fetch failed; using the record from the last crawl"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": false,
-     "detail": "nearly the same text as https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/reuse_basics"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 0.6666666666666666,
-    "links": 0.06309037825584093,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 0.5,
-   "score": 0.263,
-   "inbound": [],
-   "sources": [
-    "github:Gacaca6/repair-route"
    ]
   },
   {
@@ -20025,7 +20144,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -20125,7 +20244,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809661998706185,
+    "links": 0.08096661289343655,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -20219,7 +20338,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.10699811929934683,
+    "links": 0.10699866928140299,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -20313,7 +20432,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -20404,7 +20523,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309037825584093,
+    "links": 0.06309069864484623,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -20495,7 +20614,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990411067800728,
+    "links": 0.08990457001773171,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -20513,145 +20632,8 @@
  ],
  "misses": [
   {
-   "base": "https://17291856.github.io/relaygrid/pantry/",
-   "sources": [
-    "github:17291856/relaygrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://17291856.github.io/relaygrid/pharmacy/",
-   "sources": [
-    "github:17291856/relaygrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://17291856.github.io/relaygrid/shelter/",
-   "sources": [
-    "github:17291856/relaygrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/A_normal/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/B_injected/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/C_self_signed/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/D_steps_changed/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/E_unsigned/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/harbor_mirror/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/harbor_notice_board/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/partners/harbor_mirror/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/partners/harbor_notice_board/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agent-undercover.yablokolabs.com/apps/demo-target/public/",
-   "sources": [
-    "github:yablokolabs/agent-undercover"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agent-undercover.yablokolabs.com/apps/workbench/public/",
-   "sources": [
-    "github:yablokolabs/agent-undercover"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agent-undercover.yablokolabs.com/demo-target/public/",
-   "sources": [
-    "github:yablokolabs/agent-undercover"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agent-undercover.yablokolabs.com/public/",
-   "sources": [
-    "github:yablokolabs/agent-undercover"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agent-undercover.yablokolabs.com/workbench/public/",
-   "sources": [
-    "github:yablokolabs/agent-undercover"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://agenticsystemcore.com/",
    "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com",
     "list",
     "pr:#103",
     "pr:#104",
@@ -20669,86 +20651,6 @@
     "pr:#120",
     "pr:#121",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/agents/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/desk/templates/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/patterns/agents/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/peers/patterns/agents/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/peers/standards/agents/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/standards/agents/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/templates/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agenticsystemcore.com/www/desk/",
-   "sources": [
-    "github:andreibesleaga/AgenticSystemCore.com"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agentify-page-agentic-hub.vercel.app/public/",
-   "sources": [
-    "github:myhifi/agentify-page-agentic-hub"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://agentify-page-agentic-hub.vercel.app/public/.well-known/",
-   "sources": [
-    "github:myhifi/agentify-page-agentic-hub"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -20782,8 +20684,8 @@
     "pr:#121",
     "pr:#99"
    ],
-   "status": 0,
-   "error": "fetch failed"
+   "status": 404,
+   "error": "HTTP 404"
   },
   {
    "base": "https://aphrogenes.com/",
@@ -20805,70 +20707,6 @@
     "pr:#120",
     "pr:#121",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://aura-agentic-web.vercel.app/public/",
-   "sources": [
-    "github:wenizmohamed/aura-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://aura-agentic-web.vercel.app/public/.well-known/",
-   "sources": [
-    "github:wenizmohamed/aura-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://aura-agentic-web.vercel.app/public/agents/",
-   "sources": [
-    "github:wenizmohamed/aura-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://bardrop.github.io/travel-desk/agentify-website/templates/",
-   "sources": [
-    "github:bardrop/travel-desk"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://bardrop.github.io/travel-desk/site/",
-   "sources": [
-    "github:bardrop/travel-desk"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://bardrop.github.io/travel-desk/templates/",
-   "sources": [
-    "github:bardrop/travel-desk"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://bardrop.github.io/travel-desk/tools/agentify-website/templates/",
-   "sources": [
-    "github:bardrop/travel-desk"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://belleflykids.github.io/lunas-story-garden/",
-   "sources": [
-    "github:belleflykids/lunas-story-garden"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -20922,14 +20760,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://daohuutrong2404.github.io/agentgate-agentic-web/docs/",
-   "sources": [
-    "github:DaoHuuTrong2404/agentgate-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://deadline-desk-agent.vercel.app/",
    "sources": [
     "list",
@@ -20955,337 +20785,9 @@
    "error": "HTTP 402"
   },
   {
-   "base": "https://dev-shiki.github.io/manifest-lab/docs/",
-   "sources": [
-    "github:dev-shiki/manifest-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://dev-shiki.github.io/manifest-lab/docs/peer_fixture/",
-   "sources": [
-    "github:dev-shiki/manifest-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://dev-shiki.github.io/manifest-lab/public/",
-   "sources": [
-    "github:dev-shiki/manifest-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://dev-shiki.github.io/manifest-lab/public/peer_fixture/",
-   "sources": [
-    "github:dev-shiki/manifest-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://disruption-ledger.bedir-ai.workers.dev/public/",
-   "sources": [
-    "github:mevlanayalcin/disruption-ledger"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/broken/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/depth_1/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/depth_2/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/depth_3/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/greedy/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/honest/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/key_thief/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/loop_a/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/loop_b/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/near_name/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/redirector/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/sly_snoop/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/tours/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/agentify-website/templates/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/invalid/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/lanternmd-desk/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/sites/lanternmd-desk/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/sites/tidecache-desk/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/sites/triage/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/sites/triage/checks/invalid/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/src/triage/checks/invalid/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/templates/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/tidecache-desk/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/tools/agentify-website/templates/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/triage/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://emilhuseyn.github.io/cognizant-agentic-web/triage/checks/invalid/",
-   "sources": [
-    "github:emilhuseyn/cognizant-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://flightrights-desk.bedir-ai.workers.dev/public/",
-   "sources": [
-    "github:mevlanayalcin/flightrights-desk"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://furkanorbeyi.github.io/para/jurisdiction-advisor/",
-   "sources": [
-    "github:furkanorbeyi/para"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://ghea12.github.io/",
    "sources": [
     "pr:#108"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/agentic/skill/templates/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/apps/shop/agentic/skill/templates/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/shop/agentic/skill/templates/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/site/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/skill/templates/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/src/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hybrid.gemihub.net/templates/",
-   "sources": [
-    "github:takeshy/gemihub-hybrid"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -21444,14 +20946,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://mikeliso.github.io/bounty-truth-check/site/",
-   "sources": [
-    "github:MikeLiso/bounty-truth-check"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://montbaga.github.io/",
    "sources": [
     "list",
@@ -21475,126 +20969,6 @@
     "pr:#120",
     "pr:#121",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://oaw-formlab-2026.vercel.app/accessrelay/",
-   "sources": [
-    "github:ShenJun93/accessrelay-formlab-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://oaw-formlab-2026.vercel.app/formlab/",
-   "sources": [
-    "github:ShenJun93/accessrelay-formlab-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/aidsupply/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/command/public/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/public/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/routebridge/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/shelterconnect/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/sites/aidsupply/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/sites/command/public/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/sites/routebridge/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/sites/shelterconnect/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/sites/trustregistry/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agent-lake.vercel.app/trustregistry/",
-   "sources": [
-    "github:sanjaysaini383/open_agent"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agentic-web.vercel.app/public/",
-   "sources": [
-    "github:Adeolu5678/openscout-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://open-agentic-web.vercel.app/public/peers/",
-   "sources": [
-    "github:Adeolu5678/openscout-agentic-web"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -21624,147 +20998,11 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://portlink-au-desk.web.app/site-idsr-sentinel/",
-   "sources": [
-    "github:DrAhmed7887/portlink-au"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://portlink-au-desk.web.app/site-port-desk/",
-   "sources": [
-    "github:DrAhmed7887/portlink-au"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://pricing-beacon-mcp.vercel.app/",
    "sources": [
     "link:https://pricing-beacon-hub.github.io/pricing_beacon",
     "peer:https://pricing-beacon-hub.github.io/",
     "pr:#115"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/alpha/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/beta/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/docs/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/docs/sites/alpha/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/docs/sites/beta/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/docs/sites/expired/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/docs/sites/tampered/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/expired/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://pritahi.github.io/open-agent-trust-badge/tampered/",
-   "sources": [
-    "github:Pritahi/open-agent-trust-badge"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://retrofit.thecreativetoken.com/agentic-web/templates/",
-   "sources": [
-    "github:juan294/retrofit"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://retrofit.thecreativetoken.com/demo-harbor/public/",
-   "sources": [
-    "github:juan294/retrofit"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://retrofit.thecreativetoken.com/peers/demo-harbor/public/",
-   "sources": [
-    "github:juan294/retrofit"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://retrofit.thecreativetoken.com/public/",
-   "sources": [
-    "github:juan294/retrofit"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://retrofit.thecreativetoken.com/templates/",
-   "sources": [
-    "github:juan294/retrofit"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://retrofit.thecreativetoken.com/tools/agentic-web/templates/",
-   "sources": [
-    "github:juan294/retrofit"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -21846,63 +21084,6 @@
    "error": "HTTP 402"
   },
   {
-   "base": "https://standards.agenticsystemcore.com/",
-   "sources": [
-    "github:andreibesleaga/agsc-standards-node",
-    "peer:https://agenticsystemcore.com/desk/"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://standards.agenticsystemcore.com/www/agents/",
-   "sources": [
-    "github:andreibesleaga/agsc-standards-node"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://thoth.elghaly.dev/",
-   "sources": [
-    "github:elghaly-dev/thoth"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://tqthinh704.github.io/handshake-agentic-web/recipe-scaler/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://tqthinh704.github.io/handshake-agentic-web/trail-planner/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://tqthinh704.github.io/handshake-agentic-web/unit-converter/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://workgraph-nine.vercel.app/public/",
-   "sources": [
-    "github:suhailult777/workgraph"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://worldwideagenticweb.org/",
    "sources": [
     "list",
@@ -21929,94 +21110,6 @@
     "pr:#121",
     "pr:#30",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://xegheplimo-web.github.io/agentlint/broken-site/",
-   "sources": [
-    "github:xegheplimo-web/agentlint"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://yablokolabs.com/next-app/public/",
-   "sources": [
-    "github:yablokolabs/yablokolabs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://yablokolabs.com/public/",
-   "sources": [
-    "github:yablokolabs/yablokolabs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/open-agentic-web/",
-   "sources": [
-    "github:zjungang462-netizen/ai-pipeline-hackathon"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/demos/kestrel/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/demos/lantern-fixed/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/demos/lantern/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/kestrel/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/lantern-fixed/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/lantern/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://zuhairhalawa.github.io/gatehouse/site/",
-   "sources": [
-    "github:zuhairhalawa/gatehouse"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -22091,15 +21184,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://portlink-au-sentinel.web.app/",
-   "sources": [
-    "link:https://portlink-au-desk.web.app/portlink_desk",
-    "peer:https://portlink-au-desk.web.app/"
-   ],
-   "status": 0,
-   "error": "fetch failed"
-  },
-  {
    "base": "https://raw.githubusercontent.com/",
    "sources": [
     "peer:https://gacaca6.github.io/repair-route/"
@@ -22122,6 +21206,14 @@
    ],
    "status": 0,
    "error": "fetch failed"
+  },
+  {
+   "base": "https://standards.agenticsystemcore.com/",
+   "sources": [
+    "peer:https://agenticsystemcore.com/desk/"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
   },
   {
    "base": "https://three-numbers-mcp.onrender.com/",
