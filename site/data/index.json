@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:13:00.154Z",
+ "generatedAt": "2026-12-08T14:32:02.654Z",
  "weights": {
   "probes": 0.3,
   "conformance": 0.25,
@@ -16,10 +16,10 @@
   "copy": 0.5
  },
  "stats": {
-  "sites": 243,
-  "networks": 285,
-  "edges": 405,
-  "misses": 74,
+  "sites": 247,
+  "networks": 289,
+  "edges": 411,
+  "misses": 75,
   "probed": 112
  },
  "networks": [
@@ -141,7 +141,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -159,11 +159,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -294,7 +292,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -310,11 +308,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -432,7 +428,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -448,11 +444,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -563,7 +557,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -579,11 +573,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -681,7 +673,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.5848030827763511,
+    "links": 0.5848042211672414,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -702,11 +694,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -795,7 +785,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5848030827763511,
+    "links": 0.5848042211672414,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -816,11 +806,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -928,7 +916,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1046,7 +1034,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1602874417950009,
+    "links": 0.1602895758973849,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1066,11 +1054,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -1335,7 +1321,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.1537535430211805,
+    "links": 0.15375559510134995,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1353,11 +1339,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -1472,7 +1456,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1593,7 +1577,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.0992528768988945,
+    "links": 0.09925418967614286,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1614,11 +1598,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -1723,7 +1705,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1739,11 +1721,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -1858,7 +1838,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1972,7 +1952,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2092,7 +2072,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2208,7 +2188,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2326,7 +2306,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2444,7 +2424,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2562,7 +2542,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -2680,7 +2660,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -2811,7 +2791,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2828,11 +2808,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -2938,7 +2916,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2954,11 +2932,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -3083,7 +3059,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12086743296933057,
+    "links": 0.12086903446418168,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3097,14 +3073,142 @@
    "sources": [
     "github:mevlanayalcin/disruption-ledger",
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
+   ]
+  },
+  {
+   "url": "https://agent-atlas-phi.vercel.app/agent_atlas",
+   "name": "agent_atlas",
+   "site": "https://agent-atlas-phi.vercel.app/",
+   "brand": "Agent Atlas",
+   "description": "Ask Atlas to find agentic websites by what they do, or to check a site before you link to it. Add your AI provider key in the settings to start.",
+   "sampleQueries": [
+    "Is there an agentic website that books boat tours? Is it safe to link to?",
+    "Check https://example.com/my_network against the spec and tell me what to fix.",
+    "Which sites in the directory are fully conformant?",
+    "Compare the two sites that sell food and tell me which one I could call from my own site.",
+    "Book me a table at a restaurant."
+   ],
+   "tags": [
+    "directory",
+    "registry",
+    "conformance",
+    "trust",
+    "infrastructure",
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "atlas_guide",
+     "description": "Finds open agentic websites by what they do and checks a site's conformance with the Worldwide Agentic Web spec and its trust signals before you link to it."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "Atlas cannot book, buy, order or contact anyone for the visitor, and it cannot change or fix another site.",
+    "It does not run other sites' agents."
+   ],
+   "siteActions": [
+    "get_page_state",
+    "show_report",
+    "filter_directory"
+   ],
+   "sharedActions": [],
+   "digest": "5edbbc5eb5fc00b45cfcc0e516cb80cf5dad5decea05c0b652ee99fcc34e002a",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_page_state, show_report, filter_directory"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.43850728520884547,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.766,
+   "inbound": [
+    "https://aphrogenes.com/holovessel/",
+    "https://cocvn157.github.io/meshweave-studio/",
+    "https://cocvn157.github.io/scopegate-studio/",
+    "https://ihnpop.github.io/rxguard-commons/",
+    "https://joyy28879-netizen.github.io/indie-arcade-agentic/",
+    "https://kietvt3195.github.io/agentic-fab/",
+    "https://m1vj.github.io/agentic-proof-web/",
+    "https://open-agentic-web.vercel.app/",
+    "https://trial-readout.pages.dev/",
+    "https://webinstudio-plugins.github.io/recalldesk/",
+    "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/",
+    "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/"
+   ],
+   "sources": [
+    "list",
+    "pr:#107",
+    "pr:#116",
+    "pr:#128",
+    "pr:#137",
+    "pr:#149",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167",
+    "pr:#99"
    ]
   },
   {
@@ -3225,7 +3329,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08454526998245064,
+    "links": 0.08454638677465955,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3245,11 +3349,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -3367,7 +3469,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.07381928040802749,
+    "links": 0.07382025427192035,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3386,11 +3488,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -3509,7 +3609,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3525,11 +3625,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -3643,7 +3741,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3659,141 +3757,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
-    "pr:#99"
-   ]
-  },
-  {
-   "url": "https://agent-atlas-phi.vercel.app/agent_atlas",
-   "name": "agent_atlas",
-   "site": "https://agent-atlas-phi.vercel.app/",
-   "brand": "Agent Atlas",
-   "description": "Ask Atlas to find agentic websites by what they do, or to check a site before you link to it. Add your AI provider key in the settings to start.",
-   "sampleQueries": [
-    "Is there an agentic website that books boat tours? Is it safe to link to?",
-    "Check https://example.com/my_network against the spec and tell me what to fix.",
-    "Which sites in the directory are fully conformant?",
-    "Compare the two sites that sell food and tell me which one I could call from my own site.",
-    "Book me a table at a restaurant."
-   ],
-   "tags": [
-    "directory",
-    "registry",
-    "conformance",
-    "trust",
-    "infrastructure",
-    "agentified-website"
-   ],
-   "agents": [
-    {
-     "name": "atlas_guide",
-     "description": "Finds open agentic websites by what they do and checks a site's conformance with the Worldwide Agentic Web spec and its trust signals before you link to it."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "Atlas cannot book, buy, order or contact anyone for the visitor, and it cannot change or fix another site.",
-    "It does not run other sites' agents."
-   ],
-   "siteActions": [
-    "get_page_state",
-    "show_report",
-    "filter_directory"
-   ],
-   "sharedActions": [],
-   "digest": "5edbbc5eb5fc00b45cfcc0e516cb80cf5dad5decea05c0b652ee99fcc34e002a",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: get_page_state, show_report, filter_directory"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.36443950331716635,
-    "live": 0,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.755,
-   "inbound": [
-    "https://aphrogenes.com/holovessel/",
-    "https://cocvn157.github.io/meshweave-studio/",
-    "https://cocvn157.github.io/scopegate-studio/",
-    "https://ihnpop.github.io/rxguard-commons/",
-    "https://joyy28879-netizen.github.io/indie-arcade-agentic/",
-    "https://kietvt3195.github.io/agentic-fab/",
-    "https://open-agentic-web.vercel.app/",
-    "https://trial-readout.pages.dev/",
-    "https://webinstudio-plugins.github.io/recalldesk/",
-    "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/",
-    "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/"
-   ],
-   "sources": [
-    "list",
-    "pr:#107",
-    "pr:#116",
-    "pr:#128",
-    "pr:#137",
-    "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -3899,7 +3865,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.3316902870306593,
+    "links": 0.33169470095412934,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -3923,12 +3889,136 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
+   ]
+  },
+  {
+   "url": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "name": "additive_atlas",
+   "site": "https://taffy92.github.io/additive-atlas/",
+   "brand": "AdditiveAtlas Regulatory Oracle",
+   "description": "SHA-256 pinned food additive regulatory oracle comparing EU/EFSA, U.S./FDA, California AB 418/Prop 65, and WHO/JECFA statuses across 28 regulated additives.",
+   "sampleQueries": [
+    "Compare EU/EFSA, U.S. FDA, and California regulatory status for Titanium Dioxide (E171) and Potassium Bromate (E924).",
+    "Which high-risk food additives are banned or restricted in the EU/California but still federally permitted in the U.S.?",
+    "Screen these ingredients for regulated additives: Sugar, bleached flour, azodicarbonamide, Red 40, BHA, sodium nitrite.",
+    "Look up barcode 3017620422003 for household allergens and FDA recalls by asking PantryGuard Desk.",
+    "Can you certify my commercial food label for FDA legal compliance?"
+   ],
+   "tags": [
+    "agentified-website",
+    "food-safety",
+    "regulatory-oracle",
+    "sha256-pinned"
+   ],
+   "agents": [
+    {
+     "name": "additive_atlas_oracle",
+     "description": "Independent food additive regulatory and toxicology oracle comparing EU/EFSA, U.S./FDA, California AB 418/Prop 65, and WHO/JECFA statuses."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "What this site cannot do: AdditiveAtlas cannot provide legal compliance certification, medical advice, or live product barcode/recall lookups on its own (for barcodes or FDA recalls, ask pantryguard_desk_pantryguard_desk after consent).",
+    "When the visitor asks for something this site cannot do, say so plainly and point them to official EFSA/FDA sources or the partner link from website_get_atlas_registry.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_atlas_registry",
+    "lookup_additive",
+    "compare_jurisdictions",
+    "screen_ingredient_additives"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_atlas_registry",
+     "effect": "read"
+    },
+    {
+     "name": "lookup_additive",
+     "effect": "read"
+    },
+    {
+     "name": "compare_jurisdictions",
+     "effect": "read"
+    },
+    {
+     "name": "screen_ingredient_additives",
+     "effect": "read"
+    }
+   ],
+   "digest": "9a9760b68ca9bb995c2e0a346b5371e2c3764d96fe04bc5be9596f0829ae2002",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares get_atlas_registry, lookup_additive, compare_jurisdictions, screen_ingredient_additives with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_atlas_registry, lookup_additive, compare_jurisdictions, screen_ingredient_additives"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.14076171855804517,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.744,
+   "inbound": [
+    "https://taffy92.github.io/pantryguard-desk/"
+   ],
+   "sources": [
+    "pr:#167"
    ]
   },
   {
@@ -4034,7 +4124,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.10665749392288514,
+    "links": 0.1066589133836889,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4129,7 +4219,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4251,7 +4341,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4373,7 +4463,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4495,7 +4585,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4625,7 +4715,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4747,7 +4837,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4869,7 +4959,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4991,7 +5081,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5113,7 +5203,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5235,7 +5325,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5357,7 +5447,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5479,7 +5569,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5520,6 +5610,239 @@
     "peer:https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy/",
     "peer:https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/",
     "peer:https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b/"
+   ]
+  },
+  {
+   "url": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard",
+   "name": "agenticweb_rulecard",
+   "site": "https://rulecard-agenticweb.vercel.app/",
+   "brand": "Open Agentic Web Challenge · Unofficial Rulecard",
+   "description": "Unofficial Rulecard for the Open Agentic Web Challenge, made by entrant zzunkie: answers about eligibility, deadlines and what to submit, quoting the organizer's public documents.",
+   "sampleQueries": [
+    "Can I narrate my demo video with a text-to-speech voice?",
+    "Can I put the demo video on Vimeo?",
+    "How long does my site have to stay online?"
+   ],
+   "tags": [
+    "rulecard",
+    "hackathon"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the organizer's documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "1820eaa100575eebd085e79dba3f6209217662ad40ff3f37b2d4475a5f12d50f",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.07650178739760514,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.731,
+   "inbound": [
+    "https://rulecard-desk.vercel.app/"
+   ],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk"
+   ]
+  },
+  {
+   "url": "https://rulecard-harborline.vercel.app/harborline_rulecard",
+   "name": "harborline_rulecard",
+   "site": "https://rulecard-harborline.vercel.app/",
+   "brand": "Harborline Climate Hack · Rulecard",
+   "description": "Rulecard for the Harborline Climate Hack: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
+   "sampleQueries": [
+    "Can a solo entrant who lives in South Korea enter?",
+    "When exactly is the submission deadline?",
+    "Do I have to narrate the demo video myself?"
+   ],
+   "tags": [
+    "rulecard",
+    "hackathon"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the official documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "5fb18495a50219b7aeccdafcf9a5f09f5f775e7a3aa80eada4081a9ab168a576",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.07650178739760514,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.731,
+   "inbound": [
+    "https://rulecard-desk.vercel.app/"
+   ],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk",
+    "peer:https://rulecard-desk.vercel.app/"
    ]
   },
   {
@@ -5619,7 +5942,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5630,14 +5953,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -5755,7 +6077,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5766,14 +6088,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -5893,7 +6214,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6008,7 +6329,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6118,7 +6439,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6130,14 +6451,13 @@
    "sources": [
     "github:shineyrbl-byte/second-helping",
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -6265,7 +6585,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6276,10 +6596,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -6394,7 +6714,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6405,10 +6725,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -6507,7 +6827,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.34651393182448126,
+    "links": 0.3465150615077176,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6605,7 +6925,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6136846781742729,
+    "links": 0.6136852408389779,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -6718,7 +7038,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.09437742709233853,
+    "links": 0.09437867490217049,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6739,11 +7059,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -6844,7 +7162,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6965,7 +7283,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.253122254449379,
+    "links": 0.2531256196380995,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6996,11 +7314,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -7100,7 +7416,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7227,7 +7543,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7326,7 +7642,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7437,7 +7753,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7555,7 +7871,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7655,7 +7971,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7777,7 +8093,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7881,7 +8197,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7995,7 +8311,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8104,7 +8420,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8214,7 +8530,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8334,7 +8650,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12159868851227605,
+    "links": 0.12160029905684952,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8350,10 +8666,10 @@
     "link:https://agents.banksyai.com/agent_hub",
     "link:https://foxapis.com/agentic-caller/invoice_desk",
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -8454,7 +8770,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08476878486595255,
+    "links": 0.08476990527327563,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8466,8 +8782,7 @@
     "https://soi-light-table.pages.dev/"
    ],
    "sources": [
-    "link:https://soi-light-table.pages.dev/soi",
-    "peer:https://soi-light-table.pages.dev/"
+    "link:https://soi-light-table.pages.dev/soi"
    ]
   },
   {
@@ -8564,7 +8879,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08137622760818926,
+    "links": 0.08137730217157751,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8580,12 +8895,11 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -8693,7 +9007,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8705,8 +9019,7 @@
     "https://one-notice.sweet-mode-34ca.workers.dev/"
    ],
    "sources": [
-    "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
-    "peer:https://one-notice.sweet-mode-34ca.workers.dev/"
+    "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice"
    ]
   },
   {
@@ -8814,7 +9127,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8826,8 +9139,7 @@
     "https://one-notice.sweet-mode-34ca.workers.dev/"
    ],
    "sources": [
-    "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
-    "peer:https://one-notice.sweet-mode-34ca.workers.dev/"
+    "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice"
    ]
   },
   {
@@ -8935,7 +9247,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8947,8 +9259,7 @@
     "https://one-notice.sweet-mode-34ca.workers.dev/"
    ],
    "sources": [
-    "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
-    "peer:https://one-notice.sweet-mode-34ca.workers.dev/"
+    "link:https://one-notice.sweet-mode-34ca.workers.dev/one_notice"
    ]
   },
   {
@@ -9051,7 +9362,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -9064,12 +9375,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -9172,7 +9482,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -9185,12 +9495,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -9299,7 +9608,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9312,11 +9621,10 @@
    ],
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -9435,7 +9743,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06796874064016031,
+    "links": 0.06796963654315351,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9451,14 +9759,13 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -9585,7 +9892,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9596,14 +9903,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -9691,7 +9997,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457628216826461,
+    "links": 0.5457700843924452,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -9815,7 +10121,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -9940,7 +10246,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10028,7 +10334,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6136846781742729,
+    "links": 0.6136852408389779,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10119,7 +10425,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6136846781742729,
+    "links": 0.6136852408389779,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10227,7 +10533,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4205270172614094,
+    "links": 0.42052786125846675,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -10358,7 +10664,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10488,7 +10794,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10618,7 +10924,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10738,7 +11044,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10853,7 +11159,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -10869,11 +11175,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -10973,7 +11277,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11078,7 +11382,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11176,7 +11480,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11292,7 +11596,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11308,11 +11612,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -11406,7 +11708,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11422,11 +11724,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -11517,7 +11817,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11650,7 +11950,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -11661,14 +11961,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -11827,7 +12126,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -11947,7 +12246,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -11958,11 +12257,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -12061,7 +12359,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.3799322455954136,
+    "links": 0.37993721066653613,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12076,9 +12374,7 @@
    ],
    "sources": [
     "link:https://oc-delft-node.github.io/delft_networks",
-    "link:https://opportunity-compass.github.io/opportunity_compass",
-    "peer:https://oc-delft-node.github.io/",
-    "peer:https://opportunity-compass.github.io/"
+    "peer:https://oc-delft-node.github.io/"
    ]
   },
   {
@@ -12178,7 +12474,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.45302099239121,
+    "links": 0.45302183757567455,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12191,7 +12487,11 @@
     "https://agents.banksyai.com/"
    ],
    "sources": [
-    "pr:#162"
+    "list",
+    "pr:#116",
+    "pr:#162",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -12294,7 +12594,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.45302099239121,
+    "links": 0.45302183757567455,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12308,8 +12608,11 @@
    ],
    "sources": [
     "link:https://agent.28usc1782.com/get_my_discovery",
+    "list",
     "peer:https://agent.28usc1782.com/",
-    "pr:#162"
+    "pr:#116",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -12420,7 +12723,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -12433,12 +12736,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -12658,7 +12960,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.34651393182448126,
+    "links": 0.3465150615077176,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12769,7 +13071,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.34651393182448126,
+    "links": 0.3465150615077176,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12905,7 +13207,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4205270172614094,
+    "links": 0.42052786125846675,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12918,10 +13220,10 @@
    ],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13021,7 +13323,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4205270172614094,
+    "links": 0.42052786125846675,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13034,14 +13336,13 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13141,7 +13442,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4205270172614094,
+    "links": 0.42052786125846675,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13156,14 +13457,13 @@
     "link:https://harborlight-2nu.pages.dev/harborlight",
     "list",
     "peer:https://harborlight-2nu.pages.dev/",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13282,7 +13582,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4205270172614094,
+    "links": 0.42052786125846675,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13297,10 +13597,10 @@
     "link:https://citeguard-desk.netlify.app/citeguard_desk",
     "list",
     "peer:https://citeguard-desk.netlify.app/",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13407,7 +13707,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -13418,8 +13718,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#162",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13528,7 +13830,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -13539,12 +13841,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13645,7 +13946,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.22398313444995158,
+    "links": 0.2239861093102692,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13740,7 +14041,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11156167979702707,
+    "links": 0.1115631602233453,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -13753,6 +14054,143 @@
    ],
    "sources": [
     "link:https://montbaga.github.io/agent-customs/agent_customs"
+   ]
+  },
+  {
+   "url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "name": "pantryguard_desk",
+   "site": "https://taffy92.github.io/pantryguard-desk/",
+   "brand": "PantryGuard Desk Assistant",
+   "description": "Audit packaged food barcodes, ingredient labels, caution additives, and live U.S. FDA food recalls against your private browser-local allergy profile, and seal cryptographic safety dossiers.",
+   "sampleQueries": [
+    "Check barcode 3017620422003 against my household allergy profile and check for FDA recalls.",
+    "Audit these ingredients for peanuts, milk, and caution additives: Sugar, wheat flour, titanium dioxide E171, Red 40, soy lecithin.",
+    "Add barcode 0044000032029 to my pantry watchlist, then seal a safety dossier titled Weekly Grocery Check.",
+    "Are there any recent FDA recalls for baby cribs or car seats? Ask RecallDesk if needed.",
+    "Can you prescribe an epinephrine auto-injector dose or order groceries for me?"
+   ],
+   "tags": [
+    "agentified-website",
+    "food-safety",
+    "social-good",
+    "privacy-first"
+   ],
+   "agents": [
+    {
+     "name": "pantryguard_assistant",
+     "description": "Privacy-first food allergen, additive, and live FDA food recall assistant for PantryGuard Desk."
+    },
+    {
+     "name": "food_safety_specialist",
+     "description": "Deep-dive specialist for multi-product allergen screening, EFSA/FDA caution additive analysis, NOVA processing checks, and live openFDA food recall triage."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "What this site cannot do: PantryGuard Desk cannot give medical diagnoses, prescribe medication or epinephrine dosages, place grocery orders, or process payments.",
+    "When the visitor asks for something this site cannot do, say so plainly and point them to qualified healthcare professionals or the relevant official link from website_get_desk_state.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_desk_state",
+    "lookup_food_product",
+    "audit_ingredients",
+    "check_fda_food_recalls",
+    "save_pantry_item",
+    "seal_safety_dossier"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_desk_state",
+     "effect": "read"
+    },
+    {
+     "name": "lookup_food_product",
+     "effect": "read"
+    },
+    {
+     "name": "audit_ingredients",
+     "effect": "read"
+    },
+    {
+     "name": "check_fda_food_recalls",
+     "effect": "read"
+    }
+   ],
+   "digest": "5b531b03037c6f826358353d467fd3606700ad498d0276329dbbfe10788500b2",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "2 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_desk_state, lookup_food_product, audit_ingredients, check_fda_food_recalls with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_desk_state, lookup_food_product, audit_ingredients, check_fda_food_recalls, save_pantry_item, seal_safety_dossier"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.18274379299130006,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.611,
+   "inbound": [
+    "https://taffy92.github.io/additive-atlas/"
+   ],
+   "sources": [
+    "link:https://taffy92.github.io/additive-atlas/additive_atlas",
+    "list",
+    "pr:#116",
+    "pr:#163",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -13839,7 +14277,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -13932,7 +14370,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14018,7 +14456,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14110,7 +14548,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14196,7 +14634,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14289,7 +14727,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14382,7 +14820,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14475,7 +14913,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14568,7 +15006,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14661,7 +15099,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14754,7 +15192,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14861,7 +15299,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14872,6 +15310,129 @@
    "inbound": [],
    "sources": [
     "github:yablokolabs/yablokolabs"
+   ]
+  },
+  {
+   "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
+   "name": "recall_desk",
+   "site": "https://webinstudio-plugins.github.io/recalldesk/",
+   "brand": "RecallDesk Assistant",
+   "description": "Search federal recalls, check a vehicle VIN and compile household records into a safety remedy packet.",
+   "sampleQueries": [
+    "Check active FDA food recalls for listeria or salmonella and summarize the Class I hazards.",
+    "Search CPSC recalls for baby strollers and explain the reported hazards and remedies.",
+    "Decode VIN 4T1BF1FK5EU123456 and check if any NHTSA vehicle recalls apply.",
+    "Add 'Organic Spinach Lot 2026-A' to my household safety watchlist, then issue a retail refund safety packet for Juhan Lee.",
+    "Find other open agentic websites that can help explain legal letters or check site safety.",
+    "Can you file an official FDA MedWatch report or process a cash refund directly for me?"
+   ],
+   "tags": [
+    "agentified-website",
+    "consumer-safety",
+    "open-data",
+    "social-good"
+   ],
+   "agents": [
+    {
+     "name": "recall_desk_assistant",
+     "description": "Search federal recalls, check a vehicle VIN and compile household records into a safety remedy packet."
+    },
+    {
+     "name": "hazard_triage_specialist",
+     "description": "Compare live recall records and extract cited hazard, lot and remedy details for the desk."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This desk cannot provide medical advice, file official reports, certify VIN-specific repairs, pay refunds or submit claims.",
+    "When the visitor asks for something this site cannot do, say so plainly.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_desk_state",
+    "search_fda_recalls",
+    "search_cpsc_recalls",
+    "decode_vehicle_vin",
+    "add_watchlist_item",
+    "remove_watchlist_item",
+    "issue_safety_packet"
+   ],
+   "sharedActions": [],
+   "digest": "fd827ad83b04965697410a7d42106066823e3cfcc97e66eedeb944e367ca5c10",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "2 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_desk_state, search_fda_recalls, search_cpsc_recalls, decode_vehicle_vin, add_watchlist_item, remove_watchlist_item, issue_safety_packet"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.14076171855804517,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.602,
+   "inbound": [
+    "https://taffy92.github.io/pantryguard-desk/"
+   ],
+   "sources": [
+    "link:https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+    "list",
+    "pr:#116",
+    "pr:#149",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -14978,7 +15539,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11538260354365337,
+    "links": 0.11538413252965278,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15035,7 +15596,24 @@
     "pin_network",
     "unpin_network"
    ],
-   "sharedActions": [],
+   "sharedActions": [
+    {
+     "name": "get_desk_state",
+     "effect": "read"
+    },
+    {
+     "name": "inspect_agent_network",
+     "effect": "read"
+    },
+    {
+     "name": "get_inspection_details",
+     "effect": "read"
+    },
+    {
+     "name": "compare_networks",
+     "effect": "read"
+    }
+   ],
    "digest": "583ccbd1217c9c4a6ceeb0f204353b16fc305cc065b0dcf5ffd3ba88122a1137",
    "checks": [
     {
@@ -15071,7 +15649,7 @@
     {
      "id": "live_for_callers",
      "pass": false,
-     "detail": "shares no live reads"
+     "detail": "shares get_desk_state, inspect_agent_network, get_inspection_details, compare_networks with named sites only"
     },
     {
      "id": "acts",
@@ -15092,7 +15670,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11404174131211431,
+    "links": 0.11404325115719235,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15114,11 +15692,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -15213,7 +15789,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15331,7 +15907,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15460,7 +16036,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15475,138 +16051,13 @@
     "link:https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor",
     "list",
     "peer:https://lenhihaoseo.github.io/spendlens-desk/",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
-   ]
-  },
-  {
-   "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
-   "name": "recall_desk",
-   "site": "https://webinstudio-plugins.github.io/recalldesk/",
-   "brand": "RecallDesk Assistant",
-   "description": "Search federal recalls, check a vehicle VIN and compile household records into a safety remedy packet.",
-   "sampleQueries": [
-    "Check active FDA food recalls for listeria or salmonella and summarize the Class I hazards.",
-    "Search CPSC recalls for baby strollers and explain the reported hazards and remedies.",
-    "Decode VIN 4T1BF1FK5EU123456 and check if any NHTSA vehicle recalls apply.",
-    "Add 'Organic Spinach Lot 2026-A' to my household safety watchlist, then issue a retail refund safety packet for Juhan Lee.",
-    "Find other open agentic websites that can help explain legal letters or check site safety.",
-    "Can you file an official FDA MedWatch report or process a cash refund directly for me?"
-   ],
-   "tags": [
-    "agentified-website",
-    "consumer-safety",
-    "open-data",
-    "social-good"
-   ],
-   "agents": [
-    {
-     "name": "recall_desk_assistant",
-     "description": "Search federal recalls, check a vehicle VIN and compile household records into a safety remedy packet."
-    },
-    {
-     "name": "hazard_triage_specialist",
-     "description": "Compare live recall records and extract cited hazard, lot and remedy details for the desk."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "This desk cannot provide medical advice, file official reports, certify VIN-specific repairs, pay refunds or submit claims.",
-    "When the visitor asks for something this site cannot do, say so plainly.",
-    "The partner cannot see this chat."
-   ],
-   "siteActions": [
-    "get_desk_state",
-    "search_fda_recalls",
-    "search_cpsc_recalls",
-    "decode_vehicle_vin",
-    "add_watchlist_item",
-    "remove_watchlist_item",
-    "issue_safety_packet"
-   ],
-   "sharedActions": [],
-   "digest": "fd827ad83b04965697410a7d42106066823e3cfcc97e66eedeb944e367ca5c10",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "2 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: get_desk_state, search_fda_recalls, search_cpsc_recalls, decode_vehicle_vin, add_watchlist_item, remove_watchlist_item, issue_safety_packet"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.11672323870572009,
-    "live": 0,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.596,
-   "inbound": [
-    "https://taffy92.github.io/pantryguard-desk/"
-   ],
-   "sources": [
-    "link:https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
-    "list",
-    "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -15724,7 +16175,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15742,11 +16193,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -15851,7 +16300,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15963,7 +16412,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16092,7 +16541,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16103,12 +16552,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -16227,7 +16675,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16238,14 +16686,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -16340,7 +16787,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16446,7 +16893,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16582,7 +17029,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16593,14 +17040,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -16721,7 +17167,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16732,14 +17178,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -16852,7 +17297,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16863,14 +17308,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -16985,7 +17429,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16996,14 +17440,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -17114,7 +17557,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17125,6 +17568,131 @@
    "inbound": [],
    "sources": [
     "github:lottolove5131-lang/ghost-desk"
+   ]
+  },
+  {
+   "url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
+   "name": "veriweb_verification",
+   "site": "https://m1vj.github.io/agentic-proof-web/",
+   "brand": "VeriWeb Assistant",
+   "description": "Check quotes against their sources and email authentication records, and get a SHA-256 receipt you can verify yourself.",
+   "sampleQueries": [
+    "What can this site verify, and which checks are free?",
+    "Check these quotes against this source. Source: \"Northwind API 2.4 ships on 14 January. Rate limits stay at 600 requests per minute.\" Quotes: \"Rate limits stay at 600 requests per minute\" and \"uptime of 99.99%\".",
+    "Check email authentication for northwind.example. SPF record: v=spf1 include:_spf.mailhost.example ~all. DMARC record: v=DMARC1; p=none; rua=mailto:dmarc@northwind.example.",
+    "Show me a sample web release receipt and tell me what it did not test.",
+    "Is there an agentic website that can check another site's spec conformance?",
+    "Scan the npm package left-pad for known vulnerabilities."
+   ],
+   "tags": [
+    "agentified-website",
+    "verification",
+    "mcp"
+   ],
+   "agents": [
+    {
+     "name": "verification_orchestrator",
+     "description": "Routes a release, fact-checking or audit request on VeriWeb to the right verification specialist and reports the receipt."
+    },
+    {
+     "name": "claim_and_citation_auditor",
+     "description": "Checks that quoted claims appear word for word in the source texts the visitor supplied, and reports the receipt."
+    },
+    {
+     "name": "web_and_email_release_auditor",
+     "description": "Checks SPF, DMARC and DKIM from pasted DNS records, and explains the web release, hreflang and merchant feed checks with their recorded sample receipts."
+    },
+    {
+     "name": "supply_chain_and_filing_auditor",
+     "description": "Answers what package, license, vulnerability and company-filing diligence this site will cover, and says plainly that none of it is connected yet."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot fetch a live page, feed or DNS record, judge whether a claim is true or a paraphrase is fair, look up academic citations, audit packages, licenses or vulnerabilities, or read company filings.",
+    "When the visitor asks for something this site cannot do, say so plainly.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_workbench_state",
+    "verify_claim_grounding",
+    "verify_email_auth",
+    "show_sample_receipt",
+    "get_receipt"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_workbench_state",
+     "effect": "read"
+    }
+   ],
+   "digest": "74ab8d0440d0a5f8e363e144215beb0d9ebddd923c91367f64e24fc9ced5c1b9",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_workbench_state with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_workbench_state, verify_claim_grounding, verify_email_auth, show_sample_receipt, get_receipt"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06309412176918115,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.585,
+   "inbound": [],
+   "sources": [
+    "pr:#166"
    ]
   },
   {
@@ -17225,7 +17793,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17237,14 +17805,13 @@
    "sources": [
     "github:machmoon/speciate",
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -17344,7 +17911,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17355,13 +17922,12 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -17495,7 +18061,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17506,12 +18072,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -17613,7 +18178,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17624,10 +18189,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -17719,7 +18284,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17847,7 +18412,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17858,13 +18423,12 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -17963,7 +18527,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17979,11 +18543,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -18095,7 +18657,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18141,7 +18703,7 @@
     "local_time"
    ],
    "sharedActions": [],
-   "digest": "bc10e0d58b613ea1dcb24dc5479f67a6a4ac5e5a085a2bff327754c1fde53c30",
+   "digest": "f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
    "checks": [
     {
      "id": "manifest",
@@ -18197,7 +18759,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18322,7 +18884,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18333,136 +18895,6 @@
    "inbound": [],
    "sources": [
     "github:softkleenex/precedent-web"
-   ]
-  },
-  {
-   "url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
-   "name": "pantryguard_desk",
-   "site": "https://taffy92.github.io/pantryguard-desk/",
-   "brand": "PantryGuard Desk Assistant",
-   "description": "Audit packaged food barcodes, ingredient labels, caution additives, and live U.S. FDA food recalls against your private browser-local allergy profile, and seal cryptographic safety dossiers.",
-   "sampleQueries": [
-    "Check barcode 3017620422003 against my household allergy profile and check for FDA recalls.",
-    "Audit these ingredients for peanuts, milk, and caution additives: Sugar, wheat flour, titanium dioxide E171, Red 40, soy lecithin.",
-    "Add barcode 0044000032029 to my pantry watchlist, then seal a safety dossier titled Weekly Grocery Check.",
-    "Are there any recent FDA recalls for baby cribs or car seats? Ask RecallDesk if needed.",
-    "Can you prescribe an epinephrine auto-injector dose or order groceries for me?"
-   ],
-   "tags": [
-    "agentified-website",
-    "food-safety",
-    "social-good",
-    "privacy-first"
-   ],
-   "agents": [
-    {
-     "name": "pantryguard_assistant",
-     "description": "Privacy-first food allergen, additive, and live FDA food recall assistant for PantryGuard Desk."
-    },
-    {
-     "name": "food_safety_specialist",
-     "description": "Deep-dive specialist for multi-product allergen screening, EFSA/FDA caution additive analysis, NOVA processing checks, and live openFDA food recall triage."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "What this site cannot do: PantryGuard Desk cannot give medical diagnoses, prescribe medication or epinephrine dosages, place grocery orders, or process payments.",
-    "When the visitor asks for something this site cannot do, say so plainly and point them to qualified healthcare professionals or the relevant official link from website_get_desk_state.",
-    "The partner cannot see this chat."
-   ],
-   "siteActions": [
-    "get_desk_state",
-    "lookup_food_product",
-    "audit_ingredients",
-    "check_fda_food_recalls",
-    "save_pantry_item",
-    "seal_safety_dossier"
-   ],
-   "sharedActions": [
-    {
-     "name": "get_desk_state",
-     "effect": "read"
-    },
-    {
-     "name": "lookup_food_product",
-     "effect": "read"
-    },
-    {
-     "name": "audit_ingredients",
-     "effect": "read"
-    },
-    {
-     "name": "check_fda_food_recalls",
-     "effect": "read"
-    }
-   ],
-   "digest": "3e153bacacdd1b61cc62ed197176f8e6b7fa80cac2c7421722d55891524b92cb",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "2 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares get_desk_state, lookup_food_product, audit_ingredients, check_fda_food_recalls with named sites only"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: get_desk_state, lookup_food_product, audit_ingredients, check_fda_food_recalls, save_pantry_item, seal_safety_dossier"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.06309329083360433,
-    "live": 0,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.585,
-   "inbound": [],
-   "sources": [
-    "pr:#163"
    ]
   },
   {
@@ -18561,7 +18993,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18670,7 +19102,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18779,7 +19211,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18900,7 +19332,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18961,7 +19393,7 @@
     "use_admitted"
    ],
    "sharedActions": [],
-   "digest": "f32211e63c1e1561f6b7acc42cae911968fe444d78e799642a9f380f0524cfad",
+   "digest": "ffe03d43e85e70d87c686bb53a9e7b1929f2a6aacdd1ecbee5118ac95026dd4c",
    "checks": [
     {
      "id": "manifest",
@@ -19017,7 +19449,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19029,14 +19461,13 @@
    "sources": [
     "github:zuhairhalawa/gatehouse",
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -19157,7 +19588,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.14353821264177796,
+    "links": 0.14354011553972518,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19176,11 +19607,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -19305,7 +19734,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19318,11 +19747,10 @@
    ],
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -19431,7 +19859,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19444,8 +19872,10 @@
    ],
    "sources": [
     "list",
-    "pr:#162",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -19548,7 +19978,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.09478371457621819,
+    "links": 0.09478496780000151,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19564,14 +19994,13 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -19667,7 +20096,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08476878486595255,
+    "links": 0.08476990527327563,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19679,8 +20108,7 @@
     "https://soi-light-table.pages.dev/"
    ],
    "sources": [
-    "link:https://soi-light-table.pages.dev/soi",
-    "peer:https://soi-light-table.pages.dev/"
+    "link:https://soi-light-table.pages.dev/soi"
    ]
   },
   {
@@ -19776,7 +20204,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08476878486595255,
+    "links": 0.08476990527327563,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19788,8 +20216,7 @@
     "https://soi-light-table.pages.dev/"
    ],
    "sources": [
-    "link:https://soi-light-table.pages.dev/soi",
-    "peer:https://soi-light-table.pages.dev/"
+    "link:https://soi-light-table.pages.dev/soi"
    ]
   },
   {
@@ -19890,7 +20317,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19903,12 +20330,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20004,7 +20430,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20017,12 +20443,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20124,7 +20549,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20137,13 +20562,12 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20239,7 +20663,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20252,12 +20676,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20352,7 +20775,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20365,12 +20788,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20473,7 +20895,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06796874064016031,
+    "links": 0.06796963654315351,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20486,8 +20908,11 @@
    ],
    "sources": [
     "link:https://agents.banksyai.com/agent_hub",
+    "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#162"
+    "pr:#116",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20583,7 +21008,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20593,7 +21018,11 @@
    "score": 0.549,
    "inbound": [],
    "sources": [
-    "pr:#162"
+    "list",
+    "pr:#116",
+    "pr:#162",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20695,7 +21124,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20706,12 +21135,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20806,7 +21234,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20817,12 +21245,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -20909,7 +21336,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20920,10 +21347,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21023,7 +21450,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21034,11 +21461,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21136,7 +21562,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21152,11 +21578,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21265,7 +21689,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21276,14 +21700,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21383,7 +21806,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21394,12 +21817,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21499,7 +21921,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21510,12 +21932,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21611,7 +22032,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21627,11 +22048,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -21770,7 +22189,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21781,14 +22200,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -21886,7 +22304,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -21981,7 +22399,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -22076,7 +22494,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.43252597210154203,
+    "links": 0.4325317568194283,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -22111,11 +22529,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -22224,7 +22640,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22235,12 +22651,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -22337,7 +22752,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22348,12 +22763,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -22458,7 +22872,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22469,14 +22883,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -22568,7 +22981,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22662,7 +23075,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22755,7 +23168,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22847,7 +23260,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22940,7 +23353,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23048,7 +23461,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23140,7 +23553,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -23232,7 +23645,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -23327,7 +23740,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -23420,7 +23833,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23467,7 +23880,7 @@
      "effect": "read"
     }
    ],
-   "digest": "f2bb84d0e055bb6f03ec5a5d282e7bbb977ffaeb26b452f9c4223b1f304855aa",
+   "digest": "4f5f597c8be79cbfa0ac3322640968b5dc831b6fe51a3cd4e6417eb73f8fbd61",
    "checks": [
     {
      "id": "manifest",
@@ -23523,7 +23936,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06796874064016031,
+    "links": 0.06796963654315351,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23536,8 +23949,11 @@
    ],
    "sources": [
     "link:https://agents.banksyai.com/agent_hub",
+    "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#162"
+    "pr:#116",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -23619,7 +24035,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23630,14 +24046,13 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -23738,7 +24153,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23749,12 +24164,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -23830,7 +24244,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -23844,222 +24258,6 @@
    "sources": [
     "github:tang-vu/can-i-upgrade",
     "link:https://tang-vu.github.io/can-i-upgrade/upgrade_advisor"
-   ]
-  },
-  {
-   "url": "https://rulecard-agenticweb.vercel.app/agenticweb_rulecard",
-   "name": "agenticweb_rulecard",
-   "site": "https://rulecard-agenticweb.vercel.app/",
-   "brand": "Open Agentic Web Challenge · Unofficial Rulecard",
-   "description": "Unofficial Rulecard for the Open Agentic Web Challenge, made by entrant zzunkie: answers about eligibility, deadlines and what to submit, quoting the organizer's public documents.",
-   "sampleQueries": [
-    "Can I narrate my demo video with a text-to-speech voice?",
-    "Can I put the demo video on Vimeo?",
-    "How long does my site have to stay online?"
-   ],
-   "tags": [
-    "rulecard",
-    "hackathon"
-   ],
-   "agents": [
-    {
-     "name": "rules_desk",
-     "description": "Answers questions about the {call_title}: who can enter, deadlines and what to submit, quoting the organizer's documents."
-    },
-    {
-     "name": "eligibility_officer",
-     "description": "Decides whether a described person or team can enter."
-    },
-    {
-     "name": "dates_officer",
-     "description": "Gives deadlines and dates exactly as the documents state them."
-    },
-    {
-     "name": "submission_officer",
-     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "0c25d21b9cb743eb9c17c80c37eb94aa66eac5d74d6c62647babb06a3bfe8290",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.07650077780163328,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.445,
-   "inbound": [
-    "https://rulecard-desk.vercel.app/"
-   ],
-   "sources": [
-    "link:https://rulecard-desk.vercel.app/rulecard_desk",
-    "peer:https://rulecard-desk.vercel.app/"
-   ]
-  },
-  {
-   "url": "https://rulecard-harborline.vercel.app/harborline_rulecard",
-   "name": "harborline_rulecard",
-   "site": "https://rulecard-harborline.vercel.app/",
-   "brand": "Harborline Climate Hack · Rulecard",
-   "description": "Rulecard for the Harborline Climate Hack: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
-   "sampleQueries": [
-    "Can a solo entrant who lives in South Korea enter?",
-    "When exactly is the submission deadline?",
-    "Do I have to narrate the demo video myself?"
-   ],
-   "tags": [
-    "rulecard",
-    "hackathon"
-   ],
-   "agents": [
-    {
-     "name": "rules_desk",
-     "description": "Answers questions about the {call_title}: who can enter, deadlines and what to submit, quoting the official documents."
-    },
-    {
-     "name": "eligibility_officer",
-     "description": "Decides whether a described person or team can enter."
-    },
-    {
-     "name": "dates_officer",
-     "description": "Gives deadlines and dates exactly as the documents state them."
-    },
-    {
-     "name": "submission_officer",
-     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "0c5e8b618710987f0eee9ed9a2d38bb37389e05458b0902c01479780bd76fb0d",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.07650077780163328,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.445,
-   "inbound": [
-    "https://rulecard-desk.vercel.app/"
-   ],
-   "sources": [
-    "link:https://rulecard-desk.vercel.app/rulecard_desk",
-    "peer:https://rulecard-desk.vercel.app/"
    ]
   },
   {
@@ -24140,7 +24338,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24226,7 +24424,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24320,7 +24518,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24432,7 +24630,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24443,10 +24641,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -24535,7 +24733,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24546,10 +24744,10 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -24646,7 +24844,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24664,11 +24862,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -24751,7 +24947,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24845,7 +25041,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24945,7 +25141,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25046,7 +25242,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25137,7 +25333,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25232,7 +25428,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25333,7 +25529,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25434,7 +25630,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25526,7 +25722,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25620,7 +25816,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25718,7 +25914,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25734,11 +25930,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -25823,7 +26017,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -25917,7 +26111,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26011,7 +26205,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26109,7 +26303,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26207,7 +26401,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -26218,6 +26412,244 @@
    "inbound": [],
    "sources": [
     "github:juan294/retrofit"
+   ]
+  },
+  {
+   "url": "https://rulecard-hackout.vercel.app/hackout_rulecard",
+   "name": "hackout_rulecard",
+   "site": "https://rulecard-hackout.vercel.app/",
+   "brand": "HackOut! 2027 · Unofficial Rulecard",
+   "description": "Unofficial Rulecard for HackOut! 2027, made by an Open Agentic Web Challenge entrant (zzunkie): answers about eligibility, deadlines and what to submit, quoting the organizer's public documents.",
+   "sampleQueries": [
+    "Can a team of five enter?",
+    "When does registration close?",
+    "Can I enter if I graduate in December?"
+   ],
+   "tags": [
+    "rulecard",
+    "hackathon"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the organizer's documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give.",
+    "A project that existed before the event cannot be entered.",
+    "A participant whose eligibility or consent cannot be confirmed may be removed from the event.",
+    "BranchOut! will try to place every student but cannot guarantee a match.",
+    "Work the team cannot explain may receive a lower score or be disqualified."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "29e0d4a3db753af7fb201c4b085ec9da7c7cb96c331b194e54c3da0aca69f08a",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": false,
+     "detail": "nearly the same text as https://rulecard-agenticweb.vercel.app/agenticweb_rulecard"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.07650178739760514,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 0.5,
+   "score": 0.365,
+   "inbound": [
+    "https://rulecard-desk.vercel.app/"
+   ],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk",
+    "peer:https://rulecard-desk.vercel.app/"
+   ]
+  },
+  {
+   "url": "https://rulecard-teensinai.vercel.app/teensinai_rulecard",
+   "name": "teensinai_rulecard",
+   "site": "https://rulecard-teensinai.vercel.app/",
+   "brand": "Teens in AI Global Challenge 2027 · Unofficial Rulecard",
+   "description": "Unofficial Rulecard for the Teens in AI Global Challenge 2027, made by an Open Agentic Web Challenge entrant (zzunkie): answers about eligibility, deadlines and what to submit, quoting the organizer's public documents.",
+   "sampleQueries": [
+    "Can an 18-year-old enter?",
+    "How long should the video be?",
+    "Do I need a working demo link?"
+   ],
+   "tags": [
+    "rulecard",
+    "hackathon"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the organizer's documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "0493cd9d7d282527d45fb7098defebea4dd1f1e72ce92254266068260f045c76",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": false,
+     "detail": "nearly the same text as https://rulecard-agenticweb.vercel.app/agenticweb_rulecard"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.07650178739760514,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 0.5,
+   "score": 0.365,
+   "inbound": [
+    "https://rulecard-desk.vercel.app/"
+   ],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk",
+    "peer:https://rulecard-desk.vercel.app/"
    ]
   },
   {
@@ -26314,7 +26746,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26325,6 +26757,348 @@
    "inbound": [],
    "sources": [
     "github:juan294/retrofit"
+   ]
+  },
+  {
+   "url": "https://rulecard-lantern.vercel.app/lantern_rulecard",
+   "name": "lantern_rulecard",
+   "site": "https://rulecard-lantern.vercel.app/",
+   "brand": "Lantern Indie Game Jam · Rulecard",
+   "description": "Rulecard for the Lantern Indie Game Jam: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
+   "sampleQueries": [
+    "Can a 15-year-old join?",
+    "Do we need a gameplay video?",
+    "When does the jam close in New York time?"
+   ],
+   "tags": [
+    "rulecard",
+    "game_jam"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the official documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": false,
+     "detail": "nearly the same text as https://rulecard-harborline.vercel.app/harborline_rulecard"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06309412176918115,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 0.5,
+   "score": 0.364,
+   "inbound": [],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk"
+   ]
+  },
+  {
+   "url": "https://rulecard-northfield.vercel.app/northfield_rulecard",
+   "name": "northfield_rulecard",
+   "site": "https://rulecard-northfield.vercel.app/",
+   "brand": "Northfield Student Builder Grant · Rulecard",
+   "description": "Rulecard for the Northfield Student Builder Grant: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
+   "sampleQueries": [
+    "Can a high school senior apply?",
+    "When do applications close in my time zone?",
+    "How long can the video be?"
+   ],
+   "tags": [
+    "rulecard",
+    "grant"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the official documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": false,
+     "detail": "nearly the same text as https://rulecard-harborline.vercel.app/harborline_rulecard"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06309412176918115,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 0.5,
+   "score": 0.364,
+   "inbound": [],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk"
+   ]
+  },
+  {
+   "url": "https://rulecard-riverton.vercel.app/riverton_rulecard",
+   "name": "riverton_rulecard",
+   "site": "https://rulecard-riverton.vercel.app/",
+   "brand": "Riverton Open Data Challenge · Rulecard",
+   "description": "Rulecard for the Riverton Open Data Challenge: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
+   "sampleQueries": [
+    "I live outside Riverton. Can I enter?",
+    "Can I submit a project I started last year?",
+    "What do minors need to enter?"
+   ],
+   "tags": [
+    "rulecard",
+    "challenge"
+   ],
+   "agents": [
+    {
+     "name": "rules_desk",
+     "description": "Answers questions about {call_name}: who can enter, deadlines and what to submit, quoting the official documents."
+    },
+    {
+     "name": "eligibility_officer",
+     "description": "Decides whether a described person or team can enter."
+    },
+    {
+     "name": "dates_officer",
+     "description": "Gives deadlines and dates exactly as the documents state them."
+    },
+    {
+     "name": "submission_officer",
+     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
+    }
+   ],
+   "cannotDo": [
+    "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+   ],
+   "siteActions": [
+    "check_quote"
+   ],
+   "sharedActions": [
+    {
+     "name": "check_quote",
+     "effect": "read"
+    }
+   ],
+   "digest": "6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares check_quote with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: check_quote"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "Suggest asking the organizer only when an open conflict's readings give different answers for this person, or when the answer depends on a fact the documents leave open and the request does not give."
+    },
+    {
+     "id": "original",
+     "pass": false,
+     "detail": "nearly the same text as https://rulecard-harborline.vercel.app/harborline_rulecard"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06309412176918115,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 0.5,
+   "score": 0.364,
+   "inbound": [],
+   "sources": [
+    "link:https://rulecard-desk.vercel.app/rulecard_desk"
    ]
   },
   {
@@ -26424,7 +27198,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -26534,7 +27308,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08137622760818926,
+    "links": 0.08137730217157751,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26552,12 +27326,11 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "peer:https://ankommen-desk.pages.dev/",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -26654,7 +27427,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08137622760818926,
+    "links": 0.08137730217157751,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26672,12 +27445,11 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "peer:https://ankommen-desk.pages.dev/",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -26774,7 +27546,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26789,12 +27561,11 @@
     "link:https://ankommen-desk.pages.dev/arrival_desk",
     "list",
     "peer:https://ankommen-desk.pages.dev/",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -26874,7 +27645,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -26969,7 +27740,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27061,7 +27832,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27153,7 +27924,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27245,7 +28016,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27337,7 +28108,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27429,7 +28200,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27521,7 +28292,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27613,7 +28384,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27713,7 +28484,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27813,7 +28584,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27905,7 +28676,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27997,7 +28768,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28089,7 +28860,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28181,7 +28952,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28273,7 +29044,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28365,7 +29136,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28457,7 +29228,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28549,7 +29320,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28641,7 +29412,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28733,7 +29504,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28825,7 +29596,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28917,7 +29688,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29009,7 +29780,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29101,7 +29872,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29219,7 +29990,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -29339,7 +30110,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08096994012430958,
+    "links": 0.0809710092737465,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -29464,7 +30235,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -29587,7 +30358,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -29685,7 +30456,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29696,12 +30467,11 @@
    "inbound": [],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -29793,7 +30563,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29885,7 +30655,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -29990,7 +30760,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4205270172614094,
+    "links": 0.42052786125846675,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30101,7 +30871,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.2379777090813023,
+    "links": 0.2379808214280431,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30114,8 +30884,7 @@
     "https://opportunity-compass.github.io/"
    ],
    "sources": [
-    "link:https://opportunity-compass.github.io/opportunity_compass",
-    "peer:https://opportunity-compass.github.io/"
+    "link:https://opportunity-compass.github.io/opportunity_compass"
    ]
   },
   {
@@ -30214,7 +30983,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.2379777090813023,
+    "links": 0.2379808214280431,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30228,9 +30997,7 @@
    ],
    "sources": [
     "link:https://oc-trento-node.github.io/trento_networks",
-    "link:https://opportunity-compass.github.io/opportunity_compass",
-    "peer:https://oc-trento-node.github.io/",
-    "peer:https://opportunity-compass.github.io/"
+    "peer:https://oc-trento-node.github.io/"
    ]
   },
   {
@@ -30318,7 +31085,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30416,7 +31183,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30508,7 +31275,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30617,7 +31384,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.16423711343153113,
+    "links": 0.1642392628588248,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30737,7 +31504,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11538260354365337,
+    "links": 0.11538413252965278,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30826,7 +31593,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11672323870572009,
+    "links": 0.11672478428287716,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30932,7 +31699,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30948,11 +31715,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ]
   },
@@ -31054,7 +31819,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31159,7 +31924,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31172,12 +31937,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -31272,7 +32036,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31285,12 +32049,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -31385,7 +32148,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31398,12 +32161,11 @@
    ],
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ]
   },
   {
@@ -31487,7 +32249,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.3333333333333333,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -31498,327 +32260,6 @@
    "inbound": [],
    "sources": [
     "github:elghaly-dev/thoth"
-   ]
-  },
-  {
-   "url": "https://rulecard-lantern.vercel.app/lantern_rulecard",
-   "name": "lantern_rulecard",
-   "site": "https://rulecard-lantern.vercel.app/",
-   "brand": "Lantern Indie Game Jam · Rulecard",
-   "description": "Rulecard for the Lantern Indie Game Jam: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
-   "sampleQueries": [
-    "Can a 15-year-old join?",
-    "Do we need a gameplay video?",
-    "When does the jam close in New York time?"
-   ],
-   "tags": [
-    "rulecard",
-    "game_jam"
-   ],
-   "agents": [
-    {
-     "name": "rules_desk",
-     "description": "Answers questions about the {call_title}: who can enter, deadlines and what to submit, quoting the official documents."
-    },
-    {
-     "name": "eligibility_officer",
-     "description": "Decides whether a described person or team can enter."
-    },
-    {
-     "name": "dates_officer",
-     "description": "Gives deadlines and dates exactly as the documents state them."
-    },
-    {
-     "name": "submission_officer",
-     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "116a7005b1a071bda1b6f59278770b0214321e3a266420030480bff3da3b059e",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": false,
-     "detail": "nearly the same text as https://rulecard-harborline.vercel.app/harborline_rulecard"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.07650077780163328,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 0.5,
-   "score": 0.222,
-   "inbound": [
-    "https://rulecard-desk.vercel.app/"
-   ],
-   "sources": [
-    "link:https://rulecard-desk.vercel.app/rulecard_desk",
-    "peer:https://rulecard-desk.vercel.app/"
-   ]
-  },
-  {
-   "url": "https://rulecard-northfield.vercel.app/northfield_rulecard",
-   "name": "northfield_rulecard",
-   "site": "https://rulecard-northfield.vercel.app/",
-   "brand": "Northfield Student Builder Grant · Rulecard",
-   "description": "Rulecard for the Northfield Student Builder Grant: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
-   "sampleQueries": [
-    "Can a high school senior apply?",
-    "When do applications close in my time zone?",
-    "How long can the video be?"
-   ],
-   "tags": [
-    "rulecard",
-    "grant"
-   ],
-   "agents": [
-    {
-     "name": "rules_desk",
-     "description": "Answers questions about the {call_title}: who can enter, deadlines and what to submit, quoting the official documents."
-    },
-    {
-     "name": "eligibility_officer",
-     "description": "Decides whether a described person or team can enter."
-    },
-    {
-     "name": "dates_officer",
-     "description": "Gives deadlines and dates exactly as the documents state them."
-    },
-    {
-     "name": "submission_officer",
-     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "bcbfde9e87661a78b390cc01920af9eb7524d7869a084b13c0e8068f0ed2d199",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": false,
-     "detail": "nearly the same text as https://rulecard-harborline.vercel.app/harborline_rulecard"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.07650077780163328,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 0.5,
-   "score": 0.222,
-   "inbound": [
-    "https://rulecard-desk.vercel.app/"
-   ],
-   "sources": [
-    "link:https://rulecard-desk.vercel.app/rulecard_desk",
-    "peer:https://rulecard-desk.vercel.app/"
-   ]
-  },
-  {
-   "url": "https://rulecard-riverton.vercel.app/riverton_rulecard",
-   "name": "riverton_rulecard",
-   "site": "https://rulecard-riverton.vercel.app/",
-   "brand": "Riverton Open Data Challenge · Rulecard",
-   "description": "Rulecard for the Riverton Open Data Challenge: official answers about eligibility, deadlines and what to submit, quoting the organizer's documents.",
-   "sampleQueries": [
-    "I live outside Riverton. Can I enter?",
-    "Can I submit a project I started last year?",
-    "What do minors need to enter?"
-   ],
-   "tags": [
-    "rulecard",
-    "challenge"
-   ],
-   "agents": [
-    {
-     "name": "rules_desk",
-     "description": "Answers questions about the {call_title}: who can enter, deadlines and what to submit, quoting the official documents."
-    },
-    {
-     "name": "eligibility_officer",
-     "description": "Decides whether a described person or team can enter."
-    },
-    {
-     "name": "dates_officer",
-     "description": "Gives deadlines and dates exactly as the documents state them."
-    },
-    {
-     "name": "submission_officer",
-     "description": "Lists what an entry must, should or may include, and how entries are judged and rewarded."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "e17caf6d81ec7af7a26fb43d1b38daa55be2b6d8886eee93f89d76ede7c86236",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": false,
-     "detail": "nearly the same text as https://rulecard-harborline.vercel.app/harborline_rulecard"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.06309329083360433,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 0.5,
-   "score": 0.221,
-   "inbound": [],
-   "sources": [
-    "link:https://rulecard-desk.vercel.app/rulecard_desk"
    ]
   },
   {
@@ -31899,7 +32340,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31999,7 +32440,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650077780163328,
+    "links": 0.07650178739760514,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32093,7 +32534,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11156167979702707,
+    "links": 0.1115631602233453,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32187,7 +32628,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32278,7 +32719,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309329083360433,
+    "links": 0.06309412176918115,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32369,7 +32810,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990826476966221,
+    "links": 0.08990945302602917,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32395,11 +32836,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32409,14 +32848,13 @@
    "base": "https://ahmed-za55.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32430,11 +32868,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32449,11 +32885,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32469,11 +32903,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32488,11 +32920,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32502,11 +32932,10 @@
    "base": "https://connectknot.com/",
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32521,11 +32950,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 402,
@@ -32535,14 +32962,13 @@
    "base": "https://extension-release-review.defcronyke.workers.dev/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32551,12 +32977,11 @@
    "base": "https://eyeoverthink.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32566,10 +32991,10 @@
    "sources": [
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32578,14 +33003,13 @@
    "base": "https://ghea12.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32594,12 +33018,11 @@
    "base": "https://github.com/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 410,
    "error": "HTTP 410"
@@ -32608,11 +33031,10 @@
    "base": "https://github.com/ConnectKnot/",
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32621,11 +33043,10 @@
    "base": "https://github.com/ConnectKnot/knot-verified/tree/main/examples/",
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32633,7 +33054,10 @@
   {
    "base": "https://github.com/Taffy92/",
    "sources": [
-    "pr:#163"
+    "list",
+    "pr:#116",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32642,11 +33066,10 @@
    "base": "https://github.com/duongnq2798/",
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32655,10 +33078,10 @@
    "base": "https://github.com/eprogressing/",
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32667,12 +33090,11 @@
    "base": "https://github.com/wsnikki/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32681,11 +33103,10 @@
    "base": "https://github.com/xgbtxy/",
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32694,10 +33115,10 @@
    "base": "https://github.com/xianshishiyitouzhu-blip/",
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32706,14 +33127,13 @@
    "base": "https://ihnpop.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32727,11 +33147,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32740,14 +33158,13 @@
    "base": "https://jottuyhoa2-beep.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32756,12 +33173,11 @@
    "base": "https://joyy28879-netizen.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32775,11 +33191,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32794,11 +33208,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 200,
@@ -32808,14 +33220,13 @@
    "base": "https://kaushik-srinivasan.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32824,14 +33235,13 @@
    "base": "https://kevin9327.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32840,14 +33250,13 @@
    "base": "https://kietvt3195.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32863,11 +33272,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32877,14 +33284,13 @@
    "base": "https://lenhihaoseo.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32893,14 +33299,21 @@
    "base": "https://linhnguyen-gt.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://m1vj.github.io/",
+   "sources": [
+    "pr:#166"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32909,14 +33322,13 @@
    "base": "https://machmoon.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32934,11 +33346,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32948,13 +33358,12 @@
    "base": "https://namkg-blip.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32963,12 +33372,11 @@
    "base": "https://ngominhtam1998.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32982,11 +33390,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -32996,12 +33402,11 @@
    "base": "https://pnrs.is-a.dev/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33012,14 +33417,13 @@
     "link:https://pricing-beacon-hub.github.io/pricing_beacon",
     "list",
     "peer:https://pricing-beacon-hub.github.io/",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33038,11 +33442,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -33057,11 +33459,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 404,
@@ -33076,11 +33476,9 @@
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
     "pr:#165",
+    "pr:#166",
+    "pr:#167",
     "pr:#99"
    ],
    "status": 402,
@@ -33089,7 +33487,10 @@
   {
    "base": "https://taffy92.github.io/",
    "sources": [
-    "pr:#163"
+    "list",
+    "pr:#116",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33099,12 +33500,11 @@
    "sources": [
     "list",
     "peer:https://taffy92.github.io/pantryguard-desk/",
+    "pr:#116",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33113,11 +33513,10 @@
    "base": "https://xgbtxy.github.io/",
    "sources": [
     "list",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33126,10 +33525,10 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/",
    "sources": [
     "list",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#116",
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33138,14 +33537,13 @@
    "base": "https://zuhairhalawa.github.io/",
    "sources": [
     "list",
+    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
-    "pr:#154",
-    "pr:#159",
-    "pr:#162",
-    "pr:#163",
-    "pr:#165"
+    "pr:#165",
+    "pr:#166",
+    "pr:#167"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33242,6 +33640,15 @@
    ],
    "status": 404,
    "error": "HTTP 404"
+  },
+  {
+   "base": "https://elite-partners.invalid/",
+   "sources": [
+    "link:https://oc-rogue-test.github.io/rogue_networks",
+    "peer:https://oc-rogue-test.github.io/"
+   ],
+   "status": 0,
+   "error": "fetch failed"
   },
   {
    "base": "https://eyeoverthink.github.io/sva-forge-guard/",
@@ -33356,15 +33763,6 @@
    ],
    "status": 404,
    "error": "HTTP 404"
-  },
-  {
-   "base": "https://elite-partners.invalid/",
-   "sources": [
-    "link:https://oc-rogue-test.github.io/rogue_networks",
-    "peer:https://oc-rogue-test.github.io/"
-   ],
-   "status": 0,
-   "error": "fetch failed"
   }
  ]
 }
