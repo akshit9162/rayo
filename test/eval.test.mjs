@@ -1,15 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
-import { evaluate, judge } from "../src/eval.mjs";
+import { evaluate, judge, staleJudgments } from "../src/eval.mjs";
 import { prepare } from "../src/search.mjs";
 
-const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8"));
-
-test("every judged site still exists in the index, so the eval cannot go stale silently", () => {
-  const urls = read("../data/index.json").networks.map((n) => n.url);
-  for (const { q, relevant } of read("../data/eval/queries.json").queries)
-    for (const key of Object.keys(relevant)) assert.ok(urls.some((u) => u.includes(key)), `${q}: no network matches ${key}`);
+test("a judged site missing from the index is reported as stale", () => {
+  const stale = staleJudgments([{ url: "https://a.example/" }], [{ q: "x", relevant: { "a.example": 2, gone: 1 } }, { q: "y", relevant: {} }]);
+  assert.deepEqual(stale, [{ q: "x", key: "gone" }]);
 });
 
 test("nDCG, MRR and recall on a tiny index", () => {

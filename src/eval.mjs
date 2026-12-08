@@ -41,3 +41,9 @@ export function evaluate(prepared, queries, k = 5) {
     queries: rows.length,
   };
 }
+
+/** Judged sites that no network in the index matches: the queries naming them have gone stale. */
+export function staleJudgments(networks, queries) {
+  const urls = networks.map((n) => n.url);
+  return queries.flatMap(({ q, relevant }) => Object.keys(relevant).filter((key) => !urls.some((u) => u.includes(key))).map((key) => ({ q, key })));
+}

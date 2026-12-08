@@ -3,11 +3,16 @@
 // --all prints every query; otherwise only the ones that miss.
 
 import { readFileSync } from "node:fs";
-import { evaluate } from "../src/eval.mjs";
+import { evaluate, staleJudgments } from "../src/eval.mjs";
 import { prepare } from "../src/search.mjs";
 
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8"));
-const r = evaluate(prepare(read("../data/index.json")), read("../data/eval/queries.json").queries);
+const index = read("../data/index.json");
+const { queries } = read("../data/eval/queries.json");
+// A site that left the index makes its queries stale. Flag it for a human; it must not stop the crawl.
+for (const { q, key } of staleJudgments(index.networks, queries))
+  console.log(`${process.env.GITHUB_ACTIONS ? "::warning::" : "STALE "}eval query "${q}" names ${key}, which is no longer in the index`);
+const r = evaluate(prepare(index), queries);
 const pct = (x) => `${(x * 100).toFixed(1)}`;
 console.log(`nDCG@5 ${pct(r.ndcg)}  MRR ${pct(r.mrr)}  Recall@5 ${pct(r.recall)}  no-answer ${pct(r.noAnswer)}  (${r.queries} queries)`);
 for (const row of r.rows) {

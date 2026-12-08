@@ -37,6 +37,8 @@ jobs:
         run: node bin/probe.mjs
       - run: node bin/build-site.mjs
       - run: npm test
+      - name: Score search quality (warns, never fails)
+        run: node bin/eval.mjs
       - name: Commit the new index
         run: |
           git config user.name "github-actions[bot]"
