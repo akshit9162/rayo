@@ -208,3 +208,9 @@ a:hover { color: var(--color-accent); }
 .fixes { display: grid; gap: var(--space-xs); padding-left: 1.2em; list-style: disc; font-size: var(--text-sm); }
 .check-follow { font-size: var(--text-xs); color: var(--color-on-ink-2); }
 .check-follow a { color: inherit; text-decoration: underline; }
+@media (min-width: 60.01rem) {
+  .route--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .route--3 .stop:nth-child(3n + 1) { border-left: 0; }
+  .route--3 .stop:nth-child(n + 4) { border-top: var(--rule-bar) solid var(--color-ink); }
+}
+#state .route { margin-top: var(--space-lg); }
