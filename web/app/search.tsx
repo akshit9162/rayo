@@ -314,7 +314,7 @@ function BoardRow({ row }: { row: Row }) {
   );
 }
 
-function CheckLine({ check }: { check: CheckT }) {
+export function CheckLine({ check }: { check: CheckT }) {
   const state = check.pass === null ? "na" : check.pass ? "pass" : "fail";
   const Icon = check.pass === null ? Minus : check.pass ? Check : X;
   const word = check.pass === null ? "not scored" : check.pass ? "pass" : "fail";

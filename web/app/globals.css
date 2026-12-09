@@ -201,3 +201,8 @@ a:hover { color: var(--color-accent); }
 .colophon-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto; gap: var(--gap-columns); align-items: start; font-size: var(--text-sm); }
 .colophon ul { display: grid; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; }
 @media (max-width: 60rem) { .colophon-row { grid-template-columns: minmax(0, 1fr); } }
+
+.site-check { display: grid; gap: var(--space-md); max-width: 72ch; margin-top: var(--space-md); }
+.check-plate .check-body { display: grid; gap: var(--space-sm); padding: var(--space-md); }
+.check-plate h3 { font-size: var(--text-sm); font-weight: 800; }
+.fixes { display: grid; gap: var(--space-xs); padding-left: 1.2em; list-style: disc; font-size: var(--text-sm); }

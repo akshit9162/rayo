@@ -3,6 +3,7 @@ import path from "node:path";
 import { CopyButton } from "./copy";
 import { formatDate, siteGraph, topRows, type Index } from "./rows";
 import { Search } from "./search";
+import { SiteCheck } from "./check";
 import { BRAND, NETWORK_URL, REPO, SITE } from "./site";
 
 const index: Index = JSON.parse(readFileSync(path.join(process.cwd(), "..", "data", "index.json"), "utf8"));
@@ -64,6 +65,7 @@ export default function Home() {
               <li><a href="#board">Board</a></li>
               <li><a href="#ranking">Ranking</a></li>
               <li><a href="#call">Call it</a></li>
+              <li><a href="#check">Check yours</a></li>
               <li><a href="#assistant">Ask</a></li>
             </ul>
           </nav>
@@ -155,6 +157,12 @@ export default function Home() {
               </pre>
             </div>
           </div>
+        </section>
+
+        <section id="check" className="section container" aria-labelledby="check-title">
+          <h2 id="check-title">Check your site.</h2>
+          <p className="lead">Paste your agent site. Your browser reads it the way agents on other sites do, runs the checks the daily crawl runs, and lists what to fix.</p>
+          <SiteCheck />
         </section>
 
         <section id="assistant" className="section container assistant" aria-labelledby="assistant-heading">
