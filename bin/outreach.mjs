@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// Tell site owners what Rayo found: node bin/outreach.mjs [--send N] [--out dir]
+// Tell site owners what Rayo found: node bin/outreach.mjs [--send N] [--out dir] [--upstream checkout]
+// --upstream is a clone of cognizant-ai-labs/agentic-web (default ./upstream), used to find who added each site.
 // Without --send it writes every note to --out (default: outreach-preview/) and sends nothing.
-// With --send N it opens at most N GitHub issues, one per repo, and records each in data/outreach.json,
-// so no repo is ever written to twice, even after its owner closes the issue.
+// With --send N it sends at most N notes: an issue on the site's repo, or a comment on the agentic-web PR
+// that listed it. Each is recorded in data/outreach.json, so no target is written to twice.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { findings, notes } from "../src/outreach.mjs";
+import { addedBy, findings, notes } from "../src/outreach.mjs";
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i < 0 ? d : process.argv[i + 1]; };
 const send = Number(arg("--send", 0));
@@ -14,36 +15,68 @@ const LEDGER = "data/outreach.json";
 const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, "utf8")) : { about: "Repos Rayo has written to, once each. Never written to again.", contacted: [] };
 const index = JSON.parse(readFileSync("data/index.json", "utf8"));
 const date = index.generatedAt.slice(0, 10);
-const plan = notes(findings(index), { contacted: ledger.contacted, date });
-const gh = (...a) => execFileSync("gh", a, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+const gh = (...a) => execFileSync("gh", a, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 50_000_000 }).trim();
+const UPSTREAM = "cognizant-ai-labs/agentic-web";
+const LIST = "docs/agentic_websites.md";
+
+// Who added each site: for each URL on main, the commit that first wrote it (blame would name whoever
+// last reformatted the line) and that commit's merged PR; plus the lines each open PR adds.
+function listLines(checkout) {
+  const lines = [];
+  const git = (...a) => execFileSync("git", ["-C", checkout, ...a], { encoding: "utf8", maxBuffer: 50_000_000 }).trim();
+  const urls = new Set(git("show", `origin/main:${LIST}`).match(/https:\/\/[^\s|)\]]+/g));
+  const prOfSha = new Map();
+  for (const url of urls) {
+    const sha = git("log", "--reverse", "--format=%H", "-S", url, "origin/main", "--", LIST).split("\n")[0];
+    if (!sha) continue;
+    if (!prOfSha.has(sha)) prOfSha.set(sha, Number(gh("api", `repos/${UPSTREAM}/commits/${sha}/pulls`, "--jq", ".[0].number // 0")) || null);
+    lines.push({ text: `| | ${url} |`, pr: prOfSha.get(sha) });
+  }
+  for (const { number } of JSON.parse(gh("pr", "list", "-R", UPSTREAM, "--state", "open", "--limit", "100", "--json", "number"))) {
+    let file = false;
+    for (const l of gh("pr", "diff", String(number), "-R", UPSTREAM).split("\n")) {
+      if (l.startsWith("diff --git")) file = l.endsWith(`b/${LIST}`);
+      else if (file && l.startsWith("+|")) lines.push({ text: l.slice(1), pr: number });
+    }
+  }
+  return lines;
+}
+const adders = addedBy(listLines(arg("--upstream", "upstream")));
+// One comment per person: move each author's sites to their earliest PR.
+const authorOf = new Map([...new Set(adders.values())].map((pr) => [pr, gh("pr", "view", String(pr), "-R", UPSTREAM, "--json", "author", "--jq", ".author.login")]));
+const firstPr = new Map();
+for (const [pr, who] of [...authorOf].sort((a, b) => a[0] - b[0])) if (!firstPr.has(who)) firstPr.set(who, pr);
+for (const [site, pr] of adders) adders.set(site, firstPr.get(authorOf.get(pr)));
+const plan = notes(findings(index, { adders }), { contacted: ledger.contacted, date });
 
 if (!send) {
   mkdirSync(out, { recursive: true });
-  for (const n of plan) writeFileSync(`${out}/${n.repo.replace("/", "__")}.md`, `# ${n.title}\n\n${n.body}\n`);
-  const broken = plan.filter((n) => n.title.includes("can't")).length;
-  console.log(`${plan.length} repos to write to (${broken} must fix, ${plan.length - broken} rank tips only); previews in ${out}/`);
+  for (const n of plan) writeFileSync(`${out}/${n.to.replace(/[/#]/, "__")}.md`, `# ${n.title}\n\n${n.body}\n`);
+  const prs = plan.filter((n) => n.to.startsWith("pr#"));
+  const fix = (ns) => ns.filter((n) => n.title.includes("can't")).length;
+  console.log(`${plan.length - prs.length} repo issues (${fix(plan) - fix(prs)} must fix) and ${prs.length} PR comments (${fix(prs)} must fix); previews in ${out}/`);
   process.exit(0);
 }
 
 let sent = 0;
 for (const n of plan) {
   if (sent >= send) break;
-  let reason = null;
-  try {
-    const r = JSON.parse(gh("api", `repos/${n.repo}`, "--jq", "{has_issues, archived, full_name}"));
-    if (r.archived) reason = "archived";
-    else if (!r.has_issues) reason = "issues off";
-    else n.repo = r.full_name;
-  } catch { reason = "no such repo"; }
-  const entry = { repo: n.repo, date, sites: n.sites };
-  if (reason) entry.skipped = reason;
-  else {
-    entry.issue = gh("issue", "create", "-R", n.repo, "--title", n.title, "--body", n.body);
-    sent++;
-    console.log(entry.issue);
+  const entry = { to: n.to, date, sites: n.sites };
+  if (n.to.startsWith("pr#")) {
+    entry.comment = gh("pr", "comment", n.to.slice(3), "-R", UPSTREAM, "--body", n.body);
+  } else {
+    try {
+      const r = JSON.parse(gh("api", `repos/${n.to}`, "--jq", "{has_issues, archived}"));
+      if (r.archived) entry.skipped = "archived";
+      else if (!r.has_issues) entry.skipped = "issues off";
+    } catch { entry.skipped = "no such repo"; }
+    if (!entry.skipped) entry.issue = gh("issue", "create", "-R", n.to, "--title", n.title, "--body", n.body);
   }
   ledger.contacted.push(entry);
   writeFileSync(LEDGER, `${JSON.stringify(ledger, null, 1)}\n`);
-  if (!reason) execFileSync("sleep", ["20"]);
+  if (entry.skipped) { console.log(`skipped ${n.to}: ${entry.skipped}`); continue; }
+  sent++;
+  console.log(entry.issue ?? entry.comment);
+  execFileSync("sleep", ["20"]);
 }
-console.log(`sent ${sent}; ${plan.length - ledger.contacted.filter((c) => c.date === date).length} repos still to write to`);
+console.log(`sent ${sent}; ${plan.length - ledger.contacted.filter((c) => c.date === date).length} still to write to`);

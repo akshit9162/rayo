@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { findings, notes, repoOf } from "../src/outreach.mjs";
+import { addedBy, findings, notes, repoOf } from "../src/outreach.mjs";
 
 const check = (id, pass, detail = "x") => ({ id, pass, detail });
 const index = {
@@ -21,16 +21,16 @@ test("repoOf: crawl source first, then github.io addresses", () => {
 
 test("a site with nothing to fix gets no note; rank tips and misses do", () => {
   const f = findings(index);
-  assert.deepEqual(f.map((x) => x.repo).sort(), ["ann/pizza", "bob/shop", "dan/dan.github.io"]);
-  const shop = f.find((x) => x.repo === "bob/shop");
+  assert.deepEqual(f.map((x) => x.to).sort(), ["ann/pizza", "bob/shop", "dan/dan.github.io"]);
+  const shop = f.find((x) => x.to === "bob/shop");
   assert.equal(shop.required.length, 1);
   assert.equal(shop.improve.length, 1);
 });
 
 test("must-fix notes say so; tip-only notes say rank; each links its own check", () => {
   const n = notes(findings(index), { date: "2026-12-09" });
-  const shop = n.find((x) => x.repo === "bob/shop");
-  const pizza = n.find((x) => x.repo === "ann/pizza");
+  const shop = n.find((x) => x.to === "bob/shop");
+  const pizza = n.find((x) => x.to === "ann/pizza");
   assert.match(shop.title, /can't use/);
   assert.match(pizza.title, /rank higher/);
   assert.match(pizza.body, /\?check=https%3A%2F%2Fann\.github\.io%2Fpizza%2F#check/);
@@ -38,8 +38,8 @@ test("must-fix notes say so; tip-only notes say rank; each links its own check",
 });
 
 test("a repo already written to, in any letter case, is never written to again", () => {
-  const n = notes(findings(index), { date: "2026-12-09", contacted: [{ repo: "BOB/shop" }] });
-  assert.ok(!n.some((x) => x.repo === "bob/shop"));
+  const n = notes(findings(index), { date: "2026-12-09", contacted: [{ to: "BOB/shop" }] });
+  assert.ok(!n.some((x) => x.to === "bob/shop"));
 });
 
 test("sites with the same fixes share one list; injected text is never quoted back", () => {
@@ -57,4 +57,42 @@ test("sites with the same fixes share one list; injected text is never quoted ba
 test("a dead root on a host that serves a working site is not reported", () => {
   const f = findings({ networks: [index.networks[0]], misses: [{ base: "https://ann.github.io/", sources: [], status: 404 }] });
   assert.deepEqual(f.map((x) => x.site), ["https://ann.github.io/pizza/"]);
+});
+
+test("a site with no repo goes to the PR that added it, once", () => {
+  const adders = addedBy([
+    { text: "| Shop | https://shop.example/ | food |", pr: 12 },
+    { text: "| Shop | https://shop.example/ | food |", pr: 5 },
+    { text: "| Other | https://other.example/ | x |", pr: null },
+  ]);
+  assert.equal(adders.get("https://shop.example/"), 5);
+  assert.ok(!adders.has("https://other.example/"));
+  const idx = { networks: [{ site: "https://shop.example/", url: "s", name: "S", sources: ["list", "pr:#40"], checks: [check("honest", false)] }], misses: [] };
+  const [n] = notes(findings(idx, { adders }), { date: "2026-12-09" });
+  assert.equal(n.to, "pr#5");
+  assert.match(n.body, /This PR added/);
+  assert.doesNotMatch(n.body, /Close this issue/);
+  assert.equal(notes(findings(idx, { adders }), { date: "2026-12-09", contacted: [{ to: "pr#5" }] }).length, 0);
+});
+
+test("a site found only through a link goes to whoever runs the linking site", () => {
+  const idx = { networks: [
+    { site: "https://ann.github.io/lab/", url: "a", name: "A", sources: ["list"], checks: [check("honest", false)] },
+    { site: "https://peers.example/", url: "p", name: "P", sources: ["link:https://ann.github.io/lab/desk"], checks: [check("honest", false)] },
+    { site: "https://lost.example/", url: "l", name: "L", sources: ["link:https://nobody.example/x"], checks: [check("honest", false)] },
+  ], misses: [] };
+  const f = findings(idx);
+  assert.equal(f.find((x) => x.site === "https://peers.example/").to, "ann/lab");
+  assert.equal(f.find((x) => x.site === "https://lost.example/").to, null);
+});
+
+test("a GitHub page listed beside a site is not reported as a dead site", () => {
+  const f = findings({ networks: [], misses: [{ base: "https://github.com/someone/", sources: ["list"], status: 404 }] });
+  assert.equal(f.length, 0);
+});
+
+test("a dead address seen only on old PR branches is not reported", () => {
+  const miss = { base: "https://old.example/", sources: ["pr:#40", "pr:#41"], status: 402 };
+  assert.equal(findings({ networks: [], misses: [miss] }).length, 0);
+  assert.equal(findings({ networks: [], misses: [miss] }, { adders: new Map([["https://old.example/", 41]]) }).length, 1);
 });
