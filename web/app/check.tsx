@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import type { Check } from "./rows";
 import { CheckLine } from "./search";
 
@@ -50,14 +50,26 @@ export function SiteCheck() {
   const [indexed, setIndexed] = useState<Indexed>(null);
   const [error, setError] = useState("");
 
+  // ?check=<site> (the link in Rayo's notes to publishers) fills the box and runs the check on load.
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search).get("check");
+    if (!asked) return;
+    setUrl(asked);
+    void check(asked);
+  }, []);
+
   async function run(e: FormEvent) {
     e.preventDefault();
+    await check(url);
+  }
+
+  async function check(target: string) {
     setBusy(true);
     setError("");
     setResult(null);
     try {
       const mod = await import(/* webpackIgnore: true */ /* turbopackIgnore: true */ new URL("lib/check.mjs", document.baseURI).href);
-      const r: Result = await mod.checkSite(url, browserGet, { sha256 });
+      const r: Result = await mod.checkSite(target, browserGet, { sha256 });
       setResult(r);
       setIndexed(await inIndex(r.base).catch(() => null));
     } catch (err) {
