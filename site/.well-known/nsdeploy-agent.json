@@ -2,6 +2,14 @@
   "protocol": "nsdeploy-agent-mcp/v1",
   "network": "rayo",
   "front_man": "rayo_search",
-  "available": false,
-  "reason": "This is a static bundle; a public MCP facade requires an application host."
+  "available": true,
+  "url": "https://rayo-agent.boond-shop.workers.dev/mcp",
+  "a2a_agent_card": "https://rayo-agent.boond-shop.workers.dev/.well-known/agent-card.json",
+  "tools": [
+    "search_agentic_web",
+    "get_network_report",
+    "get_index_info",
+    "check_site"
+  ],
+  "note": "The same reads the bridge shares, served from a Cloudflare Worker (worker/ in the repo). MCP clients only: requests with an Origin header are refused."
 }

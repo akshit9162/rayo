@@ -29,6 +29,15 @@ Agent sites describe themselves; Rayo crawls the links between them and ranks ea
 4. **Hand off.** "Hand it to the top agent" gives the job to the best match's agent instead of opening its page. The page binds the network's `chosen_agent` slot to that site's network URL and sends the job to Rayo's assistant; the runtime asks the visitor on a card before contacting the site, and a booking or order opens in the site's own window.
 5. **Serve** as an agent site. The page has a search box and an assistant. Its three reads (`search_agentic_web`, `get_network_report`, `get_index_info`) are shared with every site (`"*"`) through the bridge, so any agent site can list Rayo as a tool.
 
+## Call it from MCP or A2A
+
+The same reads, plus `check_site`, are served by a Cloudflare Worker (`worker/`):
+
+- **MCP** (streamable HTTP, stateless): `https://rayo-agent.boond-shop.workers.dev/mcp`. Tools: `search_agentic_web`, `get_network_report`, `get_index_info`, `check_site`. Requests that carry an `Origin` header are refused, as the MCP spec asks; browsers use the bridge instead.
+- **A2A** (v0.3, JSON-RPC): card at `https://rayo-agent.boond-shop.workers.dev/.well-known/agent-card.json`. Send a job in plain words to search, or `check <site>` to check a site. Each reply has a text part and the full result as a data part.
+
+Deploy with `cd worker && npx wrangler deploy`. It reads the published `data/index.json` and keeps no state.
+
 ## For publishers
 
 - **Check your site:** paste it into [Check your site](https://akshit9162.github.io/rayo/#check), or run `node bin/check.mjs https://your-site.example/`. It reads your site the way the crawl does and lists what must be fixed and what would rank higher.

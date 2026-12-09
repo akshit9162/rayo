@@ -1,0 +1,8 @@
+# Rayo as an MCP server and an A2A agent: the same reads the site shares through its bridge,
+# plus check_site. Reads the published index; holds no state and no secrets.
+name = "rayo-agent"
+main = "src/worker.mjs"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE = "https://akshit9162.github.io/rayo/"

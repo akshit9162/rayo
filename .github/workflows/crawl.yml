@@ -72,6 +72,8 @@ jobs:
           git clone --depth 1 https://github.com/cognizant-ai-labs/agentic-web.git upstream
           node upstream/skills/agentify-website/scripts/build_network.mjs site/rayo.hocon --manifest site/agent-manifest.json --check
       - run: npm test
+      - name: Test the MCP and A2A worker
+        run: npm test --prefix worker
       - name: Build the page (Next.js export around the agent bundle in site/)
         env:
           PAGES_BASE_PATH: /rayo

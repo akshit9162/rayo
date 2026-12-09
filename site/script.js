@@ -3,7 +3,8 @@
 // agents (bridge/bridge-actions.js) all call SearchPage, so they share one set of rules.
 import { prepare, search } from "./lib/search.mjs";
 
-const INDEX_URL = new URL("./data/index.json", import.meta.url).href;
+// Resolved on first use: in a Cloudflare Worker (worker/) import.meta.url is not a URL, and the worker passes its index in.
+const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
 const MAX_LIMIT = 10;
 
 /**
@@ -26,7 +27,7 @@ export class SearchPage {
   /** Fetch data/index.json once. */
   async load() {
     if (this.index) return this;
-    this.loading ??= fetch(INDEX_URL).then(async (r) => {
+    this.loading ??= fetch(indexUrl()).then(async (r) => {
       if (!r.ok) throw new Error(`The index answered ${r.status}.`);
       return this.useIndex(await r.json());
     });
@@ -37,7 +38,7 @@ export class SearchPage {
   async info() {
     await this.load();
     const { generatedAt, stats, weights, penalties } = this.index;
-    return { builtAt: generatedAt, ...stats, weights, penalties, page: new URL("./", INDEX_URL).href.replace(/data\/$/, "") };
+    return { builtAt: generatedAt, ...stats, weights, penalties, page: new URL("./", indexUrl()).href.replace(/data\/$/, "") };
   }
 
   /**

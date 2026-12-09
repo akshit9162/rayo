@@ -1,0 +1,204 @@
+// Rayo as an MCP server (POST /mcp) and an A2A agent (card at /.well-known/agent-card.json, JSON-RPC at
+// POST /a2a). The reads are the site's own SearchPage over the published index, so every caller (the
+// page, the bridge, MCP and A2A) gets the same answers. check_site runs the crawl's checks on one site.
+import { SearchPage } from "../../site/script.js";
+import { checkSite } from "../../src/check.mjs";
+
+const MCP_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"];
+const MAX_BODY = 1_000_000;
+const INDEX_TTL_MS = 10 * 60_000;
+
+const TOOLS = [
+  {
+    name: "search_agentic_web",
+    description: "Search Rayo's crawled index of open agentic websites for a job, such as \"order pizza\" or \"check a contract\". Returns up to 10 networks, best first, with the networkUrl another agent site calls, the score, whether it can act or only talk, failed checks and probe results.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["query"], properties: {
+      query: { type: "string", minLength: 2, maxLength: 200, description: "The job in a few plain words." },
+      limit: { type: "integer", minimum: 1, maximum: 10 },
+      mustAct: { type: "boolean", description: "Only sites that can book, order or write." },
+      callableOnly: { type: "boolean", description: "Only networks another site can load (CORS open)." },
+    } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: "get_network_report",
+    description: "Every check and signal for one network from a search result: conformance, integrity, safety, probes, links from other sites, shared actions and what it cannot do.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["networkUrl"], properties: { networkUrl: { type: "string", minLength: 8, maxLength: 400 } } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: "get_index_info",
+    description: "When the index was built, how many sites, networks and links it holds, and the ranking weights and penalties.",
+    inputSchema: { type: "object", additionalProperties: false, properties: {} },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: "check_site",
+    description: "Read one agent site the way Rayo's daily crawl does and list what must be fixed for it to be indexed and what would rank it higher. Reads the site's public files only.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["url"], properties: { url: { type: "string", minLength: 4, maxLength: 400, description: "The site, a page on it, or its agent-manifest.json." } } },
+    annotations: { readOnlyHint: true, openWorldHint: true },
+  },
+];
+
+let cached = null;
+async function page(env) {
+  if (cached && Date.now() - cached.at < INDEX_TTL_MS) return cached.page;
+  const r = await fetch(new URL("data/index.json", env.SITE), { cf: { cacheTtl: 600 } });
+  if (!r.ok) throw new Error(`the index answered HTTP ${r.status}`);
+  const p = new SearchPage().useIndex(await r.json());
+  p.info = async () => ({ builtAt: p.index.generatedAt, ...p.index.stats, weights: p.index.weights, penalties: p.index.penalties, page: env.SITE });
+  cached = { at: Date.now(), page: p };
+  return p;
+}
+
+// Public HTTPS GETs only, size-capped; a site's files are parsed, never echoed back.
+async function siteGet(url) {
+  try {
+    if (!url.startsWith("https://")) return { ok: false, status: 0, finalUrl: url, error: "only https URLs are read" };
+    const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(10_000), headers: { "user-agent": "RayoCheck/1 (+https://akshit9162.github.io/rayo/)" } });
+    const text = (await r.text()).slice(0, 2_000_000);
+    let json = null;
+    try { json = JSON.parse(text); } catch {}
+    return { ok: r.ok, status: r.status, finalUrl: r.url, cors: r.headers.get("access-control-allow-origin"), json, text, lastModified: r.headers.get("last-modified") };
+  } catch (e) {
+    return { ok: false, status: 0, finalUrl: url, error: e?.name === "TimeoutError" ? "timeout" : "no answer" };
+  }
+}
+
+async function sha256(text) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text ?? ""));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+export async function callTool(env, name, args = {}) {
+  if (name === "check_site") return checkSite(String(args.url ?? ""), siteGet, { sha256 });
+  const p = await page(env);
+  if (name === "search_agentic_web") return p.search(args);
+  if (name === "get_network_report") return p.report(args);
+  if (name === "get_index_info") return p.info();
+  return null;
+}
+
+const rpc = (id, result) => ({ jsonrpc: "2.0", id, result });
+const rpcError = (id, code, message) => ({ jsonrpc: "2.0", id: id ?? null, error: { code, message } });
+const json = (body, status = 200, headers = {}) => new Response(body === null ? null : JSON.stringify(body), { status, headers: { "content-type": "application/json", ...headers } });
+
+async function readJson(request) {
+  const text = await request.text();
+  if (text.length > MAX_BODY) return { error: rpcError(null, -32600, "request too large") };
+  try {
+    return { body: JSON.parse(text) };
+  } catch {
+    return { error: rpcError(null, -32700, "parse error") };
+  }
+}
+
+async function mcp(request, env) {
+  // MCP over HTTP must refuse foreign Origins (DNS rebinding); MCP clients send none.
+  if (request.headers.get("origin")) return json(rpcError(null, -32600, "browser requests are not accepted; use the agent site's bridge"), 403);
+  if (request.method !== "POST") return json(rpcError(null, -32600, "POST JSON-RPC to this URL"), 405, { allow: "POST" });
+  const { body, error } = await readJson(request);
+  if (error) return json(error, 400);
+  if (Array.isArray(body)) return json(rpcError(null, -32600, "batches are not supported"), 400);
+  const { id, method, params } = body ?? {};
+  if (id === undefined || id === null) return new Response(null, { status: 202 }); // notification
+  if (method === "initialize") {
+    const asked = params?.protocolVersion;
+    return json(rpc(id, {
+      protocolVersion: MCP_VERSIONS.includes(asked) ? asked : MCP_VERSIONS[0],
+      capabilities: { tools: { listChanged: false } },
+      serverInfo: { name: "rayo", title: "Rayo: search the open agentic web", version: "1.0.0" },
+      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. Everything here only reads.",
+    }));
+  }
+  if (method === "ping") return json(rpc(id, {}));
+  if (method === "tools/list") return json(rpc(id, { tools: TOOLS }));
+  if (method === "tools/call") {
+    if (!TOOLS.some((t) => t.name === params?.name)) return json(rpcError(id, -32602, `unknown tool ${String(params?.name).slice(0, 60)}`));
+    try {
+      const out = await callTool(env, params.name, params.arguments ?? {});
+      const failed = out && out.ok === false;
+      return json(rpc(id, { content: [{ type: "text", text: JSON.stringify(out) }], structuredContent: out, isError: failed }));
+    } catch (e) {
+      return json(rpc(id, { content: [{ type: "text", text: `failed: ${e.message}` }], isError: true }));
+    }
+  }
+  return json(rpcError(id, -32601, "method not found"));
+}
+
+function agentCard(env, base) {
+  return {
+    protocolVersion: "0.3.0",
+    name: "Rayo",
+    description: "Search engine for the open agentic web: finds agent sites for a job, ranked on evidence, explains a ranking, and checks a publisher's own site.",
+    url: new URL("/a2a", base).href,
+    preferredTransport: "JSONRPC",
+    version: "1.0.0",
+    provider: { organization: "Rayo", url: env.SITE },
+    documentationUrl: env.SITE,
+    capabilities: { streaming: false, pushNotifications: false },
+    defaultInputModes: ["text/plain", "application/json"],
+    defaultOutputModes: ["text/plain", "application/json"],
+    skills: [
+      { id: "search", name: "Search the agentic web", description: "Say a job in a few words; get ranked agent sites with their evidence.", tags: ["search"], examples: ["order pizza", "check a rental contract"] },
+      { id: "check", name: "Check an agent site", description: "Say 'check <site url>'; get what to fix for Rayo to index and rank it.", tags: ["conformance"], examples: ["check https://example.com/"] },
+    ],
+  };
+}
+
+// One turn: "check <url>" runs check_site, anything else searches. The reply carries a short text and the full data.
+async function a2aReply(env, message) {
+  const parts = message?.parts ?? [];
+  const text = parts.filter((p) => p.kind === "text").map((p) => p.text).join(" ").trim();
+  const data = parts.find((p) => p.kind === "data")?.data;
+  // "check example.com" checks a site; "check a rental contract" is a search, so the word after "check" must look like a domain.
+  const checkUrl = data?.checkSite ?? text.match(/^check\s+((?:https?:\/\/)?[a-z0-9-]+(?:\.[a-z0-9-]+)+\S*)/i)?.[1];
+  let summary;
+  let out;
+  if (checkUrl) {
+    out = await callTool(env, "check_site", { url: checkUrl });
+    summary = out.found
+      ? `${out.base}: ${out.required.length ? `must fix ${out.required.length}: ${out.required.join(" ")}` : "every required check passes."}${out.improve.length ? ` Would rank higher: ${out.improve.join(" ")}` : ""}`
+      : `${out.base}: ${out.required.join(" ")}`;
+  } else {
+    out = await callTool(env, "search_agentic_web", { query: data?.query ?? text, limit: data?.limit ?? 5 });
+    summary = !out.ok ? out.reason
+      : out.results.length ? out.results.map((r, i) => `${i + 1}. ${r.name} (${r.score}): ${r.networkUrl}`).join("\n")
+        : "No agent site in the index matches that job.";
+  }
+  return {
+    kind: "message",
+    role: "agent",
+    messageId: crypto.randomUUID(),
+    ...(message?.contextId && { contextId: message.contextId }),
+    parts: [{ kind: "text", text: summary }, { kind: "data", data: out }],
+  };
+}
+
+async function a2a(request, env) {
+  if (request.method !== "POST") return json(rpcError(null, -32600, "POST JSON-RPC to this URL"), 405, { allow: "POST" });
+  const { body, error } = await readJson(request);
+  if (error) return json(error, 400);
+  const { id, method, params } = body ?? {};
+  if (method === "message/send" || method === "SendMessage") {
+    try {
+      return json(rpc(id ?? null, await a2aReply(env, params?.message)));
+    } catch (e) {
+      return json(rpcError(id, -32603, `failed: ${e.message}`));
+    }
+  }
+  if (method === "tasks/get" || method === "tasks/cancel") return json(rpcError(id, -32001, "Rayo answers in one message and keeps no tasks"));
+  return json(rpcError(id, -32601, "method not found"));
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === "/mcp") return mcp(request, env);
+    if (url.pathname === "/a2a") return a2a(request, env);
+    if (url.pathname === "/.well-known/agent-card.json" || url.pathname === "/.well-known/agent.json")
+      return json(agentCard(env, url.origin), 200, { "access-control-allow-origin": "*" });
+    if (url.pathname === "/") return json({ name: "Rayo agent", mcp: new URL("/mcp", url.origin).href, a2a: new URL("/.well-known/agent-card.json", url.origin).href, site: env.SITE });
+    return json({ error: "not found" }, 404);
+  },
+};
