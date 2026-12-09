@@ -32,7 +32,8 @@ export function siteBase(input) {
   return normalizeBase(u.href);
 }
 
-function missFixes(base, miss) {
+/** A site the crawl could not read -> what to change. */
+export function missFixes(base, miss) {
   const manifest = new URL("agent-manifest.json", base).href;
   if (miss.status === 404) return [`No agent-manifest.json at ${manifest}. If a plugin or widget update moved it, publish it again at that path.`];
   if (!miss.status) return [`${manifest} could not be read (${miss.error ?? "no answer"}). The site may be down, or it does not send "Access-Control-Allow-Origin: *", which agents on other sites need.`];
@@ -50,21 +51,27 @@ export async function checkSite(input, get, { sha256, now = new Date() }) {
   if (r.miss) return { base, found: false, miss: r.miss, networks: [], required: missFixes(base, r.miss), improve: [] };
 
   const index = buildIndex({ sites: [r.site], edges: r.edges, misses: [] }, { now });
-  const required = [];
-  const improve = [];
-  if (!index.networks.length) required.push("The manifest lists no networks. Add at least one network with a front_man and its definition URL.");
-  for (const n of index.networks) {
-    for (const c of n.checks) {
-      if (c.pass !== false || !ADVICE[c.id]) continue;
-      const fix = `${index.networks.length > 1 ? `${n.name}: ` : ""}${ADVICE[c.id](c.detail)}`;
-      (REQUIRED.has(c.id) ? required : improve).push(fix);
-    }
-  }
+  const { required, improve } = fixesFor(index.networks);
   return {
     base: r.site.base,
     found: true,
     networks: index.networks.map((n) => ({ url: n.url, name: n.name, checks: n.checks.filter((c) => c.id !== "links") })),
-    required: [...new Set(required)],
-    improve: [...new Set(improve)],
+    required,
+    improve,
   };
+}
+
+/** Indexed networks of one site -> { required, improve }: one fix per failing check. */
+export function fixesFor(networks) {
+  const required = [];
+  const improve = [];
+  if (!networks.length) required.push("The manifest lists no networks. Add at least one network with a front_man and its definition URL.");
+  for (const n of networks) {
+    for (const c of n.checks) {
+      if (c.pass !== false || !ADVICE[c.id]) continue;
+      const fix = `${networks.length > 1 ? `${n.name}: ` : ""}${ADVICE[c.id](c.detail)}`;
+      (REQUIRED.has(c.id) ? required : improve).push(fix);
+    }
+  }
+  return { required: [...new Set(required)], improve: [...new Set(improve)] };
 }
