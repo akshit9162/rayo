@@ -1,0 +1,70 @@
+// "Check my site": read one agent site the way the crawl does, score it with the crawl's own checks,
+// and turn every failing check into a fix. Plain ESM with no Node APIs: the check page runs it in the
+// browser and bin/check.mjs runs it in Node.
+
+import { visit } from "./visit.mjs";
+import { buildIndex } from "./rank.mjs";
+import { normalizeBase } from "./parse.mjs";
+
+// Checks a site must pass to be indexed and found, then checks that only raise its rank.
+const REQUIRED = new Set(["manifest", "definition", "cors", "integrity", "safety"]);
+const ADVICE = {
+  manifest: (d) => `Fix agent-manifest.json: ${d}.`,
+  definition: (d) => `Fix the network definition: ${d}.`,
+  cors: (d) => `Serve agent-manifest.json and every network definition with "Access-Control-Allow-Origin: *" so agents on other sites can read them (now: ${d}).`,
+  integrity: (d) => `The declared digest or claim does not hold: ${d}. Publish a fresh digest after each change.`,
+  safety: (d) => `Remove text aimed at other agents, rankers or keys: ${d}. It cuts the rank to a third.`,
+  live_for_callers: () => `Share at least one read action with "*" in bridge/bridge-actions.js, so any agent site can call you live.`,
+  acts: () => `Add a site or bridge action that books, orders or writes, so agents can get the job done with you.`,
+  honest: () => `List what your agent cannot do in its grounding rules; honest limits rank higher.`,
+  original: (d) => `This network ${d}. Describe what is different about yours.`,
+};
+
+/** A pasted URL (site, page or manifest) -> the site base the crawl would read. */
+export function siteBase(input) {
+  let url = String(input ?? "").trim();
+  if (!/^https?:\/\//i.test(url)) url = `https://${url}`;
+  const u = new URL(url);
+  u.search = "";
+  u.hash = "";
+  if (/\/agent-manifest\.json$/i.test(u.pathname)) u.pathname = u.pathname.replace(/agent-manifest\.json$/i, "");
+  else if (!u.pathname.endsWith("/")) u.pathname = u.pathname.replace(/[^/]*$/, "");
+  return normalizeBase(u.href);
+}
+
+function missFixes(base, miss) {
+  const manifest = new URL("agent-manifest.json", base).href;
+  if (miss.status === 404) return [`No agent-manifest.json at ${manifest}. If a plugin or widget update moved it, publish it again at that path.`];
+  if (!miss.status) return [`${manifest} could not be read (${miss.error ?? "no answer"}). The site may be down, or it does not send "Access-Control-Allow-Origin: *", which agents on other sites need.`];
+  if (miss.status >= 500) return [`${manifest} answered HTTP ${miss.status}. The crawl keeps the last good record for a while, then drops the site.`];
+  return [`${manifest} must be JSON served with HTTP 200 (got ${miss.error ?? `HTTP ${miss.status}`}).`];
+}
+
+/**
+ * -> { base, found, miss?, networks: [{ url, name, checks }], required: [fix], improve: [fix] }
+ * get(url) -> { ok, status, finalUrl, cors, json, text, error }; sha256(text) -> Promise<hex>.
+ */
+export async function checkSite(input, get, { sha256, now = new Date() }) {
+  const base = siteBase(input);
+  const r = await visit(base, get, { sha256 });
+  if (r.miss) return { base, found: false, miss: r.miss, networks: [], required: missFixes(base, r.miss), improve: [] };
+
+  const index = buildIndex({ sites: [r.site], edges: r.edges, misses: [] }, { now });
+  const required = [];
+  const improve = [];
+  if (!index.networks.length) required.push("The manifest lists no networks. Add at least one network with a front_man and its definition URL.");
+  for (const n of index.networks) {
+    for (const c of n.checks) {
+      if (c.pass !== false || !ADVICE[c.id]) continue;
+      const fix = `${index.networks.length > 1 ? `${n.name}: ` : ""}${ADVICE[c.id](c.detail)}`;
+      (REQUIRED.has(c.id) ? required : improve).push(fix);
+    }
+  }
+  return {
+    base: r.site.base,
+    found: true,
+    networks: index.networks.map((n) => ({ url: n.url, name: n.name, checks: n.checks.filter((c) => c.id !== "links") })),
+    required: [...new Set(required)],
+    improve: [...new Set(improve)],
+  };
+}
