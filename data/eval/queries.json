@@ -34,7 +34,7 @@
     { "q": "buy bread and celebration cakes", "relevant": { "sunny_bak": 2 } },
     { "q": "cake but not pizza", "relevant": { "sunny_bak": 2 } },
     { "q": "AI company that builds hybrid quantum agents", "relevant": { "yabloko_site_guide": 2 } },
-    { "q": "what is the worldwide agentic web", "relevant": { "standards_map": 1 } },
+    { "q": "what is the worldwide agentic web", "relevant": { "worldwideagenticweb.org": 2, "standards_map": 1 } },
     { "q": "published passage checked against its digest", "relevant": { "brief_desk": 2, "pattern_cards": 1, "standards_map": 1 } },
     { "q": "send flowers", "relevant": {} },
     { "q": "book a flight to Paris", "relevant": { "travel-desk": 1 } },
