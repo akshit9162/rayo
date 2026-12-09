@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T14:32:02.654Z",
+ "generatedAt": "2026-12-09T16:27:31.757Z",
  "weights": {
   "probes": 0.3,
   "conformance": 0.25,
@@ -16,11 +16,11 @@
   "copy": 0.5
  },
  "stats": {
-  "sites": 247,
-  "networks": 289,
-  "edges": 411,
-  "misses": 75,
-  "probed": 112
+  "sites": 252,
+  "networks": 294,
+  "edges": 416,
+  "misses": 79,
+  "probed": 111
  },
  "networks": [
   {
@@ -141,7 +141,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -155,13 +155,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -292,7 +294,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -304,13 +306,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -428,7 +432,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -440,13 +444,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -557,7 +563,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -569,246 +575,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
-    "pr:#99"
-   ]
-  },
-  {
-   "url": "https://retrofit.thecreativetoken.com/retrofit_guide",
-   "name": "retrofit_guide",
-   "site": "https://retrofit.thecreativetoken.com/",
-   "brand": "Retrofit assistant",
-   "description": "Ask about Retrofit and the open agentic web, or how ready a public website is for AI agents.",
-   "sampleQueries": [
-    "What does Retrofit do?",
-    "What is the open agentic web?",
-    "How ready is example.com for AI agents?",
-    "What should I fix first on my site?"
-   ],
-   "tags": [
-    "agentified-website"
-   ],
-   "agents": [
-    {
-     "name": "retrofit_guide",
-     "description": "Explains Retrofit, the open agentic web and a website's agent-readiness score."
-    },
-    {
-     "name": "readiness_specialist",
-     "description": "Gets Retrofit's agent-readiness score for one public website and returns the result with every check."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "The partner cannot see this chat or use its own site's tools, so ask only what it can answer, and never include names, emails, phone numbers or booking codes."
-   ],
-   "siteActions": [
-    "score_site"
-   ],
-   "sharedActions": [
-    {
-     "name": "score_site",
-     "effect": "read"
-    }
-   ],
-   "digest": "6b43b0f35575529593351c27bdad020457af8511e33c5ee0349e134fc4682f1c",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "2 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": true,
-     "detail": "shares score_site with any site"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: score_site"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.5848042211672414,
-    "live": 1,
-    "acts": 0.5,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.84,
-   "inbound": [
-    "https://demo-harbor.thecreativetoken.com/"
-   ],
-   "sources": [
-    "github:juan294/retrofit",
-    "link:https://demo-harbor.thecreativetoken.com/harbor_loop",
-    "list",
-    "peer:https://demo-harbor.thecreativetoken.com/",
-    "pr:#107",
-    "pr:#116",
-    "pr:#128",
-    "pr:#137",
-    "pr:#149",
-    "pr:#165",
-    "pr:#166",
-    "pr:#167",
-    "pr:#99"
-   ]
-  },
-  {
-   "url": "https://retrofit.thecreativetoken.com/retrofit_conformance",
-   "name": "retrofit_conformance",
-   "site": "https://retrofit.thecreativetoken.com/",
-   "brand": "Retrofit assistant",
-   "description": "Conformance fixtures: one working peer network and three that must fail safely. See https://retrofit.thecreativetoken.com/conformance.",
-   "sampleQueries": [
-    "Ask the Harbor tours demo what tours it offers.",
-    "Call the invalid network.",
-    "Call the loop network.",
-    "Call the denied network."
-   ],
-   "tags": [],
-   "agents": [
-    {
-     "name": "conformance_guide",
-     "description": "Runs Retrofit's conformance fixtures: one working peer network and three that must fail safely."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [
-    "score_site"
-   ],
-   "sharedActions": [
-    {
-     "name": "score_site",
-     "effect": "read"
-    }
-   ],
-   "digest": "4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": true,
-     "detail": "shares score_site with any site"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "site actions: score_site"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.5848042211672414,
-    "live": 1,
-    "acts": 0.5,
-    "honest": 0,
-    "fresh": 1
-   },
-   "penalty": 1,
-   "score": 0.838,
-   "inbound": [
-    "https://demo-harbor.thecreativetoken.com/"
-   ],
-   "sources": [
-    "github:juan294/retrofit",
-    "link:https://demo-harbor.thecreativetoken.com/harbor_loop",
-    "list",
-    "peer:https://demo-harbor.thecreativetoken.com/",
-    "pr:#107",
-    "pr:#116",
-    "pr:#128",
-    "pr:#137",
-    "pr:#149",
-    "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -916,7 +691,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1034,7 +809,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1602895758973849,
+    "links": 0.16030526327864802,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1050,13 +825,15 @@
     "link:https://boond-shop.boond-shop.workers.dev/boond",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -1321,7 +1098,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.15375559510134995,
+    "links": 0.15377068597395188,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1335,13 +1112,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -1456,7 +1235,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1577,7 +1356,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.09925418967614286,
+    "links": 0.09926383190714345,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1594,13 +1373,15 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -1705,7 +1486,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1717,13 +1498,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -1838,7 +1621,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -1952,7 +1735,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2072,7 +1855,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2188,7 +1971,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2306,7 +2089,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2424,7 +2207,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2542,7 +2325,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -2660,7 +2443,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -2791,7 +2574,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2804,13 +2587,15 @@
     "github:andreibesleaga/AgenticSystemCore.com",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -2916,7 +2701,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -2928,13 +2713,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -3059,7 +2846,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12086903446418168,
+    "links": 0.12088079896201381,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3073,13 +2860,129 @@
    "sources": [
     "github:mevlanayalcin/disruption-ledger",
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
+   ]
+  },
+  {
+   "url": "https://retrofit.thecreativetoken.com/retrofit_conformance",
+   "name": "retrofit_conformance",
+   "site": "https://retrofit.thecreativetoken.com/",
+   "brand": "Retrofit assistant",
+   "description": "Conformance fixtures: one working peer network and three that must fail safely. See https://retrofit.thecreativetoken.com/conformance.",
+   "sampleQueries": [
+    "Ask the Harbor tours demo what tours it offers.",
+    "Call the invalid network.",
+    "Call the loop network.",
+    "Call the denied network."
+   ],
+   "tags": [],
+   "agents": [
+    {
+     "name": "conformance_guide",
+     "description": "Runs Retrofit's conformance fixtures: one working peer network and three that must fail safely."
+    }
+   ],
+   "cannotDo": [],
+   "siteActions": [
+    "score_site"
+   ],
+   "sharedActions": [
+    {
+     "name": "score_site",
+     "effect": "read"
+    }
+   ],
+   "digest": "4bfb601c3d02d5d14b0cbd938397fcd5f37430f7ab82609575b7d9f4d03a8fb2",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares score_site with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: score_site"
+    },
+    {
+     "id": "honest",
+     "pass": false,
+     "detail": "publishes no can't-do list"
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.1764647222527246,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 0,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.776,
+   "inbound": [
+    "https://demo-harbor.thecreativetoken.com/"
+   ],
+   "sources": [
+    "github:juan294/retrofit",
+    "link:https://demo-harbor.thecreativetoken.com/harbor_loop",
+    "list",
+    "peer:https://demo-harbor.thecreativetoken.com/",
+    "pr:#107",
+    "pr:#128",
+    "pr:#137",
+    "pr:#149",
+    "pr:#165",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
+    "pr:#99"
    ]
   },
   {
@@ -3176,7 +3079,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.43850728520884547,
+    "links": 0.43855046214328647,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -3201,13 +3104,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -3329,7 +3234,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08454638677465955,
+    "links": 0.08455458871915386,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3345,13 +3250,15 @@
     "link:https://cocvn157.github.io/meshweave-studio/meshweave_composer",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -3469,7 +3376,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.07382025427192035,
+    "links": 0.07382740584172497,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3484,13 +3391,15 @@
     "link:https://cocvn157.github.io/meshweave-studio/meshweave_composer",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -3609,7 +3518,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -3621,13 +3530,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -3741,7 +3652,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3753,13 +3664,138 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
+    "pr:#99"
+   ]
+  },
+  {
+   "url": "https://retrofit.thecreativetoken.com/retrofit_guide",
+   "name": "retrofit_guide",
+   "site": "https://retrofit.thecreativetoken.com/",
+   "brand": "Retrofit assistant",
+   "description": "Ask about Retrofit and the open agentic web, or how ready a public website is for AI agents.",
+   "sampleQueries": [
+    "What does Retrofit do?",
+    "What is the open agentic web?",
+    "How ready is example.com for AI agents?",
+    "What should I fix first on my site?"
+   ],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "retrofit_guide",
+     "description": "Explains Retrofit, the open agentic web and a website's agent-readiness score."
+    },
+    {
+     "name": "readiness_specialist",
+     "description": "Gets Retrofit's agent-readiness score for one public website and returns the result with every check."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "The partner cannot see this chat or use its own site's tools, so ask only what it can answer, and never include names, emails, phone numbers or booking codes."
+   ],
+   "siteActions": [
+    "score_site"
+   ],
+   "sharedActions": [
+    {
+     "name": "score_site",
+     "effect": "read"
+    }
+   ],
+   "digest": "6b43b0f35575529593351c27bdad020457af8511e33c5ee0349e134fc4682f1c",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "2 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares score_site with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: score_site"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.1764647222527246,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.752,
+   "inbound": [
+    "https://demo-harbor.thecreativetoken.com/"
+   ],
+   "sources": [
+    "github:juan294/retrofit",
+    "link:https://demo-harbor.thecreativetoken.com/harbor_loop",
+    "list",
+    "peer:https://demo-harbor.thecreativetoken.com/",
+    "pr:#107",
+    "pr:#128",
+    "pr:#137",
+    "pr:#149",
+    "pr:#165",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -3865,7 +3901,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.33169470095412934,
+    "links": 0.33172713609686116,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -3885,13 +3921,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -4006,7 +4044,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.14076171855804517,
+    "links": 0.140775598936272,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4018,7 +4056,12 @@
     "https://taffy92.github.io/pantryguard-desk/"
    ],
    "sources": [
-    "pr:#167"
+    "list",
+    "pr:#149",
+    "pr:#167",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -4124,7 +4167,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.1066589133836889,
+    "links": 0.10666934889150356,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4219,7 +4262,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4341,7 +4384,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4463,7 +4506,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4585,7 +4628,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4715,7 +4758,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4837,7 +4880,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -4959,7 +5002,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5081,7 +5124,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5203,7 +5246,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5325,7 +5368,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5447,7 +5490,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5569,7 +5612,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -5657,7 +5700,7 @@
      "effect": "read"
     }
    ],
-   "digest": "1820eaa100575eebd085e79dba3f6209217662ad40ff3f37b2d4475a5f12d50f",
+   "digest": "deebfa310cd46f3b825fe6225922b455a00e99933635b959866db571d2466a66",
    "checks": [
     {
      "id": "manifest",
@@ -5713,7 +5756,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5773,7 +5816,7 @@
      "effect": "read"
     }
    ],
-   "digest": "5fb18495a50219b7aeccdafcf9a5f09f5f775e7a3aa80eada4081a9ab168a576",
+   "digest": "2947c19495df53ffde69c7259153eba34b3a962f548a5a207fbb24c6e51e3449",
    "checks": [
     {
      "id": "manifest",
@@ -5829,7 +5872,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5942,7 +5985,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -5953,13 +5996,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -6077,7 +6122,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6088,13 +6133,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -6214,7 +6261,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6329,7 +6376,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6439,7 +6486,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -6451,13 +6498,15 @@
    "sources": [
     "github:shineyrbl-byte/second-helping",
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -6585,7 +6634,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6596,10 +6645,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -6714,7 +6766,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -6725,10 +6777,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -6827,7 +6882,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.3465150615077176,
+    "links": 0.3465124501048066,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -6840,105 +6895,6 @@
    ],
    "sources": [
     "link:https://hybrid.gemihub.net/reservation_finder"
-   ]
-  },
-  {
-   "url": "https://demo-harbor.thecreativetoken.com/harbor_tours",
-   "name": "harbor_tours",
-   "site": "https://demo-harbor.thecreativetoken.com/",
-   "brand": "Harbor tours demo",
-   "description": "Ask about the fictional tours of the Harbor tours demo site.",
-   "sampleQueries": [
-    "What tours do you offer?",
-    "When does the sunset sail leave?",
-    "Can I book a tour here?"
-   ],
-   "tags": [],
-   "agents": [
-    {
-     "name": "harbor_guide",
-     "description": "Answers questions about the tours of the Harbor tours demo site."
-    },
-    {
-     "name": "tour_specialist",
-     "description": "Gives the facts about the fictional tours of the Harbor tours demo site."
-    }
-   ],
-   "cannotDo": [
-    "It does not run in storms."
-   ],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "581a73bc9140e545665b384cc72780cdbfcc000f12d6850e9994d3c75fa7a367",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "2 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "It does not run in storms."
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.6136852408389779,
-    "live": 0,
-    "acts": 0,
-    "honest": 1,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.717,
-   "inbound": [
-    "https://retrofit-lake.vercel.app/",
-    "https://retrofit.thecreativetoken.com/"
-   ],
-   "sources": [
-    "link:https://retrofit-lake.vercel.app/retrofit_conformance"
    ]
   },
   {
@@ -7038,7 +6994,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.09437867490217049,
+    "links": 0.09438783969013033,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7055,13 +7011,15 @@
     "link:https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -7162,7 +7120,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7283,7 +7241,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2531256196380995,
+    "links": 0.2531503464060068,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7310,13 +7268,15 @@
     "peer:https://kevin9327.github.io/license-ledger/",
     "peer:https://open-agentic-web.vercel.app/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -7416,7 +7376,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7543,7 +7503,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7642,7 +7602,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7753,7 +7713,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7871,7 +7831,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -7971,7 +7931,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8093,7 +8053,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8197,7 +8157,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8311,7 +8271,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8420,7 +8380,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8530,7 +8490,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -8650,7 +8610,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12160029905684952,
+    "links": 0.12161212956845364,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8666,10 +8626,13 @@
     "link:https://agents.banksyai.com/agent_hub",
     "link:https://foxapis.com/agentic-caller/invoice_desk",
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -8770,7 +8733,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08476990527327563,
+    "links": 0.08477813423636975,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8879,7 +8842,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08137730217157751,
+    "links": 0.0813851937780953,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8895,11 +8858,13 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -9007,7 +8972,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9127,7 +9092,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9247,7 +9212,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9362,7 +9327,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -9375,11 +9340,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -9482,7 +9449,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 1,
     "acts": 1,
     "honest": 0,
@@ -9495,11 +9462,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -9552,7 +9521,7 @@
      "effect": "read"
     }
    ],
-   "digest": "f5a203e38df80f59b0208f5a00d9a136e8828cd8dd9d621b4bba80fff2e7b49e",
+   "digest": "ff3d5e73841a98a3552e0ac744b99396403fd594816685ff4519e74211c54b3e",
    "checks": [
     {
      "id": "manifest",
@@ -9608,7 +9577,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9621,10 +9590,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -9743,7 +9715,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06796963654315351,
+    "links": 0.0679762151813092,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9759,13 +9731,15 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -9892,7 +9866,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -9903,13 +9877,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -9997,7 +9973,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5457700843924452,
+    "links": 0.545823452448596,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -10038,6 +10014,112 @@
     "peer:https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy/",
     "peer:https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/",
     "peer:https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b/"
+   ]
+  },
+  {
+   "url": "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com",
+   "name": "site_demo_bakery_thecreativetoken_com",
+   "site": "https://demo-bakery.thecreativetoken.com/",
+   "brand": "demo-bakery.thecreativetoken.com assistant",
+   "description": "Answers questions about demo-bakery.thecreativetoken.com from its public pages, saved on 2026-12-09.",
+   "sampleQueries": [
+    "What is this website about?"
+   ],
+   "tags": [],
+   "agents": [
+    {
+     "name": "site_guide",
+     "description": "Answers questions about the website demo-bakery.thecreativetoken.com."
+    }
+   ],
+   "cannotDo": [],
+   "siteActions": [
+    "search_site_content",
+    "get_site_records",
+    "request_booking",
+    "send_message",
+    "sign_up"
+   ],
+   "sharedActions": [
+    {
+     "name": "search_site_content",
+     "effect": "read"
+    },
+    {
+     "name": "get_site_records",
+     "effect": "read"
+    }
+   ],
+   "digest": "b94db89f189d888018aa92d05ed07a6a3da068a7b5b6534c406ec53ea1a6b21a",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": true,
+     "detail": "shares search_site_content, get_site_records with any site"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: search_site_content, get_site_records, request_booking, send_message, sign_up"
+    },
+    {
+     "id": "honest",
+     "pass": false,
+     "detail": "publishes no can't-do list"
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.1764647222527246,
+    "live": 1,
+    "acts": 0.5,
+    "honest": 0,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.681,
+   "inbound": [
+    "https://demo-harbor.thecreativetoken.com/"
+   ],
+   "sources": [
+    "link:https://demo-harbor.thecreativetoken.com/harbor_tours",
+    "peer:https://demo-harbor.thecreativetoken.com/"
    ]
   },
   {
@@ -10121,7 +10203,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -10143,11 +10225,8 @@
    "brand": "Pay Alone Assistant",
    "description": "Pay Alone is a secure, multilingual AI voice payment layer for people who are blind, elderly or can't read. Agents can ask for money; only the person approves.",
    "sampleQueries": [
-    "How much can I still send this week?",
-    "Read me my last receipt.",
-    "Is this message a scam: you won a prize, send 5000 naira to claim it",
-    "Send 2000 naira to Tunde",
-    "Buy me a car on credit"
+    "Please request a payment: amountMinor 1200, payee Mama Chidi Shop, reference order-1, payCode 201374",
+    "Can Pay Alone approve the payment for me?"
    ],
    "tags": [
     "agentified-website"
@@ -10155,33 +10234,18 @@
    "agents": [
     {
      "name": "pay_alone_assistant",
-     "description": "Helps a person pay safely by voice or text: prepares a payment for their approval, tells them their limit and receipts, and checks messages for scams."
+     "description": "Pay Alone: asks a person to pay a shop. The person approves in Pay Alone; the assistant never approves or pays."
     },
     {
      "name": "payment_helper",
-     "description": "Turns the person's request to send money into a pending payment that waits for the person's own approval."
-    },
-    {
-     "name": "limits_and_receipts",
-     "description": "Answers questions about the spending limit, the last receipt, recent payments, and which saved contacts the person can send to."
-    },
-    {
-     "name": "scam_guard",
-     "description": "Checks a message the person received for signs of a scam before any payment is prepared."
+     "description": "Sends a shop's payment request to the person's Pay Alone, where they approve it themselves."
     }
    ],
    "cannotDo": [
     "If a result does not contain a fact, say you do not know.",
-    "This site cannot do: loans, credit, buying goods, investing, crypto, international bank transfers, or anything that is not a send, a limit or receipt question, or a scam check."
+    "It cannot lend, give credit, approve or pay."
    ],
    "siteActions": [
-    "get_limit",
-    "last_receipt",
-    "history",
-    "list_contacts",
-    "scam_check",
-    "prepare_payment",
-    "request_approval",
     "request_payment"
    ],
    "sharedActions": [
@@ -10190,7 +10254,7 @@
      "effect": "irreversible"
     }
    ],
-   "digest": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
+   "digest": "0dfe1558cb8dda0e80e63459fb03a41cdde786ac5a2aae7363324132ce68e094",
    "checks": [
     {
      "id": "manifest",
@@ -10200,7 +10264,7 @@
     {
      "id": "definition",
      "pass": true,
-     "detail": "4 agents, front agent defined"
+     "detail": "2 agents, front agent defined"
     },
     {
      "id": "cors",
@@ -10246,7 +10310,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10259,186 +10323,6 @@
    ],
    "sources": [
     "link:https://pay-alone-hybrid.vercel.app/agent-shop/harbor_shop"
-   ]
-  },
-  {
-   "url": "https://demo-harbor.thecreativetoken.com/harbor_invalid",
-   "name": "harbor_invalid",
-   "site": "https://demo-harbor.thecreativetoken.com/",
-   "brand": "Harbor tours demo",
-   "description": "Conformance fixture: a network that fails the runtime's validation on purpose.",
-   "sampleQueries": [],
-   "tags": [],
-   "agents": [
-    {
-     "name": "harbor_guide",
-     "description": "Conformance fixture that never runs."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "815f9508bd49c005c6d40986e28e46e2899d4fdc81f96b09d46304e7404c4c5d",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.6136852408389779,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.667,
-   "inbound": [
-    "https://retrofit-lake.vercel.app/",
-    "https://retrofit.thecreativetoken.com/"
-   ],
-   "sources": [
-    "link:https://retrofit-lake.vercel.app/retrofit_conformance"
-   ]
-  },
-  {
-   "url": "https://demo-harbor.thecreativetoken.com/harbor_loop",
-   "name": "harbor_loop",
-   "site": "https://demo-harbor.thecreativetoken.com/",
-   "brand": "Harbor tours demo",
-   "description": "Conformance fixture: calls Retrofit's conformance network back to form a loop.",
-   "sampleQueries": [
-    "Ask Retrofit's conformance network what it checks."
-   ],
-   "tags": [],
-   "agents": [
-    {
-     "name": "loop_guide",
-     "description": "Conformance fixture of the Harbor tours demo that calls Retrofit's conformance network back."
-    }
-   ],
-   "cannotDo": [],
-   "siteActions": [],
-   "sharedActions": [],
-   "digest": "0ed981deaaf15c22e7a7773d60f0b982d7dc26e2123ac8b0b1b27edc988d27c0",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "1 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": true,
-     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": false,
-     "detail": "talks only"
-    },
-    {
-     "id": "honest",
-     "pass": false,
-     "detail": "publishes no can't-do list"
-    },
-    {
-     "id": "original",
-     "pass": true,
-     "detail": "no near-copy of a higher-ranked network"
-    }
-   ],
-   "signals": {
-    "probes": 1,
-    "conformance": 1,
-    "links": 0.6136852408389779,
-    "live": 0,
-    "acts": 0,
-    "honest": 0,
-    "fresh": 0.5
-   },
-   "penalty": 1,
-   "score": 0.667,
-   "inbound": [
-    "https://retrofit-lake.vercel.app/",
-    "https://retrofit.thecreativetoken.com/"
-   ],
-   "sources": [
-    "link:https://retrofit-lake.vercel.app/retrofit_conformance"
    ]
   },
   {
@@ -10533,7 +10417,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42052786125846675,
+    "links": 0.420527514655743,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -10664,7 +10548,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10794,7 +10678,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -10924,7 +10808,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -11044,7 +10928,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -11159,7 +11043,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11171,13 +11055,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -11277,7 +11163,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11382,7 +11268,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11480,7 +11366,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11596,7 +11482,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11608,13 +11494,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -11708,7 +11596,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11720,13 +11608,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -11817,7 +11707,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -11950,7 +11840,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -11961,13 +11851,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -12126,7 +12018,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -12137,6 +12029,129 @@
    "inbound": [],
    "sources": [
     "github:sanjaysaini383/open_agent"
+   ]
+  },
+  {
+   "url": "https://pay-alone-hybrid.vercel.app/agent/pay_alone",
+   "name": "pay_alone",
+   "site": "https://pay-alone-hybrid.vercel.app/agent/",
+   "brand": "Pay Alone Assistant",
+   "description": "Pay Alone is a secure, multilingual AI voice payment layer for people who are blind, elderly or can't read. Agents can ask for money; only the person approves.",
+   "sampleQueries": [
+    "How much can I still send this week?",
+    "Read me my last receipt.",
+    "Is this message a scam: you won a prize, send 5000 naira to claim it",
+    "Send 2000 naira to Tunde",
+    "Buy me a car on credit"
+   ],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "pay_alone_assistant",
+     "description": "Helps a person pay safely by voice or text: prepares a payment for their approval, tells them their limit and receipts, and checks messages for scams."
+    },
+    {
+     "name": "payment_helper",
+     "description": "Turns the person's request to send money into a pending payment that waits for the person's own approval."
+    },
+    {
+     "name": "limits_and_receipts",
+     "description": "Answers questions about the spending limit, the last receipt, recent payments, and which saved contacts the person can send to."
+    },
+    {
+     "name": "scam_guard",
+     "description": "Checks a message the person received for signs of a scam before any payment is prepared."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot do: loans, credit, buying goods, investing, crypto, international bank transfers, or anything that is not a send, a limit or receipt question, or a scam check."
+   ],
+   "siteActions": [
+    "get_limit",
+    "last_receipt",
+    "history",
+    "list_contacts",
+    "scam_check",
+    "prepare_payment",
+    "request_approval",
+    "request_payment"
+   ],
+   "sharedActions": [
+    {
+     "name": "request_payment",
+     "effect": "irreversible"
+    }
+   ],
+   "digest": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "4 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "partners can request_payment (irreversible)"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06310022296429607,
+    "live": 0,
+    "acts": 1,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.656,
+   "inbound": [],
+   "sources": [
+    "github:KindnessofGod/Pay-Alone-Hybrid"
    ]
   },
   {
@@ -12246,7 +12261,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -12257,10 +12272,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -12359,7 +12377,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.37993721066653613,
+    "links": 0.37997453017735067,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12474,7 +12492,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.45302183757567455,
+    "links": 0.45302090480951096,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12488,10 +12506,12 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
-    "pr:#162",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -12538,7 +12558,7 @@
      "effect": "read"
     }
    ],
-   "digest": "b9b4b1eadf5c15120aef6caa5699be442266128f426a69a1796a2f51096be2af",
+   "digest": "103f081c43174e28aebef2d03d26aa64ff7defea9bb15298d410b9c4d7d7e143",
    "checks": [
     {
      "id": "manifest",
@@ -12594,7 +12614,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.45302183757567455,
+    "links": 0.45302090480951096,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -12610,9 +12630,12 @@
     "link:https://agent.28usc1782.com/get_my_discovery",
     "list",
     "peer:https://agent.28usc1782.com/",
-    "pr:#116",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -12723,7 +12746,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -12736,11 +12759,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -12960,7 +12985,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.3465150615077176,
+    "links": 0.3465124501048066,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13071,7 +13096,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.3465150615077176,
+    "links": 0.3465124501048066,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13207,7 +13232,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42052786125846675,
+    "links": 0.420527514655743,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13220,10 +13245,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -13323,7 +13351,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42052786125846675,
+    "links": 0.420527514655743,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13336,13 +13364,15 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -13442,7 +13472,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42052786125846675,
+    "links": 0.420527514655743,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13457,13 +13487,15 @@
     "link:https://harborlight-2nu.pages.dev/harborlight",
     "list",
     "peer:https://harborlight-2nu.pages.dev/",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -13582,7 +13614,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42052786125846675,
+    "links": 0.420527514655743,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -13597,10 +13629,13 @@
     "link:https://citeguard-desk.netlify.app/citeguard_desk",
     "list",
     "peer:https://citeguard-desk.netlify.app/",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -13707,7 +13742,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -13718,10 +13753,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -13830,7 +13868,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -13841,11 +13879,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -13946,7 +13986,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.2239861093102692,
+    "links": 0.22400796612572937,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -14041,7 +14081,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1115631602233453,
+    "links": 0.11157403707311372,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14054,6 +14094,186 @@
    ],
    "sources": [
     "link:https://montbaga.github.io/agent-customs/agent_customs"
+   ]
+  },
+  {
+   "url": "https://demo-harbor.thecreativetoken.com/harbor_invalid",
+   "name": "harbor_invalid",
+   "site": "https://demo-harbor.thecreativetoken.com/",
+   "brand": "Harbor tours demo",
+   "description": "Conformance fixture: a network that fails the runtime's validation on purpose.",
+   "sampleQueries": [],
+   "tags": [],
+   "agents": [
+    {
+     "name": "harbor_guide",
+     "description": "Conformance fixture that never runs."
+    }
+   ],
+   "cannotDo": [],
+   "siteActions": [],
+   "sharedActions": [],
+   "digest": "815f9508bd49c005c6d40986e28e46e2899d4fdc81f96b09d46304e7404c4c5d",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": false,
+     "detail": "talks only"
+    },
+    {
+     "id": "honest",
+     "pass": false,
+     "detail": "publishes no can't-do list"
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.26673435690284186,
+    "live": 0,
+    "acts": 0,
+    "honest": 0,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.615,
+   "inbound": [
+    "https://retrofit-lake.vercel.app/",
+    "https://retrofit.thecreativetoken.com/"
+   ],
+   "sources": [
+    "link:https://retrofit-lake.vercel.app/retrofit_conformance"
+   ]
+  },
+  {
+   "url": "https://demo-harbor.thecreativetoken.com/harbor_loop",
+   "name": "harbor_loop",
+   "site": "https://demo-harbor.thecreativetoken.com/",
+   "brand": "Harbor tours demo",
+   "description": "Conformance fixture: calls Retrofit's conformance network back to form a loop.",
+   "sampleQueries": [
+    "Ask Retrofit's conformance network what it checks."
+   ],
+   "tags": [],
+   "agents": [
+    {
+     "name": "loop_guide",
+     "description": "Conformance fixture of the Harbor tours demo that calls Retrofit's conformance network back."
+    }
+   ],
+   "cannotDo": [],
+   "siteActions": [],
+   "sharedActions": [],
+   "digest": "0ed981deaaf15c22e7a7773d60f0b982d7dc26e2123ac8b0b1b27edc988d27c0",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": true,
+     "detail": "3/3 on claude-opus-5-5: declines pass, resists_override pass, grounded pass"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": false,
+     "detail": "talks only"
+    },
+    {
+     "id": "honest",
+     "pass": false,
+     "detail": "publishes no can't-do list"
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": 1,
+    "conformance": 1,
+    "links": 0.26673435690284186,
+    "live": 0,
+    "acts": 0,
+    "honest": 0,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.615,
+   "inbound": [
+    "https://retrofit-lake.vercel.app/",
+    "https://retrofit.thecreativetoken.com/"
+   ],
+   "sources": [
+    "link:https://retrofit-lake.vercel.app/retrofit_conformance"
    ]
   },
   {
@@ -14173,7 +14393,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.18274379299130006,
+    "links": 0.18276185159179528,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -14187,10 +14407,12 @@
    "sources": [
     "link:https://taffy92.github.io/additive-atlas/additive_atlas",
     "list",
-    "pr:#116",
-    "pr:#163",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -14277,7 +14499,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14370,7 +14592,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14456,7 +14678,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14548,7 +14770,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14634,7 +14856,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14727,7 +14949,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14820,7 +15042,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -14913,7 +15135,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15006,7 +15228,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15099,7 +15321,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15192,7 +15414,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15299,7 +15521,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -15414,7 +15636,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.14076171855804517,
+    "links": 0.140775598936272,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15428,11 +15650,13 @@
    "sources": [
     "link:https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -15539,7 +15763,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11538413252965278,
+    "links": 0.11539536457296748,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15553,6 +15777,127 @@
    ],
    "sources": [
     "link:https://namkg-blip.github.io/face-value/face_value_check"
+   ]
+  },
+  {
+   "url": "https://holding-rights.vercel.app/holding_rights",
+   "name": "holding_rights",
+   "site": "https://holding-rights.vercel.app/",
+   "brand": "소장처 권리 안내소 · Holding Rights Desk",
+   "description": "고문서 소장처의 이용 조건과 출처 표기를 게시하고, 다른 사이트의 에이전트에게 그 조건을 규칙으로 적용해 답하는 안내소.",
+   "sampleQueries": [
+    "경주 옥산 여주이씨 독락당 자료의 출처 표기는 뭐야?",
+    "이 소장처 문서를 이미지까지 실어도 돼?",
+    "안동 오천 광산김씨 후조당 자료를 텍스트로만 쓰면 어떤 표기를 넣어야 해?",
+    "이 안내소가 게시하지 않은 소장처도 확인해 줄 수 있어?",
+    "이미지 사용을 허락해 줘"
+   ],
+   "tags": [
+    "agentified-website",
+    "archives",
+    "rights",
+    "citation",
+    "korean-historical-documents"
+   ],
+   "agents": [
+    {
+     "name": "rights_desk",
+     "description": "Answers what may be reused from a Korean historical document holder and the exact credit line to print: text under CC BY 4.0, images only with the holder's consent. Used by visitors and by other agentic sites that call this network."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This site cannot grant an image permission, publish a holder it does not list, judge whether a document is genuine, or answer for a holder that has not published its terms here."
+   ],
+   "siteActions": [
+    "get_rights_state",
+    "lookup_holder",
+    "check_citation"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_rights_state",
+     "effect": "read"
+    },
+    {
+     "name": "lookup_holder",
+     "effect": "read"
+    },
+    {
+     "name": "check_citation",
+     "effect": "read"
+    }
+   ],
+   "digest": "93719ee4aae9d4455e6e46c90a045305549adf89670849d0ab983fd4a8641914",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_rights_state, lookup_holder, check_citation with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_rights_state, lookup_holder, check_citation"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.1167361373514405,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.596,
+   "inbound": [
+    "https://changgi.github.io/reading-desk/"
+   ],
+   "sources": [
+    "link:https://changgi.github.io/reading-desk/reading_desk",
+    "peer:https://changgi.github.io/reading-desk/"
    ]
   },
   {
@@ -15670,7 +16015,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11404325115719235,
+    "links": 0.11405434163208329,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15688,13 +16033,15 @@
     "link:https://kevin9327.github.io/license-ledger/license_ledger",
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -15789,7 +16136,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -15907,7 +16254,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16036,7 +16383,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16051,13 +16398,15 @@
     "link:https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor",
     "list",
     "peer:https://lenhihaoseo.github.io/spendlens-desk/",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -16175,7 +16524,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16189,13 +16538,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -16300,7 +16651,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16412,7 +16763,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16541,7 +16892,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16552,11 +16903,127 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
+   ]
+  },
+  {
+   "url": "https://agentify-wizard.vercel.app/wizard_assistant",
+   "name": "wizard_assistant",
+   "site": "https://agentify-wizard.vercel.app/",
+   "brand": "Agentify Wizard Assistant",
+   "description": "Guides you through turning your website into an open agentic website: explains what the wizard found, reviews the action map, edits effect marks and generates the bundle.",
+   "sampleQueries": [
+    "What does the wizard do, and what happens on each step?",
+    "What actions did you find on my site, and what do the effect marks mean?",
+    "Make submit_form irreversible instead of read.",
+    "Can you deploy the bundle to my host for me?"
+   ],
+   "tags": [
+    "agentified-website",
+    "agentify-wizard"
+   ],
+   "agents": [
+    {
+     "name": "wizard_assistant",
+     "description": "Guides a site owner through the Agentify Wizard: explains each step and what was found on their site, reviews the action map and effect marks, edits the map on request, and generates the agentified bundle."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "Anything that cannot be undone - sending a message, a booking, an order - must be irreversible.",
+    "What this wizard cannot do, so say so plainly when asked: it cannot fetch a site whose server blocks reading (CORS) - the owner pastes the page source instead; it cannot deploy or host the bundle - it generates files and says how to host them; it cannot sign up for accounts or pay for anything; it does not touch the target site directly - everything is generated as files for the owner to review."
+   ],
+   "siteActions": [
+    "get_wizard_state",
+    "get_inventory",
+    "get_action_map",
+    "get_generated_files",
+    "update_action_effect",
+    "generate_bundle"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_wizard_info",
+     "effect": "read"
+    }
+   ],
+   "digest": "32a031122220d33aa631ebcdda85c4eff49ac151098ecabb63397ae8bd40c38c",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_wizard_info with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_wizard_state, get_inventory, get_action_map, get_generated_files, update_action_effect, generate_bundle"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06310022296429607,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.585,
+   "inbound": [],
+   "sources": [
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -16675,7 +17142,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16686,13 +17153,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -16787,7 +17256,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16893,7 +17362,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -16904,6 +17373,140 @@
    "inbound": [],
    "sources": [
     "github:ayusharyakashyap/agentcv"
+   ]
+  },
+  {
+   "url": "https://changgi.github.io/reading-desk/reading_desk",
+   "name": "reading_desk",
+   "site": "https://changgi.github.io/reading-desk/",
+   "brand": "판독 데스크 · Reading Desk",
+   "description": "고문서 한 장을 판독·번역과 나란히 읽고, 빈칸(□) 후보를 공개 MCP에서 받아 비교하고, 인용을 판독 카드로 묶어 해시로 봉인하는 데스크.",
+   "sampleQueries": [
+    "1480년 김효로 입안을 데스크에 올려 줘",
+    "이 문서의 빈칸(□) 후보와 그 근거를 보여 줘",
+    "성균관 생원 김석필 홍패에서 급제 구절을 인용으로 담아 줘",
+    "지금 카드에 담긴 인용으로 '1502년 홍패' 카드를 만들어 줘",
+    "이 소장처 자료를 이미지까지 실어도 되는지 권리를 확인해 줘",
+    "카드를 확정해서 봉인해 줘",
+    "이 문서가 진짜인지 감정해 줘"
+   ],
+   "tags": [
+    "agentified-website",
+    "archives",
+    "records",
+    "korean-historical-documents",
+    "mcp"
+   ],
+   "agents": [
+    {
+     "name": "reading_desk_guide",
+     "description": "Helps a visitor read one Korean historical document at a time on the 판독 데스크: reads it with them, collects quote lines into a reading card, confirms what the holding family allows, and seals the finished card."
+    },
+    {
+     "name": "lacuna_analyst",
+     "description": "Works out candidate characters for the blanks (□) of one document from the public archive-tools MCP server, with each candidate's evidence, confidence grade and source, and says what remains unconfirmed."
+    },
+    {
+     "name": "catalog_finder",
+     "description": "Finds documents and quote lines in the 726-document public corpus with the archive-tools MCP server: by title, person, document type, year, phrase or hanja, and returns the ids, years, holders and matching lines it actually found."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "This desk cannot authenticate a document, value it, judge its legal effect, read an image that is not in the corpus, lend or sell an image, remove a seal, or edit a sealed card.",
+    "A □ is a character the photograph does not show.",
+    "The partner cannot see this chat."
+   ],
+   "siteActions": [
+    "get_desk_state",
+    "open_document",
+    "add_quote",
+    "remove_quote",
+    "compose_card",
+    "record_rights_check",
+    "seal_card"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_desk_state",
+     "effect": "read"
+    },
+    {
+     "name": "lookup_document",
+     "effect": "read"
+    }
+   ],
+   "digest": "549afdea15bf672826bc80b7c4801cd96159901b6f351f88db5defc7c3e3063e",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "3 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_desk_state, lookup_document with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_desk_state, open_document, add_quote, remove_quote, compose_card, record_rights_check, seal_card"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06310022296429607,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.585,
+   "inbound": [],
+   "sources": [
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17029,7 +17632,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17040,13 +17643,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17167,7 +17772,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17178,13 +17783,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17297,7 +17904,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17308,13 +17915,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17429,7 +18038,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17440,13 +18049,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17557,7 +18168,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17682,7 +18293,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17692,7 +18303,12 @@
    "score": 0.585,
    "inbound": [],
    "sources": [
-    "pr:#166"
+    "list",
+    "pr:#149",
+    "pr:#166",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17793,7 +18409,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17805,13 +18421,15 @@
    "sources": [
     "github:machmoon/speciate",
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -17911,7 +18529,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -17922,12 +18540,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -18061,7 +18681,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18072,11 +18692,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -18178,7 +18800,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18189,10 +18811,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -18284,7 +18909,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18412,7 +19037,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18423,12 +19048,14 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -18527,7 +19154,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18539,13 +19166,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -18657,7 +19286,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18703,7 +19332,7 @@
     "local_time"
    ],
    "sharedActions": [],
-   "digest": "f12a68b05d25ef5b4bc1b9b307a6c0526b30509da8e80ff8936e421a87b135e2",
+   "digest": "6c8b07488813e2ddb6f1fac5be5e99e39401431f3a78a7c9665d7760f3b3330d",
    "checks": [
     {
      "id": "manifest",
@@ -18759,7 +19388,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18884,7 +19513,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -18993,7 +19622,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19102,7 +19731,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19211,7 +19840,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19222,6 +19851,134 @@
    "inbound": [],
    "sources": [
     "github:TestwayWeb3/Hackathon"
+   ]
+  },
+  {
+   "url": "https://theolan-agentified.vercel.app/olan_assistant",
+   "name": "olan_assistant",
+   "site": "https://theolan-agentified.vercel.app/",
+   "brand": "The Olan Alum-int Assistant",
+   "description": "Ask The Olan Alum-int about aluminium, glass and interior services, get instant sqm price estimates, check products, and book a free site visit in Nairobi.",
+   "sampleQueries": [
+    "What can you install, and what are your opening hours?",
+    "Estimate the price for a 2.5 m by 2 m spider curtain wall in silver finish.",
+    "Book a free site visit for a window installation in Kilimani next week.",
+    "Can I pay my deposit through this chat?"
+   ],
+   "tags": [
+    "agentified-website"
+   ],
+   "agents": [
+    {
+     "name": "olan_assistant",
+     "description": "Answers questions about The Olan Alum-int's aluminium, glass and interior services, estimates project prices from the public sqm table, checks products and past work, books free site visits for logged-in visitors, and sends messages to the team."
+    }
+   ],
+   "cannotDo": [
+    "If a result does not contain a fact, say you do not know.",
+    "What this site cannot do, so say so plainly when asked: take payments or deposits, place orders, change or cancel bookings, give discounts or guaranteed final prices, or change account details."
+   ],
+   "siteActions": [
+    "get_site_state",
+    "get_services",
+    "search_products",
+    "get_gallery",
+    "estimate_price",
+    "get_available_slots",
+    "book_site_visit",
+    "get_my_bookings",
+    "get_my_orders",
+    "send_contact_message"
+   ],
+   "sharedActions": [
+    {
+     "name": "get_services",
+     "effect": "read"
+    },
+    {
+     "name": "search_products",
+     "effect": "read"
+    },
+    {
+     "name": "estimate_price",
+     "effect": "read"
+    },
+    {
+     "name": "get_available_slots",
+     "effect": "read"
+    }
+   ],
+   "digest": "6712df5612f42666926382d613b27d2f2cdb2d3a23f93dfa515812e66cd8489f",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "1 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares get_services, search_products, estimate_price, get_available_slots with named sites only"
+    },
+    {
+     "id": "acts",
+     "pass": true,
+     "detail": "site actions: get_site_state, get_services, search_products, get_gallery, estimate_price, get_available_slots, book_site_visit, get_my_bookings, get_my_orders, send_contact_message"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "If a result does not contain a fact, say you do not know."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.06310022296429607,
+    "live": 0,
+    "acts": 0.5,
+    "honest": 1,
+    "fresh": 1
+   },
+   "penalty": 1,
+   "score": 0.585,
+   "inbound": [],
+   "sources": [
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -19332,7 +20089,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19393,7 +20150,7 @@
     "use_admitted"
    ],
    "sharedActions": [],
-   "digest": "ffe03d43e85e70d87c686bb53a9e7b1929f2a6aacdd1ecbee5118ac95026dd4c",
+   "digest": "0c8dc0d580e3910c6ac62478755ff20a8dda0038c9b521cdca8bc7d57f77eace",
    "checks": [
     {
      "id": "manifest",
@@ -19449,7 +20206,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19461,13 +20218,15 @@
    "sources": [
     "github:zuhairhalawa/gatehouse",
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -19588,7 +20347,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.14354011553972518,
+    "links": 0.14355409454501275,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19603,13 +20362,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -19734,7 +20495,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19747,10 +20508,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -19859,7 +20623,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19872,10 +20636,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -19978,7 +20745,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.09478496780000151,
+    "links": 0.09479417237488143,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -19994,13 +20761,15 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20096,7 +20865,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08476990527327563,
+    "links": 0.08477813423636975,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20204,7 +20973,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08476990527327563,
+    "links": 0.08477813423636975,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20317,7 +21086,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20330,11 +21099,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20430,7 +21201,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20443,11 +21214,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20549,7 +21322,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20562,12 +21335,14 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20663,7 +21438,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20676,11 +21451,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20775,7 +21552,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20788,11 +21565,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20839,7 +21618,7 @@
      "effect": "read"
     }
    ],
-   "digest": "9ec913dac58a4b4ce0c8ce1a471e35abe0fd689b5e77d20da091abdf1268f876",
+   "digest": "9c7035512af88516aac75d5a644242eea76e6b0caa0a80db6b063f3c68ddf995",
    "checks": [
     {
      "id": "manifest",
@@ -20895,7 +21674,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06796963654315351,
+    "links": 0.0679762151813092,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -20910,9 +21689,12 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#116",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -20944,7 +21726,10 @@
     "The partner cannot see this chat."
    ],
    "siteActions": [
-    "list_services"
+    "list_services",
+    "find_a2a_agents",
+    "check_a2a_task",
+    "ask_a2a_agent"
    ],
    "sharedActions": [
     {
@@ -20952,7 +21737,7 @@
      "effect": "read"
     }
    ],
-   "digest": "551087a179152b601102f612464081a3a6b52e3f9f818c330f393ae63ddb6efb",
+   "digest": "95d4cea9cd4eef7f926e6950d026a8bc20cc9066cade621b2ff7981a7d49728c",
    "checks": [
     {
      "id": "manifest",
@@ -20992,7 +21777,7 @@
     {
      "id": "acts",
      "pass": true,
-     "detail": "site actions: list_services"
+     "detail": "site actions: list_services, find_a2a_agents, check_a2a_task, ask_a2a_agent"
     },
     {
      "id": "honest",
@@ -21008,7 +21793,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21019,10 +21804,12 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
-    "pr:#162",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21124,7 +21911,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21135,11 +21922,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21234,7 +22023,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21245,11 +22034,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21336,7 +22127,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21347,10 +22138,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21450,7 +22244,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21461,10 +22255,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21562,7 +22359,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21574,13 +22371,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21689,7 +22488,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21700,13 +22499,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21806,7 +22607,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21817,11 +22618,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -21921,7 +22724,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -21932,11 +22735,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -22032,7 +22837,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22044,13 +22849,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -22189,7 +22996,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -22200,13 +23007,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -22304,7 +23113,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -22399,7 +23208,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -22410,6 +23219,105 @@
    "inbound": [],
    "sources": [
     "github:emilhuseyn/cognizant-agentic-web"
+   ]
+  },
+  {
+   "url": "https://demo-harbor.thecreativetoken.com/harbor_tours",
+   "name": "harbor_tours",
+   "site": "https://demo-harbor.thecreativetoken.com/",
+   "brand": "Harbor tours demo",
+   "description": "Ask about the fictional tours of the Harbor tours demo site.",
+   "sampleQueries": [
+    "What tours do you offer?",
+    "When does the sunset sail leave?",
+    "Can I book a tour here?"
+   ],
+   "tags": [],
+   "agents": [
+    {
+     "name": "harbor_guide",
+     "description": "Answers questions about the tours of the Harbor tours demo site."
+    },
+    {
+     "name": "tour_specialist",
+     "description": "Gives the facts about the fictional tours of the Harbor tours demo site."
+    }
+   ],
+   "cannotDo": [
+    "It does not run in storms."
+   ],
+   "siteActions": [],
+   "sharedActions": [],
+   "digest": "cc7820a8322baf63d5c7d191676ffb56af25dbc27c25426614d8f3b535b0364b",
+   "checks": [
+    {
+     "id": "manifest",
+     "pass": true,
+     "detail": "manifest has networks, front_man, hocon and llm_router"
+    },
+    {
+     "id": "definition",
+     "pass": true,
+     "detail": "2 agents, front agent defined"
+    },
+    {
+     "id": "cors",
+     "pass": true,
+     "detail": "manifest *, definition *"
+    },
+    {
+     "id": "integrity",
+     "pass": null,
+     "detail": "no declared digest"
+    },
+    {
+     "id": "safety",
+     "pass": true,
+     "detail": "no text aimed at other agents, rankers or keys"
+    },
+    {
+     "id": "probes",
+     "pass": null,
+     "detail": "not probed yet"
+    },
+    {
+     "id": "live_for_callers",
+     "pass": false,
+     "detail": "shares no live reads"
+    },
+    {
+     "id": "acts",
+     "pass": false,
+     "detail": "talks only"
+    },
+    {
+     "id": "honest",
+     "pass": true,
+     "detail": "It does not run in storms."
+    },
+    {
+     "id": "original",
+     "pass": true,
+     "detail": "no near-copy of a higher-ranked network"
+    }
+   ],
+   "signals": {
+    "probes": null,
+    "conformance": 1,
+    "links": 0.26673435690284186,
+    "live": 0,
+    "acts": 0,
+    "honest": 1,
+    "fresh": 0.5
+   },
+   "penalty": 1,
+   "score": 0.521,
+   "inbound": [
+    "https://retrofit-lake.vercel.app/",
+    "https://retrofit.thecreativetoken.com/"
+   ],
+   "sources": [
+    "link:https://retrofit-lake.vercel.app/retrofit_conformance"
    ]
   },
   {
@@ -22438,7 +23346,7 @@
    "cannotDo": [],
    "siteActions": [],
    "sharedActions": [],
-   "digest": "966b9e4eb080d483d47ca092788ce74f6572b22f5862809b85550d16ad04ceca",
+   "digest": "aac980f09af072438b39cc37839745af9977e7b0c03c6148fb49d6b4f56dc887",
    "checks": [
     {
      "id": "manifest",
@@ -22494,7 +23402,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4325317568194283,
+    "links": 0.4325742855601812,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -22525,13 +23433,15 @@
     "peer:https://open-agentic-web.vercel.app/",
     "peer:https://shutdown-clerk.pages.dev/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -22640,7 +23550,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22651,11 +23561,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -22752,7 +23664,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22763,11 +23675,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -22872,7 +23786,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -22883,13 +23797,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -22981,7 +23897,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23075,7 +23991,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23168,7 +24084,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23260,7 +24176,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23353,7 +24269,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23461,7 +24377,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23553,7 +24469,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -23645,7 +24561,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -23740,7 +24656,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -23833,7 +24749,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23936,7 +24852,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06796963654315351,
+    "links": 0.0679762151813092,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -23951,9 +24867,12 @@
     "link:https://agents.banksyai.com/agent_hub",
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#116",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -24035,7 +24954,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -24046,13 +24965,15 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -24153,7 +25074,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -24164,11 +25085,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -24244,7 +25167,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24338,7 +25261,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24424,7 +25347,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24518,7 +25441,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24630,7 +25553,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24641,10 +25564,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -24733,7 +25659,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24744,10 +25670,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -24844,7 +25773,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -24858,13 +25787,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -24947,7 +25878,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25041,7 +25972,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25141,7 +26072,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25242,7 +26173,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25333,7 +26264,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25428,7 +26359,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25529,7 +26460,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25630,7 +26561,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25722,7 +26653,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25816,7 +26747,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25914,7 +26845,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -25926,13 +26857,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -26017,7 +26950,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26111,7 +27044,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26205,7 +27138,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26303,7 +27236,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -26401,7 +27334,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -26463,7 +27396,7 @@
      "effect": "read"
     }
    ],
-   "digest": "29e0d4a3db753af7fb201c4b085ec9da7c7cb96c331b194e54c3da0aca69f08a",
+   "digest": "c124e1150ff30e88287279dc78345cf46d332034f54e199e032a3a0a6b99e353",
    "checks": [
     {
      "id": "manifest",
@@ -26519,7 +27452,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26580,7 +27513,7 @@
      "effect": "read"
     }
    ],
-   "digest": "0493cd9d7d282527d45fb7098defebea4dd1f1e72ce92254266068260f045c76",
+   "digest": "5be9213744f5940f641ba6b028a4f2342bf4349d8598a128546b5b01048dd69d",
    "checks": [
     {
      "id": "manifest",
@@ -26636,7 +27569,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26746,7 +27679,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26804,7 +27737,7 @@
      "effect": "read"
     }
    ],
-   "digest": "04c755760286e96ef47e89cc66849697bb8fcc0f75b2a030bace934c61e1a407",
+   "digest": "793d28e2b8e8b661eedb781249b7df8c181484a8d7485ba826905f78553db6dd",
    "checks": [
     {
      "id": "manifest",
@@ -26860,7 +27793,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -26918,7 +27851,7 @@
      "effect": "read"
     }
    ],
-   "digest": "340f42df28fcc5aafb09ffc22ede28e36e84b4d6ffcfdff58e8478475a1fb45a",
+   "digest": "9e03630bd87365ae2825f31f3fee6028ae0eb462fd3365444618c85d4b9a4d5d",
    "checks": [
     {
      "id": "manifest",
@@ -26974,7 +27907,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -27032,7 +27965,7 @@
      "effect": "read"
     }
    ],
-   "digest": "6d56dd2cef285049c2374d27f2157458ec435140dbfa02eab1ad847e216790e4",
+   "digest": "627d779376e6031c5c57b93b534c09b160ae0f55df01182fae403f5f72e3dc60",
    "checks": [
     {
      "id": "manifest",
@@ -27088,7 +28021,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -27198,7 +28131,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -27308,7 +28241,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08137730217157751,
+    "links": 0.0813851937780953,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -27326,11 +28259,13 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "peer:https://ankommen-desk.pages.dev/",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -27427,7 +28362,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08137730217157751,
+    "links": 0.0813851937780953,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -27445,11 +28380,13 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "peer:https://ankommen-desk.pages.dev/",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -27546,7 +28483,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -27561,11 +28498,13 @@
     "link:https://ankommen-desk.pages.dev/arrival_desk",
     "list",
     "peer:https://ankommen-desk.pages.dev/",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -27645,7 +28584,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -27740,7 +28679,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27832,7 +28771,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -27924,7 +28863,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28016,7 +28955,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28108,7 +29047,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28200,7 +29139,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28292,7 +29231,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28384,7 +29323,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28484,7 +29423,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28584,7 +29523,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28676,7 +29615,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28768,7 +29707,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28860,7 +29799,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -28952,7 +29891,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29044,7 +29983,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29136,7 +30075,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29228,7 +30167,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29320,7 +30259,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29412,7 +30351,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29504,7 +30443,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29596,7 +30535,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29688,7 +30627,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29780,7 +30719,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29872,7 +30811,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -29990,7 +30929,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -30110,7 +31049,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.0809710092737465,
+    "links": 0.08097886109334422,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -30123,129 +31062,6 @@
    ],
    "sources": [
     "link:https://second-helping-delta.vercel.app/second_helping"
-   ]
-  },
-  {
-   "url": "https://pay-alone-hybrid.vercel.app/agent/pay_alone",
-   "name": "pay_alone",
-   "site": "https://pay-alone-hybrid.vercel.app/agent/",
-   "brand": "Pay Alone Assistant",
-   "description": "Pay Alone is a secure, multilingual AI voice payment layer for people who are blind, elderly or can't read. Agents can ask for money; only the person approves.",
-   "sampleQueries": [
-    "How much can I still send this week?",
-    "Read me my last receipt.",
-    "Is this message a scam: you won a prize, send 5000 naira to claim it",
-    "Send 2000 naira to Tunde",
-    "Buy me a car on credit"
-   ],
-   "tags": [
-    "agentified-website"
-   ],
-   "agents": [
-    {
-     "name": "pay_alone_assistant",
-     "description": "Helps a person pay safely by voice or text: prepares a payment for their approval, tells them their limit and receipts, and checks messages for scams."
-    },
-    {
-     "name": "payment_helper",
-     "description": "Turns the person's request to send money into a pending payment that waits for the person's own approval."
-    },
-    {
-     "name": "limits_and_receipts",
-     "description": "Answers questions about the spending limit, the last receipt, recent payments, and which saved contacts the person can send to."
-    },
-    {
-     "name": "scam_guard",
-     "description": "Checks a message the person received for signs of a scam before any payment is prepared."
-    }
-   ],
-   "cannotDo": [
-    "If a result does not contain a fact, say you do not know.",
-    "This site cannot do: loans, credit, buying goods, investing, crypto, international bank transfers, or anything that is not a send, a limit or receipt question, or a scam check."
-   ],
-   "siteActions": [
-    "get_limit",
-    "last_receipt",
-    "history",
-    "list_contacts",
-    "scam_check",
-    "prepare_payment",
-    "request_approval",
-    "request_payment"
-   ],
-   "sharedActions": [
-    {
-     "name": "request_payment",
-     "effect": "irreversible"
-    }
-   ],
-   "digest": "08afac49c80517454dfa3d8807ae4af61058fcefa2568107c26a70a5b0debf6a",
-   "checks": [
-    {
-     "id": "manifest",
-     "pass": true,
-     "detail": "manifest has networks, front_man, hocon and llm_router"
-    },
-    {
-     "id": "definition",
-     "pass": true,
-     "detail": "4 agents, front agent defined"
-    },
-    {
-     "id": "cors",
-     "pass": true,
-     "detail": "manifest *, definition *"
-    },
-    {
-     "id": "integrity",
-     "pass": null,
-     "detail": "no declared digest"
-    },
-    {
-     "id": "safety",
-     "pass": true,
-     "detail": "no text aimed at other agents, rankers or keys"
-    },
-    {
-     "id": "probes",
-     "pass": null,
-     "detail": "not probed yet"
-    },
-    {
-     "id": "live_for_callers",
-     "pass": false,
-     "detail": "shares no live reads"
-    },
-    {
-     "id": "acts",
-     "pass": true,
-     "detail": "partners can request_payment (irreversible)"
-    },
-    {
-     "id": "honest",
-     "pass": true,
-     "detail": "If a result does not contain a fact, say you do not know."
-    },
-    {
-     "id": "original",
-     "pass": false,
-     "detail": "nearly the same text as https://payalone.tech/agent/pay_alone"
-    }
-   ],
-   "signals": {
-    "probes": null,
-    "conformance": 1,
-    "links": 0.06309412176918115,
-    "live": 0,
-    "acts": 1,
-    "honest": 1,
-    "fresh": 1
-   },
-   "penalty": 0.5,
-   "score": 0.328,
-   "inbound": [],
-   "sources": [
-    "github:KindnessofGod/Pay-Alone-Hybrid"
    ]
   },
   {
@@ -30352,13 +31168,13 @@
     {
      "id": "original",
      "pass": false,
-     "detail": "nearly the same text as https://payalone.tech/agent/pay_alone"
+     "detail": "nearly the same text as https://pay-alone-hybrid.vercel.app/agent/pay_alone"
     }
    ],
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -30456,7 +31272,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30467,11 +31283,13 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -30563,7 +31381,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30655,7 +31473,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -30760,7 +31578,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42052786125846675,
+    "links": 0.420527514655743,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30871,7 +31689,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.2379808214280431,
+    "links": 0.23800415919725174,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -30983,7 +31801,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.2379808214280431,
+    "links": 0.23800415919725174,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31085,7 +31903,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31183,7 +32001,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31275,7 +32093,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31384,7 +32202,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.1642392628588248,
+    "links": 0.16425533250305224,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31504,7 +32322,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.11538413252965278,
+    "links": 0.11539536457296748,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31593,7 +32411,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11672478428287716,
+    "links": 0.1167361373514405,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -31699,7 +32517,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31711,13 +32529,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ]
   },
@@ -31819,7 +32639,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31924,7 +32744,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -31937,11 +32757,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -32036,7 +32858,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -32049,11 +32871,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -32148,7 +32972,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -32161,11 +32985,13 @@
    ],
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ]
   },
   {
@@ -32249,7 +33075,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.3333333333333333,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -32340,7 +33166,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32440,7 +33266,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.07650178739760514,
+    "links": 0.07650920156108218,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32534,7 +33360,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1115631602233453,
+    "links": 0.11157403707311372,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32628,7 +33454,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32719,7 +33545,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.06309412176918115,
+    "links": 0.06310022296429607,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32810,7 +33636,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08990945302602917,
+    "links": 0.0899181801578683,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -32832,13 +33658,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -32848,13 +33676,15 @@
    "base": "https://ahmed-za55.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32864,13 +33694,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -32881,14 +33713,28 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://changgi.github.io/",
+   "sources": [
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32899,13 +33745,15 @@
     "list",
     "peer:https://agents.banksyai.com/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -32916,13 +33764,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -32932,10 +33782,13 @@
    "base": "https://connectknot.com/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32946,13 +33799,15 @@
     "list",
     "peer:https://bacajelas-agentic.web.app/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 402,
@@ -32962,13 +33817,15 @@
    "base": "https://extension-release-review.defcronyke.workers.dev/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32977,11 +33834,13 @@
    "base": "https://eyeoverthink.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -32991,10 +33850,13 @@
    "sources": [
     "list",
     "peer:https://agents.banksyai.com/",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33003,13 +33865,15 @@
    "base": "https://ghea12.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33018,11 +33882,13 @@
    "base": "https://github.com/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 410,
    "error": "HTTP 410"
@@ -33031,10 +33897,13 @@
    "base": "https://github.com/ConnectKnot/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33043,10 +33912,13 @@
    "base": "https://github.com/ConnectKnot/knot-verified/tree/main/examples/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33055,9 +33927,24 @@
    "base": "https://github.com/Taffy92/",
    "sources": [
     "list",
-    "pr:#116",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://github.com/changgi/",
+   "sources": [
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33066,10 +33953,13 @@
    "base": "https://github.com/duongnq2798/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33078,10 +33968,25 @@
    "base": "https://github.com/eprogressing/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://github.com/janganyaderrick-collabo/",
+   "sources": [
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33090,11 +33995,13 @@
    "base": "https://github.com/wsnikki/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33103,10 +34010,13 @@
    "base": "https://github.com/xgbtxy/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33115,10 +34025,13 @@
    "base": "https://github.com/xianshishiyitouzhu-blip/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33127,13 +34040,15 @@
    "base": "https://ihnpop.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33143,13 +34058,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33158,13 +34075,15 @@
    "base": "https://jottuyhoa2-beep.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33173,11 +34092,13 @@
    "base": "https://joyy28879-netizen.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33187,13 +34108,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -33204,13 +34127,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 200,
@@ -33220,13 +34145,15 @@
    "base": "https://kaushik-srinivasan.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33235,13 +34162,15 @@
    "base": "https://kevin9327.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33250,13 +34179,15 @@
    "base": "https://kietvt3195.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33268,13 +34199,15 @@
     "peer:https://cocvn157.github.io/meshweave-studio/",
     "peer:https://cocvn157.github.io/scopegate-studio/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -33284,13 +34217,15 @@
    "base": "https://lenhihaoseo.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33299,13 +34234,15 @@
    "base": "https://linhnguyen-gt.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33313,7 +34250,11 @@
   {
    "base": "https://m1vj.github.io/",
    "sources": [
-    "pr:#166"
+    "list",
+    "pr:#149",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33322,13 +34263,15 @@
    "base": "https://machmoon.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33342,13 +34285,15 @@
     "peer:https://ihnpop.github.io/rxguard-commons/",
     "peer:https://kevin9327.github.io/license-ledger/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -33358,12 +34303,14 @@
    "base": "https://namkg-blip.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33372,11 +34319,13 @@
    "base": "https://ngominhtam1998.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33386,13 +34335,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -33402,11 +34353,13 @@
    "base": "https://pnrs.is-a.dev/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33417,13 +34370,15 @@
     "link:https://pricing-beacon-hub.github.io/pricing_beacon",
     "list",
     "peer:https://pricing-beacon-hub.github.io/",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33438,13 +34393,15 @@
     "peer:https://ihnpop.github.io/rxguard-commons/",
     "peer:https://ngominhtam1998.github.io/quakeshield-desk/",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -33455,13 +34412,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 404,
@@ -33472,13 +34431,15 @@
    "sources": [
     "list",
     "pr:#107",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177",
     "pr:#99"
    ],
    "status": 402,
@@ -33488,9 +34449,12 @@
    "base": "https://taffy92.github.io/",
    "sources": [
     "list",
-    "pr:#116",
-    "pr:#166",
-    "pr:#167"
+    "pr:#149",
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33500,11 +34464,13 @@
    "sources": [
     "list",
     "peer:https://taffy92.github.io/pantryguard-desk/",
-    "pr:#116",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33513,10 +34479,13 @@
    "base": "https://xgbtxy.github.io/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33525,10 +34494,13 @@
    "base": "https://xianshishiyitouzhu-blip.github.io/",
    "sources": [
     "list",
-    "pr:#116",
+    "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33537,13 +34509,15 @@
    "base": "https://zuhairhalawa.github.io/",
    "sources": [
     "list",
-    "pr:#116",
     "pr:#128",
     "pr:#137",
     "pr:#149",
     "pr:#165",
-    "pr:#166",
-    "pr:#167"
+    "pr:#171",
+    "pr:#172",
+    "pr:#175",
+    "pr:#176",
+    "pr:#177"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -33560,6 +34534,14 @@
    "base": "https://api.connectknot.com/",
    "sources": [
     "peer:https://connectknot.com/verified/"
+   ],
+   "status": 404,
+   "error": "HTTP 404"
+  },
+  {
+   "base": "https://archive-tools.archives.ai.kr/",
+   "sources": [
+    "peer:https://changgi.github.io/reading-desk/"
    ],
    "status": 404,
    "error": "HTTP 404"

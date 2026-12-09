@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/changgi.github.io.xml</id>
+  <title>Rayo: changes for https://changgi.github.io</title>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/changgi.github.io.xml"/>
+  <link href="https://changgi.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/changgi.github.io.xml#2026-12-09-added-https://changgi.github.io/reading-desk/reading_desk</id>
+    <title>Added to Rayo: https://changgi.github.io</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://changgi.github.io/reading-desk/reading_desk"/>
+    <summary>reading_desk, ranked 144 of 294</summary>
+  </entry>
+</feed>

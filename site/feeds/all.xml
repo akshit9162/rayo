@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
+  <title>Rayo: changes on the open agentic web</title>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
+  <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-09-added-https://agentify-wizard.vercel.app/wizard_assistant</id>
+    <title>Added to Rayo: https://agentify-wizard.vercel.app</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://agentify-wizard.vercel.app/wizard_assistant"/>
+    <summary>wizard_assistant, ranked 140 of 294</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-09-added-https://changgi.github.io/reading-desk/reading_desk</id>
+    <title>Added to Rayo: https://changgi.github.io</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://changgi.github.io/reading-desk/reading_desk"/>
+    <summary>reading_desk, ranked 144 of 294</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-09-added-https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com</id>
+    <title>Added to Rayo: https://demo-bakery.thecreativetoken.com</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com"/>
+    <summary>site_demo_bakery_thecreativetoken_com, ranked 80 of 294</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-09-added-https://holding-rights.vercel.app/holding_rights</id>
+    <title>Added to Rayo: https://holding-rights.vercel.app</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://holding-rights.vercel.app/holding_rights"/>
+    <summary>holding_rights, ranked 131 of 294</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-09-added-https://theolan-agentified.vercel.app/olan_assistant</id>
+    <title>Added to Rayo: https://theolan-agentified.vercel.app</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://theolan-agentified.vercel.app/olan_assistant"/>
+    <summary>olan_assistant, ranked 164 of 294</summary>
+  </entry>
+</feed>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/demo-bakery.thecreativetoken.com.xml</id>
+  <title>Rayo: changes for https://demo-bakery.thecreativetoken.com</title>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/demo-bakery.thecreativetoken.com.xml"/>
+  <link href="https://demo-bakery.thecreativetoken.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/demo-bakery.thecreativetoken.com.xml#2026-12-09-added-https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com</id>
+    <title>Added to Rayo: https://demo-bakery.thecreativetoken.com</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com"/>
+    <summary>site_demo_bakery_thecreativetoken_com, ranked 80 of 294</summary>
+  </entry>
+</feed>

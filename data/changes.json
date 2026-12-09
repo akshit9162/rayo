@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-09T16:27:31.757Z",
+ "events": [
+  {
+   "date": "2026-12-09",
+   "origin": "https://agentify-wizard.vercel.app",
+   "kind": "added",
+   "network": "https://agentify-wizard.vercel.app/wizard_assistant",
+   "detail": "wizard_assistant, ranked 140 of 294"
+  },
+  {
+   "date": "2026-12-09",
+   "origin": "https://changgi.github.io",
+   "kind": "added",
+   "network": "https://changgi.github.io/reading-desk/reading_desk",
+   "detail": "reading_desk, ranked 144 of 294"
+  },
+  {
+   "date": "2026-12-09",
+   "origin": "https://demo-bakery.thecreativetoken.com",
+   "kind": "added",
+   "network": "https://demo-bakery.thecreativetoken.com/site_demo_bakery_thecreativetoken_com",
+   "detail": "site_demo_bakery_thecreativetoken_com, ranked 80 of 294"
+  },
+  {
+   "date": "2026-12-09",
+   "origin": "https://holding-rights.vercel.app",
+   "kind": "added",
+   "network": "https://holding-rights.vercel.app/holding_rights",
+   "detail": "holding_rights, ranked 131 of 294"
+  },
+  {
+   "date": "2026-12-09",
+   "origin": "https://theolan-agentified.vercel.app",
+   "kind": "added",
+   "network": "https://theolan-agentified.vercel.app/olan_assistant",
+   "detail": "olan_assistant, ranked 164 of 294"
+  }
+ ]
+}

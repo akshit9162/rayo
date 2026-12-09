@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/agentify-wizard.vercel.app.xml</id>
+  <title>Rayo: changes for https://agentify-wizard.vercel.app</title>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/agentify-wizard.vercel.app.xml"/>
+  <link href="https://agentify-wizard.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/agentify-wizard.vercel.app.xml#2026-12-09-added-https://agentify-wizard.vercel.app/wizard_assistant</id>
+    <title>Added to Rayo: https://agentify-wizard.vercel.app</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://agentify-wizard.vercel.app/wizard_assistant"/>
+    <summary>wizard_assistant, ranked 140 of 294</summary>
+  </entry>
+</feed>
