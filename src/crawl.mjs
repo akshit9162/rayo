@@ -4,11 +4,8 @@
 // merged in sorted order, so the same web gives the same index whatever order fetches end in.
 
 import { createHash } from "node:crypto";
-import {
-  splitNetworkUrl, normalizeBase, isCrawlable, parseManifest, parseNetwork, parseLinks,
-  parseBridgeActions, relativeImports, frontInstructions, allStrings,
-} from "./parse.mjs";
-import { scanStrings } from "./safety.mjs";
+import { splitNetworkUrl, normalizeBase, isCrawlable } from "./parse.mjs";
+import { visit } from "./visit.mjs";
 
 const sha256 = (text) => createHash("sha256").update(text ?? "", "utf8").digest("hex");
 
@@ -42,7 +39,7 @@ function carryOver(site, previous) {
  * seeds: [{ base, source }]. fetcher(url) -> { ok, status, finalUrl, cors, json, text, error }.
  * Returns { sites, edges, misses }. A site is counted only when its manifest parses.
  */
-export async function crawl({ seeds, fetcher, previous = null, maxSites = 300, concurrency = 6, maxLevels = 6, retry = {}, log = () => {} }) {
+export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, concurrency = 6, maxLevels = 6, retry = {}, log = () => {} }) {
   const get = withRetry(fetcher, retry);
   const prevNetworks = new Map((previous?.sites ?? []).flatMap((s) => s.networks.map((n) => [n.url, n])));
   const prevEdges = previous?.edges ?? [];
@@ -66,7 +63,7 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 300, c
   for (let depth = 0; depth < maxLevels && level.size && sites.length < maxSites; depth++) {
     const bases = [...level.keys()].sort();
     for (const b of bases) seen.set(b, level.get(b));
-    const results = await mapLimit(bases, concurrency, (b) => visit(b, get));
+    const results = await mapLimit(bases, concurrency, (b) => visit(b, get, { sha256: async (t) => sha256(t) }));
     const next = new Map();
     for (const [i, base] of bases.entries()) {
       const sources = [...seen.get(base)].sort();
@@ -121,81 +118,6 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 300, c
   };
 }
 
-/** Fetch everything one site publishes. Pure with respect to crawl state. */
-async function visit(base, get) {
-  const res = await get(new URL("agent-manifest.json", base).href);
-  if (!res.ok || !res.json) return { miss: { status: res.status, error: res.error ?? (res.ok ? "not JSON" : `HTTP ${res.status}`) } };
-  const realBase = normalizeBase(new URL(".", res.finalUrl).href);
-  const manifest = parseManifest(res.json, realBase);
-  const site = {
-    base: realBase,
-    origin: new URL(realBase).origin,
-    manifestDigest: sha256(res.text),
-    brand: manifest.brand,
-    manifestCors: res.cors ?? null,
-    lastModified: res.lastModified ?? null,
-    peerMode: manifest.peerMode,
-    allowedPeers: manifest.allowedPeers,
-    agentTools: manifest.actions.agentTools,
-    trust: manifest.trust,
-    problems: [...manifest.problems],
-    findings: scanStrings(allStrings(res.json)),
-    networks: [],
-    bridge: { actions: [], publicCallers: false },
-  };
-  const edges = [];
-  const linksRes = await get(new URL("links.json", realBase).href);
-  const links = linksRes.ok && linksRes.json ? linksRes.json : null;
-
-  for (const n of manifest.networks) {
-    const rec = { ...n, agents: [], cannotDo: [], mcp: [], definitionCors: null, digest: null, instructions: "", findings: [], problems: [] };
-    if (n.hoconUrl) {
-      const def = await get(n.hoconUrl);
-      if (def.ok && def.json) {
-        const parsed = parseNetwork(def.json, n.frontMan);
-        Object.assign(rec, {
-          agents: parsed.agents,
-          cannotDo: parsed.cannotDo,
-          mcp: parsed.mcp,
-          description: rec.description || parsed.description,
-          sampleQueries: rec.sampleQueries.length ? rec.sampleQueries : parsed.sampleQueries,
-          definitionCors: def.cors ?? null,
-          lastModified: def.lastModified ?? null,
-          fetchedAt: new Date().toISOString().slice(0, 10),
-          digest: sha256(def.text),
-          instructions: frontInstructions(def.json, n.frontMan).slice(0, 24_000),
-          findings: scanStrings(allStrings(def.json)),
-        });
-        rec.problems.push(...parsed.problems);
-        const refs = [...new Set([...parsed.externalRefs, ...(links ? parseLinks(links, n.name) : [])])].sort();
-        for (const ref of refs) if (isCrawlable(ref)) edges.push({ from: rec.url, to: ref, kind: "tool" });
-      } else {
-        rec.problems.push(`network definition unavailable (${def.error ?? `HTTP ${def.status}`})`);
-      }
-    }
-    site.networks.push(rec);
-  }
-  for (const origin of manifest.allowedPeers) {
-    if (isCrawlable(origin)) edges.push({ from: realBase, to: normalizeBase(origin), kind: "peer" });
-  }
-  if (manifest.actions.bridge) site.bridge = await readBridge(manifest.actions.bridge, get);
-  return { site, edges };
-}
-
-/** Read the bridge's shared actions from its module source (never executed). */
-async function readBridge(bridgePageUrl, get) {
-  const bm = await get(new URL("agent-manifest.json", bridgePageUrl).href);
-  const modRef = bm.ok && bm.json?.actions?.module;
-  if (!modRef) return { actions: [], publicCallers: false };
-  const mod = await get(new URL(modRef, bm.finalUrl).href);
-  if (!mod.ok || !mod.text) return { actions: [], publicCallers: false };
-  const sources = [mod.text];
-  for (const imp of relativeImports(mod.text, mod.finalUrl).slice(0, 6)) {
-    const r = await get(imp);
-    if (r.ok && r.text) sources.push(r.text);
-  }
-  return parseBridgeActions(sources);
-}
 
 async function mapLimit(items, limit, fn) {
   const out = new Array(items.length);
