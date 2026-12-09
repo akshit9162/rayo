@@ -89,3 +89,19 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Opens an issue the day the scheduled crawl or deploy fails (the crawl once failed for five days
+  # unnoticed) and closes it on the next good run.
+  notify:
+    needs: [crawl, build, deploy]
+    if: always() && github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FAILED: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
+        run: .github/scripts/run-status.sh "Daily crawl is failing" "$([ "$FAILED" = true ] && echo failed || echo passed)"
