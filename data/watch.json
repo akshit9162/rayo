@@ -1,0 +1,4 @@
+{
+  "about": "Publishers who want a GitHub mention when Rayo sees their site change. Add yourself with a pull request: { \"site\": \"https://your-site.example/\", \"github\": \"your-handle\" }. Remove the line to stop.",
+  "watch": []
+}

@@ -29,6 +29,12 @@ Agent sites describe themselves; Rayo crawls the links between them and ranks ea
 4. **Hand off.** "Hand it to the top agent" gives the job to the best match's agent instead of opening its page. The page binds the network's `chosen_agent` slot to that site's network URL and sends the job to Rayo's assistant; the runtime asks the visitor on a card before contacting the site, and a booking or order opens in the site's own window.
 5. **Serve** as an agent site. The page has a search box and an assistant. Its three reads (`search_agentic_web`, `get_network_report`, `get_index_info`) are shared with every site (`"*"`) through the bridge, so any agent site can list Rayo as a tool.
 
+## For publishers
+
+- **Check your site:** paste it into [Check your site](https://akshit9162.github.io/rayo/#check), or run `node bin/check.mjs https://your-site.example/`. It reads your site the way the crawl does and lists what must be fixed and what would rank higher.
+- **Follow changes:** after each daily crawl, Rayo records networks that were added, moved, dropped, or whose required checks broke or were fixed, in [`data/changes.json`](data/changes.json) and as Atom feeds at `feeds/<host>.xml` (all sites: `feeds/all.xml`).
+- **Get mentioned:** add `{ "site": "https://your-site.example/", "github": "your-handle" }` to [`data/watch.json`](data/watch.json) with a pull request, and the crawl mentions you on a `Watch: <origin>` issue when your site changes. Nobody who has not opted in is contacted.
+
 ## Run it
 
 ```sh

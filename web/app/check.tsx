@@ -103,6 +103,10 @@ export function SiteCheck() {
                 <ul className="fixes">{result.improve.map((f) => <li key={f}>{f}</li>)}</ul>
               </>
             )}
+            <p className="check-follow">
+              Follow what Rayo sees change on this site: <a href={`feeds/${new URL(result.base).host.replace(/[^a-z0-9.-]/gi, "-")}.xml`}>Atom feed</a> (it appears with the first change), or add your GitHub handle to{" "}
+              <a href="https://github.com/akshit9162/rayo/blob/main/data/watch.json">data/watch.json</a> to be mentioned when it does.
+            </p>
             {result.networks.map((n) => (
               <details key={n.url} className="evidence">
                 <summary>Every check for {n.name}</summary>
