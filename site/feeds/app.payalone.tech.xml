@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/app.payalone.tech.xml</id>
+  <title>Rayo: changes for https://app.payalone.tech</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/app.payalone.tech.xml"/>
+  <link href="https://app.payalone.tech"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/app.payalone.tech.xml#2026-12-10-added-https://app.payalone.tech/agent/pay_alone</id>
+    <title>Added to Rayo: https://app.payalone.tech</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link href="https://app.payalone.tech/agent/pay_alone"/>
+    <summary>pay_alone, ranked 95 of 294</summary>
+  </entry>
+</feed>

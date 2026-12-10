@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/usepayalone.tech.xml</id>
+  <title>Rayo: changes for https://usepayalone.tech</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/usepayalone.tech.xml"/>
+  <link href="https://usepayalone.tech"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/usepayalone.tech.xml#2026-12-10-dropped-https://usepayalone.tech/agent/pay_alone</id>
+    <title>Dropped from Rayo: https://usepayalone.tech</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link href="https://usepayalone.tech/agent/pay_alone"/>
+    <summary>no longer linked from any crawled site or seed</summary>
+  </entry>
+</feed>

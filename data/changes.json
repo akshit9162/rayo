@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T16:53:11.167Z",
+ "updated": "2026-12-10T03:45:25.308Z",
  "events": [
+  {
+   "date": "2026-12-10",
+   "origin": "https://app.payalone.tech",
+   "kind": "added",
+   "network": "https://app.payalone.tech/agent/pay_alone",
+   "detail": "pay_alone, ranked 95 of 294"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://usepayalone.tech",
+   "kind": "dropped",
+   "network": "https://usepayalone.tech/agent/pay_alone",
+   "detail": "no longer linked from any crawled site or seed"
+  },
   {
    "date": "2026-12-09",
    "origin": "https://agentify-wizard.vercel.app",
