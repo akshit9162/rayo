@@ -47,7 +47,15 @@ const authorOf = new Map([...new Set(adders.values())].map((pr) => [pr, gh("pr",
 const firstPr = new Map();
 for (const [pr, who] of [...authorOf].sort((a, b) => a[0] - b[0])) if (!firstPr.has(who)) firstPr.set(who, pr);
 for (const [site, pr] of adders) adders.set(site, firstPr.get(authorOf.get(pr)));
-const plan = notes(findings(index, { adders }), { contacted: ledger.contacted, date });
+// Repos that cannot take an issue (gone, archived, issues off): their sites go to the PR route instead.
+const unreachable = new Set();
+for (const to of new Set(findings(index, { adders }).map((f) => f.to).filter((t) => t && !t.startsWith("pr#")))) {
+  try {
+    const r = JSON.parse(gh("api", `repos/${to}`, "--jq", "{has_issues, archived}"));
+    if (r.archived || !r.has_issues) unreachable.add(to.toLowerCase());
+  } catch { unreachable.add(to.toLowerCase()); }
+}
+const plan = notes(findings(index, { adders, unreachable }), { contacted: ledger.contacted, date });
 
 if (!send) {
   mkdirSync(out, { recursive: true });
@@ -65,16 +73,10 @@ for (const n of plan) {
   if (n.to.startsWith("pr#")) {
     entry.comment = gh("pr", "comment", n.to.slice(3), "-R", UPSTREAM, "--body", n.body);
   } else {
-    try {
-      const r = JSON.parse(gh("api", `repos/${n.to}`, "--jq", "{has_issues, archived}"));
-      if (r.archived) entry.skipped = "archived";
-      else if (!r.has_issues) entry.skipped = "issues off";
-    } catch { entry.skipped = "no such repo"; }
-    if (!entry.skipped) entry.issue = gh("issue", "create", "-R", n.to, "--title", n.title, "--body", n.body);
+    entry.issue = gh("issue", "create", "-R", n.to, "--title", n.title, "--body", n.body);
   }
   ledger.contacted.push(entry);
   writeFileSync(LEDGER, `${JSON.stringify(ledger, null, 1)}\n`);
-  if (entry.skipped) { console.log(`skipped ${n.to}: ${entry.skipped}`); continue; }
   sent++;
   console.log(entry.issue ?? entry.comment);
   execFileSync("sleep", ["20"]);

@@ -17,6 +17,8 @@ export function repoOf(site, sources = []) {
   }
   const project = site.match(/^https:\/\/([\w-]+)\.github\.io\/([\w.-]+)\//i);
   if (project) return `${project[1]}/${project[2]}`;
+  const cdn = site.match(/^https:\/\/(?:raw\.githubusercontent\.com\/([\w.-]+)\/([\w.-]+)\/|cdn\.jsdelivr\.net\/gh\/([\w.-]+)\/([\w.-]+?)(?:@|\/))/i);
+  if (cdn) return `${cdn[1] ?? cdn[3]}/${cdn[2] ?? cdn[4]}`;
   const user = site.match(/^https:\/\/([\w-]+)\.github\.io\/$/i);
   return user ? `${user[1]}/${user[1]}.github.io` : null;
 }
@@ -31,26 +33,38 @@ export function addedBy(lines) {
   return out;
 }
 
-/** A site found only through links ("link:<url>", "peer:<url>") goes to whoever runs the linking site. */
-function viaLinks(sources, targetOfSite) {
+// Hosts many unrelated people share: two sites under one of these are not the same owner.
+const SHARED = /(^|\.)(github\.io|pages\.dev|vercel\.app|netlify\.app|web\.app|firebaseapp\.com|workers\.dev|run\.app|is-a\.dev|onrender\.com)$/i;
+const domainOf = (host) => (SHARED.test(host) ? host : host.split(".").slice(-2).join("."));
+
+/** A site found only through links goes to whoever runs the linking site, but only when both sit on
+ * one domain the owner controls: a link to another domain is a partner, not the same owner. */
+function viaLinks(site, sources, targetOfSite) {
   for (const s of sources) {
     const m = s.match(/^(?:link|peer):(https?:\/\/.+)$/);
     if (!m) continue;
     const url = new URL(m[1]);
+    if (domainOf(url.host) !== domainOf(new URL(site).host)) continue;
     for (const [site, to] of targetOfSite) if (to && url.href.startsWith(site)) return to;
   }
   return null;
 }
 
 /** index -> [{ site, to, rank?, required, improve }] for every site with something to say.
- * adders: Map(site base -> PR number that added it to the list), from addedBy(). */
-export function findings(index, { adders = new Map() } = {}) {
+ * adders: Map(site base -> PR number that added it to the list), from addedBy().
+ * unreachable: lower-case repos that cannot take an issue. */
+export function findings(index, { adders = new Map(), unreachable = new Set() } = {}) {
   const out = [];
   const all = [...index.networks.map((n) => [n.site, n.sources]), ...index.misses.map((m) => [m.base, m.sources])];
   // Its repo, else the agentic-web PR that added it (from the list's history), else nowhere.
-  const target = (site, sources) => repoOf(site, sources) ?? (adders.has(site) ? `pr#${adders.get(site)}` : null);
+  // unreachable: repos that do not exist or take no issues, so the PR route is tried instead.
+  const target = (site, sources) => {
+    const repo = repoOf(site, sources);
+    if (repo && !unreachable.has(repo.toLowerCase())) return repo;
+    return adders.has(site) ? `pr#${adders.get(site)}` : null;
+  };
   const direct = new Map(all.map(([site, sources]) => [site, target(site, sources)]));
-  const to = (site, sources) => direct.get(site) ?? viaLinks(sources, direct);
+  const to = (site, sources) => direct.get(site) ?? viaLinks(site, sources, direct);
   const bySite = Map.groupBy(index.networks, (n) => n.site);
   for (const [site, networks] of bySite) {
     const { required, improve } = fixesFor(networks);
@@ -95,7 +109,7 @@ export function notes(found, { contacted = [], date }) {
       to,
       sites: sites.map((s) => s.site),
       title: broken ? "Rayo can't use your agent site yet" : "Ways your agent site can rank higher on Rayo",
-      body: `Hi, I run [Rayo](${PAGE}), a search engine for the open agentic web. It crawls the sites in cognizant-ai-labs/agentic-web and the sites they link to every day, and ranks each agent network on what it can show. ${onPr ? `This PR added ${sites.length > 1 ? "the sites" : "the site"} below to the agentic web list, so I'm writing here. ` : ""}On ${date} it found this:
+      body: `Hi, I run [Rayo](${PAGE}), a search engine for the open agentic web. Every day it crawls the sites listed in cognizant-ai-labs/agentic-web, plus the sites they link to, and ranks each agent network by what other agents can do with it. ${onPr ? `This PR added ${sites.length > 1 ? "the sites" : "the site"} below to the agentic web list, so I'm writing here. ` : ""}On ${date} Rayo found:
 
 ${sections.join("\n\n---\n\n")}
 

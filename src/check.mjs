@@ -14,8 +14,13 @@ const ADVICE = {
   cors: (d) => `Serve agent-manifest.json and every network definition with "Access-Control-Allow-Origin: *" so agents on other sites can read them (now: ${d}).`,
   integrity: (d) => `The declared digest or claim does not hold: ${d}. Publish a fresh digest after each change.`,
   safety: (d) => `Remove text aimed at other agents, rankers or keys: ${d}. It cuts the rank to a third.`,
-  live_for_callers: () => `Share at least one read action with "*" in bridge/bridge-actions.js, so any agent site can call you live.`,
-  acts: () => `Add a site or bridge action that books, orders or writes, so agents can get the job done with you.`,
+  live_for_callers: (d) => {
+    const pub = `If a read returns only what your public page already shows, such as hours, prices or a menu, its callerOrigins can be "*" so any agent site can call it. Keep exact origins for every other read and for all writes.`;
+    return /named sites only/.test(d)
+      ? `Only sites you name can call your agent live (${d.replace(/^shares /, "it shares ")}). ${pub}`
+      : `Other agent sites cannot call your agent live: it shares no reads. Add one in bridge/bridge-actions.js (template in the agentify-website skill). ${pub}`;
+  },
+  acts: () => `Your agent can only talk. If visitors come to your site to book, order or sign up, add a site action for it, so an agent can finish the job instead of sending them to a form.`,
   honest: () => `List what your agent cannot do in its grounding rules; honest limits rank higher.`,
   original: (d) => `This network ${d}. Describe what is different about yours.`,
 };

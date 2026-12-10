@@ -75,15 +75,26 @@ test("a site with no repo goes to the PR that added it, once", () => {
   assert.equal(notes(findings(idx, { adders }), { date: "2026-12-09", contacted: [{ to: "pr#5" }] }).length, 0);
 });
 
-test("a site found only through a link goes to whoever runs the linking site", () => {
+test("a link routes a note only within one owner's domain", () => {
   const idx = { networks: [
-    { site: "https://ann.github.io/lab/", url: "a", name: "A", sources: ["list"], checks: [check("honest", false)] },
-    { site: "https://peers.example/", url: "p", name: "P", sources: ["link:https://ann.github.io/lab/desk"], checks: [check("honest", false)] },
-    { site: "https://lost.example/", url: "l", name: "L", sources: ["link:https://nobody.example/x"], checks: [check("honest", false)] },
+    { site: "https://shop.example.com/", url: "a", name: "A", sources: ["github:ann/shop"], checks: [check("honest", false)] },
+    { site: "https://shop.example.com/s/b/", url: "b", name: "B", sources: ["link:https://shop.example.com/desk"], checks: [check("honest", false)] },
+    { site: "https://partner.example.org/", url: "c", name: "C", sources: ["link:https://shop.example.com/desk"], checks: [check("honest", false)] },
+    { site: "https://ann.github.io/lab/", url: "d", name: "D", sources: ["list"], checks: [check("honest", false)] },
+    { site: "https://bob.github.io/x/", url: "e", name: "E", sources: ["link:https://ann.github.io/lab/desk"], checks: [check("honest", false)] },
   ], misses: [] };
-  const f = findings(idx);
-  assert.equal(f.find((x) => x.site === "https://peers.example/").to, "ann/lab");
-  assert.equal(f.find((x) => x.site === "https://lost.example/").to, null);
+  const to = Object.fromEntries(findings(idx).map((f) => [f.site, f.to]));
+  assert.equal(to["https://shop.example.com/s/b/"], "ann/shop");
+  assert.equal(to["https://partner.example.org/"], null);
+  assert.equal(to["https://bob.github.io/x/"], "bob/x");
+});
+
+test("CDN copies map to their repo; a repo that takes no issues falls back to the PR", () => {
+  assert.equal(repoOf("https://raw.githubusercontent.com/Gac/repair/main/peer/"), "Gac/repair");
+  assert.equal(repoOf("https://cdn.jsdelivr.net/gh/lot/gd-peer@main/"), "lot/gd-peer");
+  const idx = { networks: [{ site: "https://ann.github.io/lab/", url: "d", name: "D", sources: [], checks: [check("honest", false)] }], misses: [] };
+  const [f] = findings(idx, { adders: new Map([["https://ann.github.io/lab/", 7]]), unreachable: new Set(["ann/lab"]) });
+  assert.equal(f.to, "pr#7");
 });
 
 test("a GitHub page listed beside a site is not reported as a dead site", () => {
