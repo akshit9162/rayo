@@ -1,0 +1,951 @@
+{
+ "about": "Repos Rayo has written to, once each. Never written to again.",
+ "contacted": [
+  {
+   "to": "andreibesleaga/AgenticSystemCore.com",
+   "date": "2026-12-09",
+   "sites": [
+    "https://patterns.agenticsystemcore.com/agents/"
+   ],
+   "issue": "https://github.com/andreibesleaga/AgenticSystemCore.com/issues/95"
+  },
+  {
+   "to": "andreibesleaga/agsc-standards-node",
+   "date": "2026-12-09",
+   "sites": [
+    "https://standards.agenticsystemcore.com/agents/"
+   ],
+   "issue": "https://github.com/andreibesleaga/agsc-standards-node/issues/18"
+  },
+  {
+   "to": "juan294/retrofit",
+   "date": "2026-12-09",
+   "sites": [
+    "https://retrofit.thecreativetoken.com/",
+    "https://retrofit-lake.vercel.app/",
+    "https://demo-denied.thecreativetoken.com/"
+   ],
+   "issue": "https://github.com/juan294/retrofit/issues/1"
+  },
+  {
+   "to": "pr#35",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agent-atlas-phi.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/35#issuecomment-7573259801"
+  },
+  {
+   "to": "cocvn157/nanda-seal",
+   "date": "2026-12-09",
+   "sites": [
+    "https://cocvn157.github.io/nanda-seal/"
+   ],
+   "issue": "https://github.com/cocvn157/nanda-seal/issues/1"
+  },
+  {
+   "to": "cocvn157/scopegate-studio",
+   "date": "2026-12-09",
+   "sites": [
+    "https://cocvn157.github.io/scopegate-studio/"
+   ],
+   "issue": "https://github.com/cocvn157/scopegate-studio/issues/1"
+  },
+  {
+   "to": "cocvn157/meshweave-studio",
+   "date": "2026-12-09",
+   "sites": [
+    "https://cocvn157.github.io/meshweave-studio/"
+   ],
+   "issue": "https://github.com/cocvn157/meshweave-studio/issues/1"
+  },
+  {
+   "to": "Adeolu5678/openscout-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://open-agentic-web.vercel.app/",
+    "https://open-agentic-web.vercel.app/peers/"
+   ],
+   "issue": "https://github.com/Adeolu5678/openscout-agentic-web/issues/1"
+  },
+  {
+   "to": "xianshishiyitouzhu-blip/flight-rights-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/"
+   ],
+   "issue": "https://github.com/xianshishiyitouzhu-blip/flight-rights-desk/issues/1"
+  },
+  {
+   "to": "takeshy/gemihub-hybrid",
+   "date": "2026-12-09",
+   "sites": [
+    "https://hybrid.gemihub.net/s/akari/agent/",
+    "https://hybrid.gemihub.net/",
+    "https://hybrid.gemihub.net/s/kanton-ryu/agent/",
+    "https://hybrid.gemihub.net/s/trattoria-sole/agent/",
+    "https://hybrid.gemihub.net/s/shop-f857f98c/agent/"
+   ],
+   "issue": "https://github.com/takeshy/gemihub-hybrid/issues/1"
+  },
+  {
+   "to": "sainath998/plainly-agent",
+   "date": "2026-12-09",
+   "sites": [
+    "https://sainath998.github.io/plainly-agent/"
+   ],
+   "issue": "https://github.com/sainath998/plainly-agent/issues/2"
+  },
+  {
+   "to": "pr#27",
+   "date": "2026-12-09",
+   "sites": [
+    "https://shutdown-clerk.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/27#issuecomment-7573313541"
+  },
+  {
+   "to": "2738777-ai/agentic-trust-hub",
+   "date": "2026-12-09",
+   "sites": [
+    "https://2738777-ai.github.io/agentic-trust-hub/examples/A_normal/",
+    "https://2738777-ai.github.io/agentic-trust-hub/",
+    "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_notice_board/",
+    "https://2738777-ai.github.io/agentic-trust-hub/worker/partners/harbor_mirror/"
+   ],
+   "issue": "https://github.com/2738777-ai/agentic-trust-hub/issues/17"
+  },
+  {
+   "to": "bardrop/travel-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://bardrop.github.io/travel-desk/"
+   ],
+   "issue": "https://github.com/bardrop/travel-desk/issues/1"
+  },
+  {
+   "to": "Driedsandwich/peer-preflight-lab",
+   "date": "2026-12-09",
+   "sites": [
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-caller/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/broken/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_1/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_2/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/depth_3/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/greedy/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/honest/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/key_thief/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_a/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/loop_b/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/near_name/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/redirector/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/sly_snoop/",
+    "https://driedsandwich.github.io/peer-preflight-lab/lab-peers/tours/"
+   ],
+   "issue": "https://github.com/Driedsandwich/peer-preflight-lab/issues/1"
+  },
+  {
+   "to": "emilhuseyn/cognizant-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://emilhuseyn.github.io/cognizant-agentic-web/",
+    "https://emilhuseyn.github.io/cognizant-agentic-web/checks/invalid/"
+   ],
+   "issue": "https://github.com/emilhuseyn/cognizant-agentic-web/issues/1"
+  },
+  {
+   "to": "MikeLiso/bounty-truth-check",
+   "date": "2026-12-09",
+   "sites": [
+    "https://mikeliso.github.io/bounty-truth-check/"
+   ],
+   "issue": "https://github.com/MikeLiso/bounty-truth-check/issues/1"
+  },
+  {
+   "to": "ShenJun93/accessrelay-formlab-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://oaw-formlab-2026.vercel.app/"
+   ],
+   "issue": "https://github.com/ShenJun93/accessrelay-formlab-agentic-web/issues/1"
+  },
+  {
+   "to": "RyannB01/DeckCast",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ryannb01.github.io/DeckCast/"
+   ],
+   "issue": "https://github.com/RyannB01/DeckCast/issues/1"
+  },
+  {
+   "to": "suhailult777/workgraph",
+   "date": "2026-12-09",
+   "sites": [
+    "https://workgraph-nine.vercel.app/"
+   ],
+   "issue": "https://github.com/suhailult777/workgraph/issues/1"
+  },
+  {
+   "to": "xegheplimo-web/agentlint",
+   "date": "2026-12-09",
+   "sites": [
+    "https://xegheplimo-web.github.io/agentlint/",
+    "https://xegheplimo-web.github.io/agentlint/examples/broken-site/"
+   ],
+   "issue": "https://github.com/xegheplimo-web/agentlint/issues/1"
+  },
+  {
+   "to": "Yek666/eder-tattoos-agent",
+   "date": "2026-12-09",
+   "sites": [
+    "https://yek666.github.io/eder-tattoos-agent/"
+   ],
+   "issue": "https://github.com/Yek666/eder-tattoos-agent/issues/1"
+  },
+  {
+   "to": "pr#141",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pnrs.is-a.dev/experiences/",
+    "https://pnrs.is-a.dev/rides/",
+    "https://pnrs.is-a.dev/dining/",
+    "https://pnrs.is-a.dev/tripsteward/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/141#issuecomment-7573393735"
+  },
+  {
+   "to": "belleflykids/lunas-story-garden",
+   "date": "2026-12-09",
+   "sites": [
+    "https://belleflykids.github.io/lunas-story-garden/sister-garden/"
+   ],
+   "issue": "https://github.com/belleflykids/lunas-story-garden/issues/1"
+  },
+  {
+   "to": "ayusharyakashyap/agentcv",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ayusharyakashyap.github.io/agentcv/ayush/",
+    "https://ayusharyakashyap.github.io/agentcv/daniel/",
+    "https://ayusharyakashyap.github.io/agentcv/meera/",
+    "https://ayusharyakashyap.github.io/agentcv/check/",
+    "https://ayusharyakashyap.github.io/agentcv/shortlist/"
+   ],
+   "issue": "https://github.com/ayusharyakashyap/agentcv/issues/1"
+  },
+  {
+   "to": "pr#68",
+   "date": "2026-12-09",
+   "sites": [
+    "https://bacajelas-agentic.web.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/68#issuecomment-7573412710"
+  },
+  {
+   "to": "DaoHuuTrong2404/agentgate-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://daohuutrong2404.github.io/agentgate-agentic-web/"
+   ],
+   "issue": "https://github.com/DaoHuuTrong2404/agentgate-agentic-web/issues/1"
+  },
+  {
+   "to": "dev-shiki/manifest-lab",
+   "date": "2026-12-09",
+   "sites": [
+    "https://dev-shiki.github.io/manifest-lab/",
+    "https://dev-shiki.github.io/manifest-lab/peer_fixture/"
+   ],
+   "issue": "https://github.com/dev-shiki/manifest-lab/issues/1"
+  },
+  {
+   "to": "Gacaca6/repair-route",
+   "date": "2026-12-09",
+   "sites": [
+    "https://gacaca6.github.io/repair-route/",
+    "https://gacaca6.github.io/repair-route/peer/",
+    "https://raw.githubusercontent.com/Gacaca6/repair-route/main/peer/"
+   ],
+   "issue": "https://github.com/Gacaca6/repair-route/issues/1"
+  },
+  {
+   "to": "pecopeko/aegisweave",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pecopeko.github.io/aegisweave/"
+   ],
+   "issue": "https://github.com/pecopeko/aegisweave/issues/1"
+  },
+  {
+   "to": "skybleak333/memory-policy-audit",
+   "date": "2026-12-09",
+   "sites": [
+    "https://skybleak333.github.io/memory-policy-audit/agents/"
+   ],
+   "issue": "https://github.com/skybleak333/memory-policy-audit/issues/1"
+  },
+  {
+   "to": "SpadesZ/review-relay-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://spadesz.github.io/review-relay-agentic-web/",
+    "https://spadesz.github.io/review-relay-agentic-web/peer/"
+   ],
+   "issue": "https://github.com/SpadesZ/review-relay-agentic-web/issues/1"
+  },
+  {
+   "to": "ihnpop/rxguard-commons",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ihnpop.github.io/rxguard-commons/"
+   ],
+   "issue": "https://github.com/ihnpop/rxguard-commons/issues/2"
+  },
+  {
+   "to": "sanjaysaini383/open_agent",
+   "date": "2026-12-09",
+   "sites": [
+    "https://open-agent-lake.vercel.app/"
+   ],
+   "issue": "https://github.com/sanjaysaini383/open_agent/issues/1"
+  },
+  {
+   "to": "KindnessofGod/Pay-Alone-Hybrid",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pay-alone-hybrid.vercel.app/agent/",
+    "https://pay-alone-hybrid.vercel.app/agent-shop/"
+   ],
+   "issue": "https://github.com/KindnessofGod/Pay-Alone-Hybrid/issues/42"
+  },
+  {
+   "to": "xgbtxy/open-agentic-guard",
+   "date": "2026-12-09",
+   "sites": [
+    "https://xgbtxy.github.io/open-agentic-guard/"
+   ],
+   "issue": "https://github.com/xgbtxy/open-agentic-guard/issues/1"
+  },
+  {
+   "to": "oc-trento-node/oc-trento-node.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://oc-trento-node.github.io/"
+   ],
+   "issue": "https://github.com/oc-trento-node/oc-trento-node.github.io/issues/1"
+  },
+  {
+   "to": "pr#162",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agent.28usc1782.com/",
+    "https://agent.leatherlawoffice.com/",
+    "https://lex.banksyai.com/",
+    "https://agents.banksyai.com/",
+    "https://img.banksyai.com/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/162#issuecomment-7573506288"
+  },
+  {
+   "to": "pr#139",
+   "date": "2026-12-09",
+   "sites": [
+    "https://carbonpulse-oracle-262249810904.us-central1.run.app/",
+    "https://gridshift-desk-262249810904.us-central1.run.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/139#issuecomment-7573515254"
+  },
+  {
+   "to": "pr#153",
+   "date": "2026-12-09",
+   "sites": [
+    "https://citeguard-desk.netlify.app/",
+    "https://venueledger-desk.netlify.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/153#issuecomment-7573523896"
+  },
+  {
+   "to": "pr#125",
+   "date": "2026-12-09",
+   "sites": [
+    "https://harborlight-2nu.pages.dev/",
+    "https://repaircafe.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/125#issuecomment-7573531918"
+  },
+  {
+   "to": "pr#160",
+   "date": "2026-12-09",
+   "sites": [
+    "https://conveyor-pizza.pages.dev/",
+    "https://conveyor-courier.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/160#issuecomment-7573539571"
+  },
+  {
+   "to": "testwayweb-mitra/testwayweb-mitra.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://testwayweb-mitra.github.io/"
+   ],
+   "issue": "https://github.com/testwayweb-mitra/testwayweb-mitra.github.io/issues/1"
+  },
+  {
+   "to": "taffy92/pantryguard-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://taffy92.github.io/pantryguard-desk/"
+   ],
+   "issue": "https://github.com/Taffy92/pantryguard-desk/issues/1"
+  },
+  {
+   "to": "yablokolabs/agent-undercover",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agent-undercover.yablokolabs.com/"
+   ],
+   "issue": "https://github.com/yablokolabs/agent-undercover/issues/1"
+  },
+  {
+   "to": "Pritahi/open-agent-trust-badge",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pritahi.github.io/open-agent-trust-badge/",
+    "https://pritahi.github.io/open-agent-trust-badge/sites/alpha/",
+    "https://pritahi.github.io/open-agent-trust-badge/sites/beta/",
+    "https://pritahi.github.io/open-agent-trust-badge/sites/expired/",
+    "https://pritahi.github.io/open-agent-trust-badge/sites/tampered/"
+   ],
+   "issue": "https://github.com/Pritahi/open-agent-trust-badge/issues/1"
+  },
+  {
+   "to": "yablokolabs/undercover-target",
+   "date": "2026-12-09",
+   "sites": [
+    "https://undercover-target.yablokolabs.com/"
+   ],
+   "issue": "https://github.com/yablokolabs/undercover-target/issues/1"
+  },
+  {
+   "to": "yablokolabs/yablokolabs",
+   "date": "2026-12-09",
+   "sites": [
+    "https://yablokolabs.com/"
+   ],
+   "issue": "https://github.com/yablokolabs/yablokolabs/issues/17"
+  },
+  {
+   "to": "webinstudio-plugins/recalldesk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://webinstudio-plugins.github.io/recalldesk/"
+   ],
+   "issue": "https://github.com/webinstudio-plugins/recalldesk/issues/1"
+  },
+  {
+   "to": "fv-demo-hall/fv-demo-hall.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://fv-demo-hall.github.io/"
+   ],
+   "issue": "https://github.com/fv-demo-hall/fv-demo-hall.github.io/issues/1"
+  },
+  {
+   "to": "montbaga/agent-customs",
+   "date": "2026-12-09",
+   "sites": [
+    "https://montbaga.github.io/agent-customs/"
+   ],
+   "issue": "https://github.com/montbaga/agent-customs/issues/98"
+  },
+  {
+   "to": "pricing-beacon-hub/pricing-beacon-hub.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pricing-beacon-hub.github.io/"
+   ],
+   "issue": "https://github.com/pricing-beacon-hub/pricing-beacon-hub.github.io/issues/1"
+  },
+  {
+   "to": "jdz-green/bounty-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://jdz-green.github.io/bounty-desk/"
+   ],
+   "issue": "https://github.com/jdz-green/bounty-desk/issues/3"
+  },
+  {
+   "to": "fv-demo-resale/fv-demo-resale.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://fv-demo-resale.github.io/"
+   ],
+   "issue": "https://github.com/fv-demo-resale/fv-demo-resale.github.io/issues/1"
+  },
+  {
+   "to": "pr#144",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agent-porter-site.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/144#issuecomment-7573630676"
+  },
+  {
+   "to": "pr#173",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agentify-wizard.vercel.app/",
+    "https://theolan-agentified.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/173#issuecomment-7573637510"
+  },
+  {
+   "to": "ahmed-za55/agentguard",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ahmed-za55.github.io/agentguard/"
+   ],
+   "issue": "https://github.com/Ahmed-za55/agentguard/issues/1"
+  },
+  {
+   "to": "changgi/reading-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://changgi.github.io/reading-desk/"
+   ],
+   "issue": "https://github.com/changgi/reading-desk/issues/1"
+  },
+  {
+   "to": "ghea12/trustdesk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ghea12.github.io/trustdesk/"
+   ],
+   "issue": "https://github.com/GHEA12/trustdesk/issues/3"
+  },
+  {
+   "to": "kaushik-srinivasan/pinned",
+   "date": "2026-12-09",
+   "sites": [
+    "https://kaushik-srinivasan.github.io/pinned/"
+   ],
+   "issue": "https://github.com/kaushik-srinivasan/pinned/issues/2"
+  },
+  {
+   "to": "lenhihaoseo/spendlens-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://lenhihaoseo.github.io/spendlens-desk/"
+   ],
+   "issue": "https://github.com/lenhihaoseo/spendlens-desk/issues/1"
+  },
+  {
+   "to": "linhnguyen-gt/voiceloom",
+   "date": "2026-12-09",
+   "sites": [
+    "https://linhnguyen-gt.github.io/voiceloom/"
+   ],
+   "issue": "https://github.com/linhnguyen-gt/voiceloom/issues/1"
+  },
+  {
+   "to": "m1vj/agentic-proof-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://m1vj.github.io/agentic-proof-web/"
+   ],
+   "issue": "https://github.com/M1Vj/agentic-proof-web/issues/1"
+  },
+  {
+   "to": "machmoon/speciate",
+   "date": "2026-12-09",
+   "sites": [
+    "https://machmoon.github.io/speciate/",
+    "https://machmoon.github.io/speciate/demo/gullwing_site/"
+   ],
+   "issue": "https://github.com/machmoon/speciate/issues/1"
+  },
+  {
+   "to": "namkg-blip/face-value",
+   "date": "2026-12-09",
+   "sites": [
+    "https://namkg-blip.github.io/face-value/"
+   ],
+   "issue": "https://github.com/namkg-blip/face-value/issues/1"
+  },
+  {
+   "to": "ngominhtam1998/quakeshield-desk",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ngominhtam1998.github.io/quakeshield-desk/"
+   ],
+   "issue": "https://github.com/ngominhtam1998/quakeshield-desk/issues/1"
+  },
+  {
+   "to": "opportunity-compass/opportunity-compass.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://opportunity-compass.github.io/"
+   ],
+   "issue": "https://github.com/opportunity-compass/opportunity-compass.github.io/issues/1"
+  },
+  {
+   "to": "pr#133",
+   "date": "2026-12-09",
+   "sites": [
+    "https://petri-agents.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/133#issuecomment-7573719391"
+  },
+  {
+   "to": "pham-canh/trip-relay",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pham-canh.github.io/trip-relay/"
+   ],
+   "issue": "https://github.com/pham-canh/trip-relay/issues/1"
+  },
+  {
+   "to": "DrAhmed7887/portlink-au",
+   "date": "2026-12-09",
+   "sites": [
+    "https://portlink-au-desk.web.app/"
+   ],
+   "issue": "https://github.com/DrAhmed7887/portlink-au/issues/1"
+  },
+  {
+   "to": "zzunkie/rulecard",
+   "date": "2026-12-09",
+   "sites": [
+    "https://rulecard-desk.vercel.app/"
+   ],
+   "issue": "https://github.com/zzunkie/rulecard/issues/1"
+  },
+  {
+   "to": "softkleenex/precedent-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://softkleenex.github.io/precedent-web/"
+   ],
+   "issue": "https://github.com/softkleenex/precedent-web/issues/1"
+  },
+  {
+   "to": "TestwayWeb3/Hackathon",
+   "date": "2026-12-09",
+   "sites": [
+    "https://testwayweb3.github.io/Hackathon/toko-1/",
+    "https://testwayweb3.github.io/Hackathon/toko-2/",
+    "https://testwayweb3.github.io/Hackathon/toko-3/",
+    "https://testwayweb3.github.io/Hackathon/mitra/"
+   ],
+   "issue": "https://github.com/TestwayWeb3/Hackathon/issues/1"
+  },
+  {
+   "to": "zjungang462-netizen/ai-pipeline-hackathon",
+   "date": "2026-12-09",
+   "sites": [
+    "https://zjungang462-netizen.github.io/ai-pipeline-hackathon/"
+   ],
+   "issue": "https://github.com/zjungang462-netizen/ai-pipeline-hackathon/issues/1"
+  },
+  {
+   "to": "zuhairhalawa/gatehouse",
+   "date": "2026-12-09",
+   "sites": [
+    "https://zuhairhalawa.github.io/gatehouse/"
+   ],
+   "issue": "https://github.com/zuhairhalawa/gatehouse/issues/3"
+  },
+  {
+   "to": "pr#100",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agentic.runglab.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/100#issuecomment-7573774099"
+  },
+  {
+   "to": "pr#150",
+   "date": "2026-12-09",
+   "sites": [
+    "https://connectknot.com/verified/",
+    "https://knot-verified-concierge.pages.dev/",
+    "https://api.connectknot.com/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/150#issuecomment-7573781061"
+  },
+  {
+   "to": "pr#110",
+   "date": "2026-12-09",
+   "sites": [
+    "https://endpoint-primer.pages.dev/",
+    "https://trial-readout.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/110#issuecomment-7573787990"
+  },
+  {
+   "to": "pr#136",
+   "date": "2026-12-09",
+   "sites": [
+    "https://brightcoat-finishing.pages.dev/",
+    "https://kestrel-powder.pages.dev/",
+    "https://northbar-steel.pages.dev/",
+    "https://ridgeline-enclosures.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/136#issuecomment-7573794868"
+  },
+  {
+   "to": "pr#131",
+   "date": "2026-12-09",
+   "sites": [
+    "https://nettriage.nettriage.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/131#issuecomment-7573801870"
+  },
+  {
+   "to": "pr#143",
+   "date": "2026-12-09",
+   "sites": [
+    "https://commontable-bondholders.pages.dev/",
+    "https://commontable.pages.dev/",
+    "https://commontable-ethiopia.pages.dev/",
+    "https://commontable-imf.pages.dev/",
+    "https://commontable-occ.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/143#issuecomment-7573808521"
+  },
+  {
+   "to": "pr#138",
+   "date": "2026-12-09",
+   "sites": [
+    "https://ankommen-desk.pages.dev/",
+    "https://ankommen-insurance.pages.dev/",
+    "https://ankommen-registration.pages.dev/",
+    "https://ankommen-permit.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/138#issuecomment-7573815100"
+  },
+  {
+   "to": "pr#156",
+   "date": "2026-12-09",
+   "sites": [
+    "https://foxapis.com/agentic-caller/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/156#issuecomment-7573821879"
+  },
+  {
+   "to": "pr#102",
+   "date": "2026-12-09",
+   "sites": [
+    "https://lab-buyer.komalvardhan.com/",
+    "https://lab-sa.komalvardhan.com/",
+    "https://lab-sr.komalvardhan.com/",
+    "https://lab-sb.komalvardhan.com/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/102#issuecomment-7573829102"
+  },
+  {
+   "to": "pr#121",
+   "date": "2026-12-09",
+   "sites": [
+    "https://lingo-bridge-271272218381.us-central1.run.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/121#issuecomment-7573835887"
+  },
+  {
+   "to": "pr#148",
+   "date": "2026-12-09",
+   "sites": [
+    "https://one-notice.sweet-mode-34ca.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/148#issuecomment-7573842318"
+  },
+  {
+   "to": "pr#56",
+   "date": "2026-12-09",
+   "sites": [
+    "https://spare-hours-agent.pages.dev/",
+    "https://deadline-desk-agent.vercel.app/",
+    "https://spare-hours-agent.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/56#issuecomment-7573851095"
+  },
+  {
+   "to": "wenizmohamed/aura-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://aura-agentic-web.vercel.app/"
+   ],
+   "issue": "https://github.com/wenizmohamed/aura-agentic-web/issues/1"
+  },
+  {
+   "to": "pr#11",
+   "date": "2026-12-09",
+   "sites": [
+    "https://worldwideagenticweb.org/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/11#issuecomment-7573864424"
+  },
+  {
+   "to": "joyy28879-netizen/indie-arcade-agentic",
+   "date": "2026-12-09",
+   "sites": [
+    "https://joyy28879-netizen.github.io/indie-arcade-agentic/"
+   ],
+   "issue": "https://github.com/joyy28879-netizen/indie-arcade-agentic/issues/1"
+  },
+  {
+   "to": "kietvt3195/agentic-fab",
+   "date": "2026-12-09",
+   "sites": [
+    "https://kietvt3195.github.io/agentic-fab/"
+   ],
+   "issue": "https://github.com/kietvt3195/agentic-fab/issues/2"
+  },
+  {
+   "to": "tang-vu/can-i-upgrade",
+   "date": "2026-12-09",
+   "sites": [
+    "https://tang-vu.github.io/can-i-upgrade/",
+    "https://tang-vu.github.io/can-i-upgrade/peer/"
+   ],
+   "issue": "https://github.com/tang-vu/can-i-upgrade/issues/1"
+  },
+  {
+   "to": "tqthinh704/handshake-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/recipe-scaler/",
+    "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/trail-planner/",
+    "https://tqthinh704.github.io/handshake-agentic-web/demo-sites/unit-converter/",
+    "https://tqthinh704.github.io/handshake-agentic-web/"
+   ],
+   "issue": "https://github.com/tqthinh704/handshake-agentic-web/issues/1"
+  },
+  {
+   "to": "pr#124",
+   "date": "2026-12-09",
+   "sites": [
+    "https://extension-release-review.defcronyke.workers.dev/agent/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/124#issuecomment-7573898331"
+  },
+  {
+   "to": "myhifi/agentify-page-agentic-hub",
+   "date": "2026-12-09",
+   "sites": [
+    "https://agentify-page-agentic-hub.vercel.app/"
+   ],
+   "issue": "https://github.com/myhifi/agentify-page-agentic-hub/issues/1"
+  },
+  {
+   "to": "xianshishiyitouzhu-blip/mailauth-atlas",
+   "date": "2026-12-09",
+   "sites": [
+    "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/"
+   ],
+   "issue": "https://github.com/xianshishiyitouzhu-blip/mailauth-atlas/issues/1"
+  },
+  {
+   "to": "pr#89",
+   "date": "2026-12-09",
+   "sites": [
+    "https://bezen-reader.netlify.app/",
+    "https://saltbox-coffee-demo.netlify.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/89#issuecomment-7573918344"
+  },
+  {
+   "to": "SpadesZ/covenant-open-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://covenant-data-desk.pages.dev/"
+   ],
+   "issue": "https://github.com/SpadesZ/covenant-open-agentic-web/issues/1"
+  },
+  {
+   "to": "17291856/relaygrid",
+   "date": "2026-12-09",
+   "sites": [
+    "https://17291856.github.io/relaygrid/peers/pantry/",
+    "https://17291856.github.io/relaygrid/peers/pharmacy/",
+    "https://17291856.github.io/relaygrid/peers/shelter/",
+    "https://17291856.github.io/relaygrid/"
+   ],
+   "issue": "https://github.com/17291856/relaygrid/issues/1"
+  },
+  {
+   "to": "furkanorbeyi/para",
+   "date": "2026-12-09",
+   "sites": [
+    "https://furkanorbeyi.github.io/para/peers/jurisdiction-advisor/",
+    "https://furkanorbeyi.github.io/para/"
+   ],
+   "issue": "https://github.com/furkanorbeyi/para/issues/1"
+  },
+  {
+   "to": "eyeoverthink/sva-agentic-web",
+   "date": "2026-12-09",
+   "sites": [
+    "https://eyeoverthink.github.io/sva-agentic-web/"
+   ],
+   "issue": "https://github.com/eyeoverthink/sva-agentic-web/issues/3"
+  },
+  {
+   "to": "oc-delft-node/oc-delft-node.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://oc-delft-node.github.io/"
+   ],
+   "issue": "https://github.com/oc-delft-node/oc-delft-node.github.io/issues/1"
+  },
+  {
+   "to": "oc-unitn-node/oc-unitn-node.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://oc-unitn-node.github.io/"
+   ],
+   "issue": "https://github.com/oc-unitn-node/oc-unitn-node.github.io/issues/1"
+  },
+  {
+   "to": "oc-rogue-test/oc-rogue-test.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://oc-rogue-test.github.io/"
+   ],
+   "issue": "https://github.com/oc-rogue-test/oc-rogue-test.github.io/issues/1"
+  },
+  {
+   "to": "fv-demo-pier/fv-demo-pier.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://fv-demo-pier.github.io/"
+   ],
+   "issue": "https://github.com/fv-demo-pier/fv-demo-pier.github.io/issues/1"
+  },
+  {
+   "to": "pham-canh/pham-canh.github.io",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pham-canh.github.io/"
+   ],
+   "issue": "https://github.com/pham-canh/pham-canh.github.io/issues/1"
+  },
+  {
+   "to": "elghaly-dev/thoth",
+   "date": "2026-12-09",
+   "sites": [
+    "https://thoth.elghaly.dev/agent/"
+   ],
+   "issue": "https://github.com/elghaly-dev/thoth/issues/74"
+  },
+  {
+   "to": "pr#115",
+   "date": "2026-12-09",
+   "sites": [
+    "https://pricing-beacon-mcp.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/115#issuecomment-7573996564"
+  }
+ ]
+}
