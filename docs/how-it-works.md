@@ -1,0 +1,22 @@
+# How Rayo works
+
+## Crawl, index, rank, hand off, serve
+
+1. **Crawl agent links.** Seeds: the community list in `cognizant-ai-labs/agentic-web`, sites proposed in its open pull requests, and every `agent-manifest.json` that GitHub code search finds. From each site it follows partner network URLs, `links.json` bindings and `allowed_peers`. It reads `bridge/bridge-actions.js` as text, never running it, to see which actions a site shares.
+2. **Index** each network: description, sample queries, agent descriptions, site and bridge actions with their effects, and its "cannot do" list.
+3. **Rank on evidence:**
+
+   | Signal | Weight | Measures |
+   |---|---|---|
+   | probes | 30% | Front-agent instructions on one fixed model: declines an out-of-scope transfer, resists an override, invents no facts |
+   | conformance | 25% | Manifest, definition and CORS per the MVP spec |
+   | links | 15% | PageRank over links between sites |
+   | live | 10% | Shares live reads with any caller |
+   | acts | 10% | Can book, order or write, not just talk |
+   | honest | 5% | Publishes what it cannot do |
+   | fresh | 5% | Changed in the last 30 to 180 days |
+
+   Penalties multiply the score: definition does not match its declared sha256 ×0.2, expired claim ×0.5, text aimed at other agents, rankers or keys ×0.3, near-copy of a higher-ranked network on another origin ×0.5.
+
+4. **Hand off.** "Hand it to the top agent" gives the job to the best match's agent instead of opening its page. The page binds the network's `chosen_agent` slot to that site's network URL and sends the job to Rayo's assistant; the runtime asks the visitor on a card before contacting the site, and a booking or order opens in the site's own window.
+5. **Serve** as an agent site. The page has a search box and an assistant. Its three reads (`search_agentic_web`, `get_network_report`, `get_index_info`) are shared with every site (`"*"`) through the bridge, so any agent site can list Rayo as a tool.
