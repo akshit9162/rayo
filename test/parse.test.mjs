@@ -80,6 +80,9 @@ test("bridge actions are read from source text, including imported modules", () 
   assert.equal(parseBridgeActions(['const EVERY_SITE = ["*"];\n{ name: "s", effect: "read", callerOrigins: EVERY_SITE }']).publicCallers, true);
   assert.equal(parseBridgeActions(['const CALLERS = ["*"];\n{ name: "s", effect: "read", callerOrigins: CALLERS }']).publicCallers, true);
   assert.equal(parseBridgeActions(['const EVERY_SITE = ["*"];\n{ name: "s", effect: "read", callerOrigins: OWN_SITES }']).publicCallers, false);
+  const template = 'class BridgeActions {\n  static CALLERS = ["https://partner.example"];\n  static EVERY_SITE = ["*"];\n';
+  assert.equal(parseBridgeActions([template + '{ name: "s", effect: "read", callerOrigins: BridgeActions.EVERY_SITE } }']).publicCallers, true);
+  assert.equal(parseBridgeActions([template + '{ name: "s", effect: "read", callerOrigins: BridgeActions.CALLERS } }']).publicCallers, false);
 });
 
 test("submitted seeds: one https URL per line, comments and other schemes skipped", async () => {
