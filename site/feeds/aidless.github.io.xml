@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/aidless.github.io.xml</id>
+  <title>Rayo: changes for https://aidless.github.io</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/aidless.github.io.xml"/>
+  <link href="https://aidless.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/aidless.github.io.xml#2026-12-10-added-https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals</id>
+    <title>Added to Rayo: https://aidless.github.io</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link href="https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals"/>
+    <summary>keycheck_rentals, ranked 73 of 305</summary>
+  </entry>
+</feed>

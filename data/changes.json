@@ -1,12 +1,89 @@
 {
- "updated": "2026-12-10T03:45:25.308Z",
+ "updated": "2026-12-10T18:22:32.565Z",
  "events": [
+  {
+   "date": "2026-12-10",
+   "origin": "https://aidless.github.io",
+   "kind": "added",
+   "network": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+   "detail": "keycheck_rentals, ranked 73 of 305"
+  },
   {
    "date": "2026-12-10",
    "origin": "https://app.payalone.tech",
    "kind": "added",
    "network": "https://app.payalone.tech/agent/pay_alone",
    "detail": "pay_alone, ranked 95 of 294"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://cf-x402-mcp.yan8925298.workers.dev",
+   "kind": "added",
+   "network": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh",
+   "detail": "cf_x402_agentware_mesh, ranked 219 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://coldrelay-desk.pages.dev",
+   "kind": "added",
+   "network": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "detail": "coldrelay_desk, ranked 134 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://cryoroute-carrier.pages.dev",
+   "kind": "added",
+   "network": "https://cryoroute-carrier.pages.dev/cryoroute_carrier",
+   "detail": "cryoroute_carrier, ranked 49 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://marsone507-jpg.github.io",
+   "kind": "added",
+   "network": "https://marsone507-jpg.github.io/quorumbus/quorum_bus",
+   "detail": "quorum_bus, ranked 83 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://meridian-pharmahub.pages.dev",
+   "kind": "added",
+   "network": "https://meridian-pharmahub.pages.dev/meridian_pharmahub",
+   "detail": "meridian_pharmahub, ranked 50 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://muratbhh222-hub.github.io",
+   "kind": "added",
+   "network": "https://muratbhh222-hub.github.io/already-decided/already_decided",
+   "detail": "already_decided, ranked 84 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://nordic-biovault.pages.dev",
+   "kind": "added",
+   "network": "https://nordic-biovault.pages.dev/nordic_biovault",
+   "detail": "nordic_biovault, ranked 247 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://rulecard-builder.vercel.app",
+   "kind": "added",
+   "network": "https://rulecard-builder.vercel.app/rulecard_builder",
+   "detail": "rulecard_builder, ranked 184 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://servicebridge-zeta.vercel.app",
+   "kind": "added",
+   "network": "https://servicebridge-zeta.vercel.app/service_broker",
+   "detail": "service_broker, ranked 92 of 305"
+  },
+  {
+   "date": "2026-12-10",
+   "origin": "https://taffy92.github.io",
+   "kind": "added",
+   "network": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+   "detail": "solarsense_desk, ranked 94 of 305"
   },
   {
    "date": "2026-12-10",

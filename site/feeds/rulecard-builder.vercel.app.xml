@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/rulecard-builder.vercel.app.xml</id>
+  <title>Rayo: changes for https://rulecard-builder.vercel.app</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/rulecard-builder.vercel.app.xml"/>
+  <link href="https://rulecard-builder.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/rulecard-builder.vercel.app.xml#2026-12-10-added-https://rulecard-builder.vercel.app/rulecard_builder</id>
+    <title>Added to Rayo: https://rulecard-builder.vercel.app</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link href="https://rulecard-builder.vercel.app/rulecard_builder"/>
+    <summary>rulecard_builder, ranked 184 of 305</summary>
+  </entry>
+</feed>
