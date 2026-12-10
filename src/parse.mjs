@@ -168,7 +168,10 @@ export function parseBridgeActions(sources) {
     if (actions.some((a) => a.name === m[1])) continue;
     actions.push({ name: m[1], effect: m[2] });
   }
-  const publicCallers = /callerOrigins:\s*\[\s*["']\*["']/.test(text) || /CALLERS\s*=\s*\[\s*["']\*["']/.test(text);
+  // Count ["*"] written inline or through a constant, e.g. const EVERY_SITE = ["*"].
+  const everySite = [...text.matchAll(/([A-Za-z_$][\w$]*)\s*=\s*\[\s*["']\*["']\s*\]/g)].map((m) => m[1]);
+  const callers = [...text.matchAll(/callerOrigins:\s*([A-Za-z_$][\w$]*|\[\s*["']\*["'])/g)].map((m) => m[1]);
+  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.includes(c));
   return { actions, publicCallers };
 }
 
