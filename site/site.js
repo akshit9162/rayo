@@ -42,9 +42,10 @@ export class AssistantMount {
       booted.engine.onActionConfirm = AssistantMount.review;
       AssistantMount.defaultConsent = booted.engine.onConsent;
       booted.engine.onConsent = AssistantMount.consent;
-      // Without a key the chat cannot answer yet. This is the same test as the
-      // runtime's "API key required" badge in runtime/ui.js.
+      // Without a key the chat cannot answer yet, unless the site pays for the model. This is
+      // the same test as the runtime's "API key required" badge in runtime/ui.js.
       const needsKey = !booted.engine.mockLLM
+        && !booted.engine.publisherFundedLLM
         && (!booted.engine.byokKey || booted.engine.byokKey === "demo");
       status.textContent = needsKey
         ? "Assistant needs your AI provider key. Add it in AI model settings below."

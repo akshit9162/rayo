@@ -10,7 +10,7 @@ import { LlmClient } from "./llm.js";
 import { ToolSandbox } from "./sandbox.js";
 import { TraceBus } from "./trace.js";
 import { fetchManifest, fetchText, resolveUrl, RemoteRegistry } from "./remote.js";
-import { runAgent } from "./runner.js";
+import { runAgent, toolFailure } from "./runner.js";
 import { McpClient } from "./mcp.js";
 import { fallbackModel, normalizeModelName } from "./model.js";
 import { interactionMessage } from "./cruse.js";
@@ -51,24 +51,39 @@ export async function isPublishedMockRouter(router, fetchImpl = fetch) {
   }
 }
 
+/**
+ * True when `url` is the router this site's manifest says the site pays for
+ * (`llm_router.publisher_funded`, spec §4). A visitor's key is never sent to it,
+ * by the chat or by the settings panel.
+ */
+export function isPublisherFundedRouter(manifest, url) {
+  const declared = manifest?.llm_router || {};
+  return declared.publisher_funded === true && declared.mock !== true && !!url && !!declared.base_url
+    && sameRouter(String(url).replace(/\/$/, ""), declared.base_url);
+}
+
 export function selectTopRouter(manifest, routerOverride, byokKey, modelOverride = "") {
   const declared = manifest?.llm_router || {};
   const hasRealKey = !!(byokKey && byokKey !== "demo");
   const hasExplicitModel = !!String(modelOverride || "").trim();
   let requested = String(routerOverride || "").replace(/\/$/, "");
   const requestedMock = requested && declared.mock === true && sameRouter(requested, declared.base_url);
+  // A publisher-funded default router is paid for by the site and takes no
+  // visitor key (spec §4, "Default inference"). A visitor's own key never goes to it.
+  const publisherFunded = declared.publisher_funded === true && declared.mock !== true;
+  const requestedPublisherFunded = requested && publisherFunded && sameRouter(requested, declared.base_url);
 
-  if ((hasRealKey || hasExplicitModel) && (!requested || requestedMock)) {
+  if ((hasRealKey || hasExplicitModel) && (!requested || requestedMock || requestedPublisherFunded)) {
     if (!declared.byok_router) {
       throw new Error("A real API key is configured, but this site publishes no AI provider route.");
     }
     requested = declared.byok_router;
-    return { baseUrl: requested, mock: false, upgradedToByok: true };
+    return { baseUrl: requested, mock: false, publisherFunded: false, upgradedToByok: true };
   }
   if (requested) {
-    return { baseUrl: requested, mock: declared.mock === true && sameRouter(requested, declared.base_url), upgradedToByok: false };
+    return { baseUrl: requested, mock: declared.mock === true && sameRouter(requested, declared.base_url), publisherFunded: !!requestedPublisherFunded, upgradedToByok: false };
   }
-  return { baseUrl: declared.base_url || "", mock: declared.mock === true, upgradedToByok: false };
+  return { baseUrl: declared.base_url || "", mock: declared.mock === true, publisherFunded, upgradedToByok: false };
 }
 
 export function manifestAllowsPeer(target, manifest, runtimeAllowedPeers = new Set()) {
@@ -90,7 +105,7 @@ export function selectPeerRouter(callerRouter) {
   if (!callerRouter?.baseUrl) {
     throw new Error("The caller has no active LLM router to use for this peer network.");
   }
-  return { baseUrl: callerRouter.baseUrl, mock: callerRouter.mock === true };
+  return { baseUrl: callerRouter.baseUrl, mock: callerRouter.mock === true, publisherFunded: callerRouter.publisherFunded === true };
 }
 
 export class Engine {
@@ -107,7 +122,7 @@ export class Engine {
     this.agentRunner = null; // set by enableLangChain(); neuro-san-web owns the loop
     this.history = []; // top-level conversation turns ([{role,content}]) across runs
     this.consent = new Map(); // peerOrigin -> "always" (remembered approvals)
-    this.consentTail = Promise.resolve(); // serialize modal decisions for parallel tools
+    this.consentTail = Promise.resolve(); // one visitor dialog at a time (askVisitor)
     this.onConsent = null; // UI hook: async (info) => "allow"|"always"|"decline"
     this.onLinkRequired = null; // UI hook: async ({reference,...}) => peer URL|null
     this.runtimeAllowedPeers = new Set(); // user-entered, validated link origins
@@ -125,19 +140,34 @@ export class Engine {
     this.actionSubmissions.clear();
   }
 
+  // Ask the visitor something during a message: a consent card, the website-action
+  // confirmation or the link prompt. The time one is open is the visitor's, not the
+  // agents': it moves the message's deadline on by as long. They are shown one at a
+  // time, in the order asked, so no time is counted twice.
+  askVisitor(ask, composition = null) {
+    const run = async () => {
+      const shownAt = Date.now();
+      try {
+        return await ask();
+      } finally {
+        if (Number.isFinite(composition?.deadline)) composition.deadline += Date.now() - shownAt;
+      }
+    };
+    const pending = this.consentTail.then(run, run);
+    this.consentTail = pending.then(() => undefined, () => undefined);
+    return pending;
+  }
+
   // Ask the user to approve contacting another hosted network. Remembers
   // "always" per origin; defaults to allow when no UI hook is attached (headless).
-  async requestConsent(info) {
-    const decide = async () => {
+  async requestConsent(info, composition = null) {
+    return this.askVisitor(async () => {
       if (this.consent.get(info.peerOrigin) === "always") return "allow";
       if (typeof this.onConsent !== "function") return "allow";
       const decision = await this.onConsent(info);
       if (decision === "always") { this.consent.set(info.peerOrigin, "always"); return "allow"; }
       return decision || "allow";
-    };
-    const pending = this.consentTail.then(decide, decide);
-    this.consentTail = pending.then(() => undefined, () => undefined);
-    return pending;
+    }, composition);
   }
 
   // Load the prebuilt LangChain.js AgentRunner bundle and use it as the loop.
@@ -175,6 +205,7 @@ export class Engine {
       this.trace.note("action_catalog", { count: this.actions.catalog({ base, network: network.name }).length,
         issues: this.actions.discoveryIssues });
       this.mockLLM = llm.mock; // true when using the deterministic mock router
+      this.publisherFundedLLM = llm.publisherFunded; // true when the site pays and no key is needed
       this.byokRouter = manifest.llm_router?.byok_router || ""; // real-LLM proxy for BYOK keys
       this.trace.end(span, {
         network: network.name,
@@ -210,12 +241,14 @@ export class Engine {
     // contribute network definitions only and can never redirect execution or keys.
     let routerBase;
     let mock;
+    let publisherFunded;
     if (isTop) {
       const selected = selectTopRouter(manifest, this.routerOverride, this.byokKey, this.modelOverride);
       routerBase = selected.baseUrl;
       mock = selected.mock;
+      publisherFunded = selected.publisherFunded === true;
       this.routerOverride = selected.upgradedToByok ? routerBase : this.routerOverride;
-      this.userRouter = { baseUrl: routerBase, mock };
+      this.userRouter = { baseUrl: routerBase, mock, publisherFunded };
     } else {
       // A peer contributes its network definition, not its execution environment.
       // It always runs in this browser with the top caller's active router, even
@@ -223,8 +256,10 @@ export class Engine {
       const selected = selectPeerRouter(this.userRouter);
       routerBase = selected.baseUrl;
       mock = selected.mock;
+      publisherFunded = selected.publisherFunded;
     }
-    const llm = new LlmClient({ baseUrl: routerBase, apiKey: this.byokKey, trace: this.trace, mock });
+    // A publisher-funded router gets no visitor key, even when one is saved.
+    const llm = new LlmClient({ baseUrl: routerBase, apiKey: publisherFunded ? "" : this.byokKey, trace: this.trace, mock, publisherFunded });
     return { network, bundleUrl, integrity, llm, hoconUrl, validation };
   }
 
@@ -300,19 +335,19 @@ export class Engine {
     return `${origin}/${entry.name}`;
   }
 
-  async resolveLink(reference, network, base, parentSpan) {
+  async resolveLink(reference, network, base, parentSpan, composition = null) {
     let target = network.getLink(reference) || this._storedLink(base, network.name, reference);
     let needsValidation = false;
     if (!target) {
       if (typeof this.onLinkRequired !== "function") {
         throw new Error(`Agent-network link '${reference}' is unresolved. Supply a peer nsDeploy URL.`);
       }
-      target = await this.onLinkRequired({
+      target = await this.askVisitor(() => this.onLinkRequired({
         reference,
         sourceNetwork: network.name,
         sourceOrigin: base,
         parentSpan,
-      });
+      }), composition);
       if (!target) return null;
       needsValidation = true;
     }
@@ -359,18 +394,19 @@ export class Engine {
       isTop: !!isTop,
       frontMan: network.findFrontMan(),
       onAnswerDelta: isTop ? (t) => self.onAnswerDelta?.(t) : undefined,
-      resolveRemote: (ref, callChain, parentSpan) => self.resolveRemote(ref, callChain || chain, parentSpan, manifest),
+      resolveRemote: (ref, callChain, parentSpan) => self.resolveRemote(ref, callChain || chain, parentSpan, manifest, base),
       resolveMcp: (ref, parentSpan) => self.resolveMcp(ref, parentSpan, slyData, manifest),
-      resolveLink: (ref, parentSpan) => self.resolveLink(ref, network, base, parentSpan),
-      requestConsent: (info) => self.requestConsent(info),
-      confirmWebsiteActions: (items) => self.onActionConfirm(items),
+      resolveLink: (ref, parentSpan) => self.resolveLink(ref, network, base, parentSpan, composition),
+      requestConsent: (info) => self.requestConsent(info, composition),
+      confirmWebsiteActions: (items) => self.askVisitor(() => self.onActionConfirm(items), composition),
       // LangChain.js AgentRunner intrinsic (neuro-san-web owns the loop)
       // The bundled LangChain runner expects an HTTP OpenAI-compatible endpoint.
       // Static bundles use the dependency-free manual loop for browser://mock.
       externalRunner: llm.baseUrl === "browser://mock" ? null : self.agentRunner,
       routerBaseUrl: llm.baseUrl,
       mock: llm.mock,
-      apiKey: self.byokKey,
+      publisherFunded: llm.publisherFunded,
+      apiKey: llm.publisherFunded ? "" : self.byokKey,
       // A partner network runs on the visitor's model, or on this site's front-agent model
       // when the visitor picked none, and within this site's step limit. So a partner
       // network cannot choose how much the visitor pays.
@@ -397,12 +433,12 @@ export class Engine {
     return this.topFrontSpec()?.max_steps || 12;
   }
 
-  // fetch-and-run-locally: turn a peer URL into a runnable Session.
-  async resolveRemote(ref, chain, parentSpan, sourceManifest) {
-    const target = new URL(ref, `${this.top.base}/`);
-    const origin = new URL("./", target).href.replace(/\/$/, "");
+  // fetch-and-run-locally: turn a peer URL into a runnable Session. A relative URL is
+  // read against sourceBase, the folder of the network that lists it, the same way as
+  // runner.js's cycle check (RemoteRegistry.peerOf).
+  async resolveRemote(ref, chain, parentSpan, sourceManifest, sourceBase = this.top.base) {
+    const { folder: origin, name: lastSeg } = RemoteRegistry.peerOf(ref, sourceBase);
     this._assertAllowedPeer(origin, sourceManifest); // per-hop publish-time policy gate
-    const lastSeg = target.pathname.split("/").filter(Boolean).pop();
     this.registry.checkCycle(chain, origin, lastSeg);
 
     const cached = this.registry.get(origin, lastSeg);
@@ -519,7 +555,7 @@ export class Engine {
         manifest: this.top.manifest,
         llm: this.top.llm,
         slyData: { ...(slyData || {}) },
-        chain: [`${this.top.base}::${this.top.network.name}`],
+        chain: [RemoteRegistry.keyOf(this.top.base, this.top.network.name)],
         isTop: true,
         history: this.history,
         turnControl: _turnControl,
@@ -556,7 +592,7 @@ export class Engine {
 }
 
 function ctx_chain(ctx, top) {
-  return [`${top.base}::${top.network.name}`];
+  return [RemoteRegistry.keyOf(top.base, top.network.name)];
 }
 
 // A peer network made runnable locally, exposed through the uniform Session API.
@@ -591,7 +627,7 @@ class Session {
       brand: this.brand,
     });
     try {
-      const invocationChain = [...chain, `${this.base}::${this.network.name}`];
+      const invocationChain = [...chain, RemoteRegistry.keyOf(this.base, this.network.name)];
       const ctx = this.engine._makeCtx({
         network: this.network,
         base: this.base,
@@ -609,7 +645,9 @@ class Session {
       return result;
     } catch (err) {
       trace.fail(span, err);
-      return `Error from ${hostOf(this.base)}: ${err.message}`;
+      // The calling agent's tool call fails too, so its events say tool.failed. The agent
+      // still reads "Error from <host>: ...": the partner's network failed while it ran.
+      throw toolFailure(`Error from ${hostOf(this.base)}: ${err.message}`, err);
     }
   }
 }

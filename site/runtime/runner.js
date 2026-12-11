@@ -14,6 +14,7 @@ import { actionContext, proposalRefs } from "./actions.js";
 import { parseAgentResponse, agentPresentationContext, normalizePresentation, consolidateIntakePresentations } from "./cruse.js";
 import { applyPendingSteering, runInterruptibleModelCall } from "./turn-control.js";
 import { assertModelForRouter, effectiveModel } from "./model.js";
+import { RemoteRegistry } from "./remote.js";
 
 let invocationSequence = 0;
 
@@ -53,13 +54,17 @@ export function requiresThirdPartyApproval(ref, baseOrigin) {
 
 export function remoteIsInChain(ref, baseOrigin, chain = []) {
   try {
-    const parsed = parseExternalAgent(ref, baseOrigin);
-    return chain.includes(`${parsed.origin}::${parsed.agentName}`);
+    // The same key the engine gives a running network: the folder it is served from,
+    // then its name. baseOrigin is the folder of the network that lists ref.
+    return chain.includes(RemoteRegistry.peerOf(ref, baseOrigin).key);
   } catch {
     return false;
   }
 }
 
+// A partner call is counted before its consent card, so a call over a limit is
+// skipped without asking the visitor. Calls in one model step run in parallel, so
+// a check that did not count would let two calls to one partner both ask.
 export function consumeRemoteBudget(composition, targetKey, now = Date.now()) {
   if (!composition) return null;
   if (now >= composition.deadline) return "the composition deadline was reached";
@@ -71,6 +76,15 @@ export function consumeRemoteBudget(composition, targetKey, now = Date.now()) {
   composition.remoteCalls += 1;
   composition.peerCalls.set(targetKey, prior + 1);
   return null;
+}
+
+// A call the visitor declined gives its place back, so it does not use up a limit.
+export function releaseRemoteBudget(composition, targetKey) {
+  if (!composition) return;
+  composition.remoteCalls = Math.max(0, composition.remoteCalls - 1);
+  const prior = composition.peerCalls.get(targetKey) || 0;
+  if (prior > 1) composition.peerCalls.set(targetKey, prior - 1);
+  else composition.peerCalls.delete(targetKey);
 }
 
 export function consumeAgentBudget(composition, now = Date.now()) {
@@ -290,6 +304,16 @@ function changed(a, b) {
   try { return JSON.stringify(a) !== JSON.stringify(b); } catch { return true; }
 }
 
+// The error for a tool call that failed after something ran, such as a call to a
+// partner network that failed while it ran. executeToolCalls reports the call as failed
+// and gives the model this text instead of "Error from tool '<name>': ...", which the
+// template's rules read as "nothing ran" (templates/network.hocon).
+export function toolFailure(text, cause) {
+  const error = new Error(text, { cause });
+  error.toolResult = text;
+  return error;
+}
+
 // Execute sibling tool calls concurrently while preserving their model-visible
 // result order. Each sibling receives a private sly_data snapshot; writes are
 // merged back in call order so a faster tool cannot create nondeterministic state.
@@ -328,7 +352,9 @@ export async function executeToolCalls(ctx, calls, parentSpan, chain, { maxConcu
         results[index] = { ...call, content, slyData: callCtx.slyData };
       } catch (error) {
         const message = String(error?.message || error);
-        const content = `Error from tool '${call.name}': ${message}`;
+        const content = typeof error?.toolResult === "string"
+          ? error.toolResult
+          : `Error from tool '${call.name}': ${message}`;
         ctx.trace.end(span, { status: "error", error: message, resultPreview: content.slice(0, 240) });
         results[index] = { ...call, content, error, slyData: callCtx.slyData };
       }
@@ -436,6 +462,18 @@ export async function dispatchToolCall(ctx, entry, args, parentSpan, chain) {
   if (entry.kind === "remote") {
     const requestText = argsToText(args);
     const host = hostOfUrl(entry.url);
+    const parsed = parseExternalAgent(entry.url, ctx.baseOrigin);
+    const budgetKey = `${parsed.origin}::${parsed.agentName}`;
+    // The limits come before the card, so the visitor is only asked about a call
+    // that will run.
+    const budgetReason = consumeRemoteBudget(ctx.composition, budgetKey);
+    if (budgetReason) {
+      ctx.trace.note("composition_limit", {
+        parent: parentSpan, origin: ctx.displayOrigin, target: entry.url,
+        reason: budgetReason, remoteCalls: ctx.composition?.remoteCalls,
+      });
+      return `Skipped ${entry.label || host}: ${budgetReason}. Continue with available results and do not retry it.`;
+    }
     if (requiresThirdPartyApproval(entry.url, ctx.baseOrigin)) {
       // The third-party peer has not been fetched yet, so consent genuinely
       // precedes contact. A network published by this same site stays local.
@@ -443,22 +481,20 @@ export async function dispatchToolCall(ctx, entry, args, parentSpan, chain) {
         totalTokens: Math.round((requestText.length + 300) / 4) * 2,
         costText: ctx.mock ? "$0.00 (mock)" : null,
       };
-      const decision = await ctx.requestConsent?.({
-        kind: "network", peerLabel: entry.label || host, peerOrigin: host, requestText, est,
-      });
+      let decision;
+      try {
+        decision = await ctx.requestConsent?.({
+          kind: "network", peerLabel: entry.label || host, peerOrigin: host, requestText, est,
+        });
+      } catch (err) {
+        releaseRemoteBudget(ctx.composition, budgetKey);
+        throw err;
+      }
       if (decision === "decline") {
+        releaseRemoteBudget(ctx.composition, budgetKey);
         ctx.trace.note("consent", { parent: parentSpan, origin: ctx.displayOrigin, peerOrigin: host, decision: "declined" });
         return `The user declined to contact ${host}. Proceed without it and note that to the user.`;
       }
-    }
-    const parsed = parseExternalAgent(entry.url, ctx.baseOrigin);
-    const budgetReason = consumeRemoteBudget(ctx.composition, `${parsed.origin}::${parsed.agentName}`);
-    if (budgetReason) {
-      ctx.trace.note("composition_limit", {
-        parent: parentSpan, origin: ctx.displayOrigin, target: entry.url,
-        reason: budgetReason, remoteCalls: ctx.composition?.remoteCalls,
-      });
-      return `Skipped ${entry.label || host}: ${budgetReason}. Continue with available results and do not retry it.`;
     }
     // Approved — only now fetch-and-run the peer network.
     let session;
