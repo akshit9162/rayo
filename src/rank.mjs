@@ -113,9 +113,12 @@ export function weighted(signals) {
 export function integrityOf(trust, n, now) {
   const declared = trust?.digests?.[n.name];
   if (!declared) return { state: "none", pass: null, detail: "no declared digest" };
+  const sig = trust.signature;
+  if (sig?.state === "invalid") return { state: "tampered", pass: false, detail: `trust record fails verification: ${sig.detail}` };
   if (n.digest && declared !== n.digest) return { state: "tampered", pass: false, detail: `declared sha256 ${declared.slice(0, 12)}… but the served definition is ${n.digest.slice(0, 12)}…` };
   if (trust.expiresAt && new Date(trust.expiresAt) < now) return { state: "expired", pass: false, detail: `digest matches but the claim expired ${trust.expiresAt.slice(0, 10)}` };
-  return { state: "ok", pass: true, detail: `served definition matches the declared sha256 (${trust.profile || "trust"}; signature not checked)` };
+  const signed = sig?.state === "valid" ? "signature verified" : sig?.detail ?? "signature not checked";
+  return { state: "ok", pass: true, detail: `served definition matches the declared sha256 (${trust.profile || "trust"}; ${signed})` };
 }
 
 /** 1 when changed in the last 30 days, falling to 0 at 180. Unknown dates count as 0.5. */

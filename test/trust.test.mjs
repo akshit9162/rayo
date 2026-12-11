@@ -1,0 +1,45 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { canonicalize, verifyTrustRecord } from "../src/trust.mjs";
+import { integrityOf } from "../src/rank.mjs";
+
+const b64url = (buf) => Buffer.from(buf).toString("base64url");
+const hex = async (text) => Buffer.from(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text))).toString("hex");
+
+async function signed(base, extra = {}) {
+  const pair = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+  const { crv, kty, x, y } = await crypto.subtle.exportKey("jwk", pair.publicKey);
+  const record = {
+    version: 1, profile: "oatb/0.1", subject: base, key_id: await hex(canonicalize({ crv, kty, x, y })), key: { kty, crv, x, y },
+    issued_at: "2026-12-01T00:00:00Z", expires_at: "2027-12-01T00:00:00Z",
+    claims: { networks: [{ name: "shop", sha256: "ab".repeat(32) }] }, ...extra,
+  };
+  const sig = await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, pair.privateKey, new TextEncoder().encode(canonicalize(record)));
+  return { ...record, signature: { alg: "ES256", value: b64url(sig) } };
+}
+
+test("trust: a record signed for this site verifies", async () => {
+  const r = await signed("https://shop.example/a");
+  assert.equal((await verifyTrustRecord(r, "https://shop.example/a/")).state, "valid");
+});
+
+test("trust: a changed claim, another site's record, a bad key_id or a revoked key fail", async () => {
+  const r = await signed("https://shop.example/a");
+  const changed = { ...r, claims: { networks: [{ name: "shop", sha256: "cd".repeat(32) }] } };
+  assert.equal((await verifyTrustRecord(changed, "https://shop.example/a/")).state, "invalid");
+  assert.equal((await verifyTrustRecord(r, "https://copycat.example/")).state, "invalid");
+  assert.equal((await verifyTrustRecord({ ...r, key_id: "00" }, "https://shop.example/a/")).state, "invalid");
+  const revoked = await signed("https://shop.example/a", { revoked_key_ids: ["placeholder"] });
+  revoked.revoked_key_ids = [revoked.key_id];
+  assert.equal((await verifyTrustRecord(revoked, "https://shop.example/a/")).state, "invalid");
+  assert.equal((await verifyTrustRecord({ ...r, signature: undefined }, "https://shop.example/a/")).state, "unsigned");
+});
+
+test("trust: a record that fails verification counts as tampered even when the digest matches", () => {
+  const n = { name: "shop", digest: "ab".repeat(32) };
+  const now = new Date("2026-12-11");
+  const base = { profile: "oatb/0.1", expiresAt: "2027-12-01", digests: { shop: "ab".repeat(32) } };
+  assert.equal(integrityOf({ ...base, signature: { state: "valid" } }, n, now).state, "ok");
+  assert.match(integrityOf({ ...base, signature: { state: "valid", detail: "signature verified" } }, n, now).detail, /signature verified/);
+  assert.equal(integrityOf({ ...base, signature: { state: "invalid", detail: "x" } }, n, now).state, "tampered");
+});
