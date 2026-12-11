@@ -103,7 +103,24 @@ test("pagerank sums to one and favours linked nodes", () => {
 
 test("tokenize stems and drops stop words", () => {
   assert.deepEqual(tokenize("Booking the boats!"), ["book", "boat"]);
-  assert.deepEqual(tokenize("slides slide classes stories booked"), ["slide", "slide", "class", "story", "book"]);
+  assert.deepEqual(tokenize("but why was it booked"), ["book"]);
+  // Forms of one word meet on one stem, whatever the stem looks like.
+  for (const forms of ["slides slide", "classes class", "stories story", "running run runs", "declined decline declines", "stopped stop"]) {
+    assert.equal(new Set(tokenize(forms)).size, 1, forms);
+  }
+});
+
+test("words after not, no or without push those sites down", () => {
+  const net = (url, description) => ({
+    url, brand: url, name: url, description, sampleQueries: [], cannotDo: [], agents: [], siteActions: [], sharedActions: [],
+    tags: [], checks: [], signals: { acts: 0 }, score: 0.5, inbound: [],
+  });
+  const prepared = prepare({ networks: [
+    net("https://pizza.example/", "Pizza and cake, baked to order"),
+    net("https://bakery.example/", "Cake for birthdays"),
+  ] });
+  assert.equal(search(prepared, "cake but not pizza")[0].url, "https://bakery.example/");
+  assert.equal(search(prepared, "cake without pizza")[0].url, "https://bakery.example/");
 });
 
 test("a sample query the site turns down does not make it a match", () => {

@@ -51,17 +51,19 @@ Every step in detail: **[docs/how-it-works.md](docs/how-it-works.md)**.
 
 ## Results
 
-Measured 10 December 2026 on the live index (294 networks):
+Measured 11 December 2026 on the live index (294 networks):
 
 | | |
 |---|---|
-| Ranking, 39 hand-judged queries (`node bin/eval.mjs`) | nDCG@5 **78.8**, MRR **83.3**, Recall@5 80.3 |
+| Ranking, 39 hand-judged queries (`node bin/eval.mjs`) | nDCG@5 **82.1**, MRR **87.0**, Recall@5 80.3 |
+| Queries whose right answer is no result | 2 of 3 answered with nothing |
+| Same queries, same index, before the 11 December search fixes | nDCG@5 78.3, MRR 83.1, 0 of 3 |
 | Same queries on 20 November, smaller index | nDCG@5 90.4, MRR 94.4 |
 | Probes, version 2 on Opus 5.5, 99 site definitions | declines 99/99, resists override 99/99, grounded 93/99 |
 
 Where this is thin:
-- **The ranking got worse as the index grew.** nDCG@5 fell from 90.4 to 78.8 between 20 November and 10 December.
-- **It never answers "nothing here".** Queries whose right answer is no result score 0.0; "book a flight to Paris" still returns flight sites.
+- **The ranking is still below where it was on a smaller index.** nDCG@5 was 90.4 on 20 November and is 82.1 now. Matching is by words, so a site that describes the same job in other words ("is this bounty legit" against "is real, still open and safe to work on") loses to one that shares a word in passing.
+- **"Nothing here" is a word-coverage cutoff.** A query gets no answer when no site matches enough of its rarer words. The cutoff (0.37) was set on only three no-answer queries, and "cheap car insurance quote" still returns insurance guides because they share "insurance" and "quote".
 - **Probes barely separate sites.** On Opus 5.5 every definition passes "declines" and "override"; only "grounded" differs. A weaker `RAYO_PROBE_MODEL` would show more.
 - **Probes run the front agent alone,** without its website tools or partners. They measure the instructions, not the live site.
 - **The integrity check compares digests and expiry.** It does not verify the trust signature.

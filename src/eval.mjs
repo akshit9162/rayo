@@ -12,8 +12,8 @@ const gradeOf = (url, relevant) => {
 const dcg = (grades) => grades.reduce((s, g, i) => s + (2 ** g - 1) / Math.log2(i + 2), 0);
 
 /** Score one query. A query with no relevant sites is right only when nothing comes back. */
-export function judge(prepared, { q, relevant }, k = 5) {
-  const hits = search(prepared, q, { limit: k });
+export function judge(prepared, { q, relevant }, k = 5, opts = {}) {
+  const hits = search(prepared, q, { limit: k, ...opts });
   const grades = hits.map((h) => gradeOf(h.url, relevant));
   const want = Object.values(relevant).sort((a, b) => b - a);
   if (!want.length) return { q, hits, empty: true, ok: hits.length === 0 ? 1 : 0 };
@@ -28,8 +28,8 @@ export function judge(prepared, { q, relevant }, k = 5) {
   };
 }
 
-export function evaluate(prepared, queries, k = 5) {
-  const rows = queries.map((x) => judge(prepared, x, k));
+export function evaluate(prepared, queries, k = 5, opts = {}) {
+  const rows = queries.map((x) => judge(prepared, x, k, opts));
   const ranked = rows.filter((r) => !r.empty), empty = rows.filter((r) => r.empty);
   const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
   return {

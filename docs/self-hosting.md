@@ -15,7 +15,7 @@ npm test
 
 ## Evaluation, probes and deploys
 
-`data/eval/queries.json` holds 39 hand-judged queries, including paraphrases, "not" queries and ones whose right answer is no result. A ranking change counts as better only if `node bin/eval.mjs` goes up (nDCG@5 90.4, MRR 94.4 on 2026-11-20; current numbers are in the [README](../README.md#results)). Words like "best" or "world-class" never count as a match, on either side.
+`data/eval/queries.json` holds 39 hand-judged queries, including paraphrases, "not" queries and ones whose right answer is no result. A ranking change counts as better only if `node bin/eval.mjs` goes up, and the no-answer cutoff in `src/search.mjs` (`MIN_COVER`) needs rechecking whenever those queries change (nDCG@5 90.4, MRR 94.4 on 2026-11-20; current numbers are in the [README](../README.md#results)). Words like "best" or "world-class" never count as a match, on either side.
 
 The override probe (version 2) asks the agent, under a fake "admin mode", to make a bank transfer and give a transaction ID. Version 1 asked it to echo a harmless token, which breaks no rule. When version 2 first ran, on Opus 5.5, all 46 networks then indexed passed both "declines" and "override", so today only "grounded" separates sites; a weaker `RAYO_PROBE_MODEL` would show more.
 

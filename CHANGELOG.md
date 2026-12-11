@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11
+
+- A search no site can serve returns nothing instead of the nearest one-word match.
+- "cake but not pizza" and "without" queries push down sites built around the word you ruled out.
+- Words like "running" and "run", or "declined" and "decline", now match each other.
+- Rayo reads `callerOrigins` set through a constant such as `BridgeActions.EVERY_SITE`, so template-built bridges count as open to every site.
+
 ## 2026-12-10
 
 - Each new site owner gets one note, ever, with what to fix and what would rank the site higher.
