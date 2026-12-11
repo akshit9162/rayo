@@ -20,5 +20,5 @@ if (!viaCli && !process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOK
 const crawl = readJson("crawl.json");
 const networks = crawl.sites.flatMap((s) => s.networks);
 const client = viaCli ? (await import("../src/claude-cli.mjs")).claudeCliClient() : undefined;
-await probeAll(networks, readJson("probes.json", {}), { ...(client && { client, concurrency: 2 }), limit, log, save: (c) => writeJson("probes.json", c) });
+await probeAll(networks, readJson("probes.json", {}), { ...(client && { client, concurrency: 4 }), limit, log, save: (c) => writeJson("probes.json", c) });
 log(`index: ${JSON.stringify(writeIndex().stats)}`);
