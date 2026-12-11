@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-10T18:22:32.565Z",
+ "updated": "2026-12-11T19:42:58.933Z",
  "events": [
+  {
+   "date": "2026-12-11",
+   "origin": "https://luj704209-coder.github.io",
+   "kind": "added",
+   "network": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator",
+   "detail": "eurostudy_navigator, ranked 134 of 308"
+  },
+  {
+   "date": "2026-12-11",
+   "origin": "https://piaryyoon-ux.github.io",
+   "kind": "added",
+   "network": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
+   "detail": "bandal_market, ranked 136 of 308"
+  },
+  {
+   "date": "2026-12-11",
+   "origin": "https://piaryyoon-ux.github.io",
+   "kind": "added",
+   "network": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
+   "detail": "dalbit_dispatch, ranked 6 of 308"
+  },
   {
    "date": "2026-12-10",
    "origin": "https://aidless.github.io",
