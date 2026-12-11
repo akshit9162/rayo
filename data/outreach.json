@@ -946,6 +946,38 @@
     "https://pricing-beacon-mcp.vercel.app/"
    ],
    "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/115#issuecomment-7573996564"
+  },
+  {
+   "to": "piaryyoon-ux/bandal-market",
+   "date": "2026-12-11",
+   "sites": [
+    "https://piaryyoon-ux.github.io/bandal-market/"
+   ],
+   "issue": "https://github.com/piaryyoon-ux/bandal-market/issues/1"
+  },
+  {
+   "to": "pr#180",
+   "date": "2026-12-11",
+   "sites": [
+    "https://rulecard-builder.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/180#issuecomment-7632532189"
+  },
+  {
+   "to": "pr#152",
+   "date": "2026-12-11",
+   "sites": [
+    "https://cf-x402-mcp.yan8925298.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/152#issuecomment-7632540087"
+  },
+  {
+   "to": "pr#185",
+   "date": "2026-12-11",
+   "sites": [
+    "https://nordic-biovault.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/185#issuecomment-7632548165"
   }
  ]
 }
