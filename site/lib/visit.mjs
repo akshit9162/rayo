@@ -59,8 +59,10 @@ export async function visit(base, get, { sha256 }) {
     }
     site.networks.push(rec);
   }
+  // A peer origin that only hosts an MCP endpoint the site calls is not an agent site.
+  const mcpOrigins = new Set([res.json.agent_mcp?.url, ...site.networks.flatMap((n) => n.mcp ?? [])].flatMap(originOf));
   for (const origin of manifest.allowedPeers) {
-    if (isCrawlable(origin)) edges.push({ from: realBase, to: normalizeBase(origin), kind: "peer" });
+    if (isCrawlable(origin) && !mcpOrigins.has(originOf(origin)[0])) edges.push({ from: realBase, to: normalizeBase(origin), kind: "peer" });
   }
   if (manifest.actions.bridge) site.bridge = await readBridge(manifest.actions.bridge, get);
   return { site, edges };
@@ -79,4 +81,12 @@ export async function readBridge(bridgePageUrl, get) {
     if (r.ok && r.text) sources.push(r.text);
   }
   return parseBridgeActions(sources);
+}
+
+function originOf(url) {
+  try {
+    return [new URL(url).origin];
+  } catch {
+    return [];
+  }
 }
