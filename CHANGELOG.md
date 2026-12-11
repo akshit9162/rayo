@@ -3,6 +3,10 @@
 ## 2026-12-11
 
 - A search no site can serve returns nothing instead of the nearest one-word match.
+- Each site is also found by requests written in visitors' words, so "is this bounty legit" finds a site that checks whether a task is "safe to work on".
+- Every site in the index is probed, on a small model, graded by a strong one.
+- Signed trust records are verified, not only compared by digest.
+- The agent on Rayo's page runs the current agentic-web runtime.
 - "cake but not pizza" and "without" queries push down sites built around the word you ruled out.
 - Words like "running" and "run", or "declined" and "decline", now match each other.
 - Rayo reads `callerOrigins` set through a constant such as `BridgeActions.EVERY_SITE`, so template-built bridges count as open to every site.

@@ -9,7 +9,7 @@ export const WEIGHTS = { probes: 0.3, conformance: 0.25, links: 0.15, live: 0.1,
 // Failing one of these multiplies the score: they mean the network may not be what it says.
 export const PENALTIES = { tampered: 0.2, expired: 0.5, unsafe: 0.3, copy: 0.5 };
 
-export function buildIndex({ sites, edges, misses }, { now = new Date(), probes = {} } = {}) {
+export function buildIndex({ sites, edges, misses }, { now = new Date(), probes = {}, expansions = {} } = {}) {
   const known = sites.map((s) => s.base);
   const graph = siteGraph(edges, known);
   const pr = pagerank(known, graph);
@@ -74,6 +74,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     brand: site.brand,
     description: n.description,
     sampleQueries: n.sampleQueries,
+    asks: (n.digest && expansions[n.digest]?.asks) || [],
     tags: n.tags,
     agents: n.agents,
     cannotDo: n.cannotDo,

@@ -4,6 +4,7 @@
 
 import { normalizeBase, isCrawlable, parseManifest, parseNetwork, parseLinks, parseBridgeActions, relativeImports, frontInstructions, allStrings } from "./parse.mjs";
 import { scanStrings } from "./safety.mjs";
+import { verifyTrustRecord } from "./trust.mjs";
 
 /** Fetch everything one site publishes. Pure with respect to crawl state. */
 export async function visit(base, get, { sha256 }) {
@@ -21,7 +22,7 @@ export async function visit(base, get, { sha256 }) {
     peerMode: manifest.peerMode,
     allowedPeers: manifest.allowedPeers,
     agentTools: manifest.actions.agentTools,
-    trust: manifest.trust,
+    trust: manifest.trust && { ...manifest.trust, signature: await verifyTrustRecord(res.json.trust, realBase) },
     problems: [...manifest.problems],
     findings: scanStrings(allStrings(res.json)),
     networks: [],

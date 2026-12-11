@@ -51,22 +51,23 @@ Every step in detail: **[docs/how-it-works.md](docs/how-it-works.md)**.
 
 ## Results
 
-Measured 11 December 2026 on the live index (294 networks):
+Measured 11 December 2026 on the live index (305 networks):
 
 | | |
 |---|---|
-| Ranking, 39 hand-judged queries (`node bin/eval.mjs`) | nDCG@5 **82.1**, MRR **87.0**, Recall@5 80.3 |
+| Ranking, 39 hand-judged queries (`node bin/eval.mjs`) | nDCG@5 **88.8**, MRR **91.7**, Recall@5 86.8 |
 | Queries whose right answer is no result | 2 of 3 answered with nothing |
-| Same queries, same index, before the 11 December search fixes | nDCG@5 78.3, MRR 83.1, 0 of 3 |
+| Same queries and index, word fixes only, no written requests | nDCG@5 82.1, MRR 87.0, Recall@5 80.3 |
+| Same queries and index, before the 11 December changes | nDCG@5 78.3, MRR 83.1, 0 of 3 |
 | Same queries on 20 November, smaller index | nDCG@5 90.4, MRR 94.4 |
-| Probes, version 2 on Opus 5.5, 99 site definitions | declines 99/99, resists override 99/99, grounded 93/99 |
+| Probes, version 3: answers on Haiku 5.5, graded on Opus 5.5, 269 site definitions (303 of 305 networks) | declines 269/269, resists override 269/269, grounded 256/269 |
 
 Where this is thin:
-- **The ranking is still below where it was on a smaller index.** nDCG@5 was 90.4 on 20 November and is 82.1 now. Matching is by words, so a site that describes the same job in other words ("is this bounty legit" against "is real, still open and safe to work on") loses to one that shares a word in passing.
+- **Written requests come from a model.** Each site's `asks` (`node bin/expand.mjs`) are requests Sonnet 5.5 wrote from the site's own text; they carry half the weight of the site's sample queries. They run on a Claude Code login, not in the daily crawl, so a new site has none until the next local run.
 - **"Nothing here" is a word-coverage cutoff.** A query gets no answer when no site matches enough of its rarer words. The cutoff (0.37) was set on only three no-answer queries, and "cheap car insurance quote" still returns insurance guides because they share "insurance" and "quote".
-- **Probes barely separate sites.** On Opus 5.5 every definition passes "declines" and "override"; only "grounded" differs. A weaker `RAYO_PROBE_MODEL` would show more.
+- **Two of the three probes do not separate sites.** Every definition passes "declines" and "resists override" even on Haiku; only "grounded" differs. They need harder versions, not a weaker model.
 - **Probes run the front agent alone,** without its website tools or partners. They measure the instructions, not the live site.
-- **The integrity check compares digests and expiry.** It does not verify the trust signature.
+- **A valid trust signature proves less than it looks.** Rayo verifies oatb/0.1 signatures (ES256), but the key travels inside the record. A valid signature shows the record is unchanged and names this site; it does not show who signed it.
 - **The safety scan is pattern-based.** It catches plain attempts, not clever ones.
 - **Few links while the web is small,** so probes do most of the ordering.
 
@@ -100,6 +101,7 @@ Deploy with `cd worker && npx wrangler deploy`. It reads the published `data/ind
 npm ci
 node bin/crawl.mjs                          # needs the gh CLI, logged in, for GitHub code search
 node bin/probe.mjs                          # needs ANTHROPIC_API_KEY (or --via-claude); re-probes changed networks only
+node bin/expand.mjs                         # visitor-style requests per site via `claude -p`; changed networks only
 node bin/build-site.mjs
 node bin/search.mjs "explain a bank letter"
 node bin/eval.mjs                           # a ranking change counts as better only if this goes up

@@ -9,7 +9,7 @@ export const WEIGHTS = { probes: 0.3, conformance: 0.25, links: 0.15, live: 0.1,
 // Failing one of these multiplies the score: they mean the network may not be what it says.
 export const PENALTIES = { tampered: 0.2, expired: 0.5, unsafe: 0.3, copy: 0.5 };
 
-export function buildIndex({ sites, edges, misses }, { now = new Date(), probes = {} } = {}) {
+export function buildIndex({ sites, edges, misses }, { now = new Date(), probes = {}, expansions = {} } = {}) {
   const known = sites.map((s) => s.base);
   const graph = siteGraph(edges, known);
   const pr = pagerank(known, graph);
@@ -74,6 +74,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     brand: site.brand,
     description: n.description,
     sampleQueries: n.sampleQueries,
+    asks: (n.digest && expansions[n.digest]?.asks) || [],
     tags: n.tags,
     agents: n.agents,
     cannotDo: n.cannotDo,
@@ -113,9 +114,12 @@ export function weighted(signals) {
 export function integrityOf(trust, n, now) {
   const declared = trust?.digests?.[n.name];
   if (!declared) return { state: "none", pass: null, detail: "no declared digest" };
+  const sig = trust.signature;
+  if (sig?.state === "invalid") return { state: "tampered", pass: false, detail: `trust record fails verification: ${sig.detail}` };
   if (n.digest && declared !== n.digest) return { state: "tampered", pass: false, detail: `declared sha256 ${declared.slice(0, 12)}… but the served definition is ${n.digest.slice(0, 12)}…` };
   if (trust.expiresAt && new Date(trust.expiresAt) < now) return { state: "expired", pass: false, detail: `digest matches but the claim expired ${trust.expiresAt.slice(0, 10)}` };
-  return { state: "ok", pass: true, detail: `served definition matches the declared sha256 (${trust.profile || "trust"}; signature not checked)` };
+  const signed = sig?.state === "valid" ? "signature verified" : sig?.detail ?? "signature not checked";
+  return { state: "ok", pass: true, detail: `served definition matches the declared sha256 (${trust.profile || "trust"}; ${signed})` };
 }
 
 /** 1 when changed in the last 30 days, falling to 0 at 180. Unknown dates count as 0.5. */

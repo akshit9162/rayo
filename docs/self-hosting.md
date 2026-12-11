@@ -7,6 +7,7 @@ npm ci
 node bin/crawl.mjs          # needs the gh CLI, logged in, for GitHub code search
 node bin/probe.mjs          # needs ANTHROPIC_API_KEY; only re-probes changed networks
 node bin/probe.mjs --via-claude   # or: the same probes through `claude -p` on your Claude Code login
+node bin/expand.mjs         # requests in visitors' words for each site, through `claude -p`; changed networks only
 node bin/build-site.mjs     # copies the index and search module into site/
 node bin/search.mjs "explain a bank letter"
 node bin/eval.mjs           # score the ranking on the judged queries in data/eval/queries.json

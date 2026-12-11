@@ -14,9 +14,9 @@ export function writeJson(name, value) {
   writeFileSync(path(name), `${JSON.stringify(value, null, 1)}\n`);
 }
 
-/** Rebuild data/index.json from data/crawl.json and data/probes.json. */
+/** Rebuild data/index.json from data/crawl.json, data/probes.json and data/expansions.json. */
 export function writeIndex() {
-  const index = buildIndex(readJson("crawl.json"), { probes: readJson("probes.json", {}) });
+  const index = buildIndex(readJson("crawl.json"), { probes: readJson("probes.json", {}), expansions: readJson("expansions.json", {}) });
   writeJson("index.json", index);
   return index;
 }

@@ -8,8 +8,10 @@ const NEGATION = /\b(?:not|no|without|except|excluding)\b([^,.;]*)/i;
 // Implicit description poisoning (TrustDesc, ToolTweak) works through exactly these words.
 const PROMO = /\b(best|ultimate|leading|premier|powerful|seamless(ly)?|effortless(ly)?|perfect|flawless|revolutionary|unmatched|unrivall?ed|supercharged?|world[ -]class|cutting[ -]edge|state[ -]of[ -]the[ -]art|top[ -]rated|award[ -]winning|industry[ -]leading)\b/g;
 const ACTION = /\b(book|order|buy|reserve|schedule|pay|purchase|place|sign ?up|apply|file|rent|hire|send|submit)\b/i;
-// Sample queries are the site's own pitch, so they weigh no more than agent descriptions.
-const FIELDS = { description: 3, brand: 2, name: 2, sampleQueries: 1, agents: 1, actions: 1.5, tags: 1 };
+// Sample queries are the site's own pitch, so they weigh no more than agent descriptions. `asks`
+// are requests a model wrote from the site's text (src/expand.mjs), in visitors' words; they bridge
+// "is this bounty legit" to "safe to work on" but weigh least, as nobody at the site wrote them.
+const FIELDS = { description: 3, brand: 2, name: 2, sampleQueries: 1, asks: 0.5, agents: 1, actions: 1.5, tags: 1 };
 // Results below this share of the best match are dropped: they matched one word in passing.
 const MIN_RELEVANCE = 0.25;
 // A result must match this share of the query's meaning, its words weighted by rarity (IDF),
@@ -53,6 +55,7 @@ function fieldsOf(n) {
     brand: n.brand,
     name: n.name.replace(/_/g, " "),
     sampleQueries: n.sampleQueries.join(" "),
+    asks: (n.asks ?? []).join(" "),
     agents: n.agents.map((a) => a.description).join(" "),
     actions: [...n.siteActions, ...n.sharedActions.map((a) => a.name)].join(" ").replace(/_/g, " "),
     tags: (n.tags ?? []).join(" "),
@@ -69,7 +72,7 @@ export function prepare(index) {
     const cannot = new Set(tokenize((n.cannotDo ?? []).join(" ")));
     for (const [field, text] of Object.entries(fieldsOf(n))) {
       for (const t of tokenize(text ?? "")) {
-        if (field === "sampleQueries" && cannot.has(t)) continue;
+        if ((field === "sampleQueries" || field === "asks") && cannot.has(t)) continue;
         tf.set(t, (tf.get(t) ?? 0) + FIELDS[field]);
         len += FIELDS[field];
       }
