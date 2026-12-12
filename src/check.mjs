@@ -22,7 +22,7 @@ const ADVICE = {
   },
   acts: () => `Your agent can only talk. If visitors come to your site to book, order or sign up, add a site action for it, so an agent can finish the job instead of sending them to a form.`,
   honest: () => `List what your agent cannot do in its grounding rules; honest limits rank higher.`,
-  original: (d) => `This network ${d}. Describe what is different about yours.`,
+  original: (d) => `This network has ${d}. Describe what is different about yours.`,
 };
 
 /** A pasted URL (site, page or manifest) -> the site base the crawl would read. */
