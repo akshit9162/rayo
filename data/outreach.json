@@ -1003,6 +1003,47 @@
     "https://agentcontract-judge-79059d8.pages.dev/"
    ],
    "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/209#issuecomment-7677296095"
+  },
+  {
+   "to": "iksanpolo/rightsmesh-oaw2027",
+   "date": "2026-12-14",
+   "sites": [
+    "https://iksanpolo.github.io/rightsmesh-oaw2027/"
+   ],
+   "issue": "https://github.com/iksanpolo/rightsmesh-oaw2027/issues/3"
+  },
+  {
+   "to": "pr#218",
+   "date": "2026-12-14",
+   "sites": [
+    "https://statuteclock-peer.vercel.app/",
+    "https://rightsmesh-desk.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/218#issuecomment-7687756141"
+  },
+  {
+   "to": "ayodejierioluwa/accordweb",
+   "date": "2026-12-14",
+   "sites": [
+    "https://ayodejierioluwa.github.io/accordweb/"
+   ],
+   "issue": "https://github.com/ayodejierioluwa/accordweb/issues/1"
+  },
+  {
+   "to": "pr#214",
+   "date": "2026-12-14",
+   "sites": [
+    "https://hydrogrid-agentic-desk.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/214#issuecomment-7687767923"
+  },
+  {
+   "to": "Manu577228/HydroGrid",
+   "date": "2026-12-14",
+   "sites": [
+    "https://raw.githubusercontent.com/Manu577228/HydroGrid/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/"
+   ],
+   "issue": "https://github.com/Manu577228/HydroGrid/issues/69"
   }
  ]
 }
