@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/arena.timeprooflabs.com.xml</id>
+  <title>Rayo: changes for https://arena.timeprooflabs.com</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/arena.timeprooflabs.com.xml"/>
+  <link href="https://arena.timeprooflabs.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/arena.timeprooflabs.com.xml#2026-12-14-added-https://arena.timeprooflabs.com/agentic/forge_arena</id>
+    <title>Added to Rayo: https://arena.timeprooflabs.com</title>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <link href="https://arena.timeprooflabs.com/agentic/forge_arena"/>
+    <summary>forge_arena, ranked 179 of 335</summary>
+  </entry>
+</feed>

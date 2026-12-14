@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-13T17:53:09.272Z",
+ "updated": "2026-12-14T04:35:32.154Z",
  "events": [
+  {
+   "date": "2026-12-14",
+   "origin": "https://arena.timeprooflabs.com",
+   "kind": "added",
+   "network": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "detail": "forge_arena, ranked 179 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://ayodejierioluwa.github.io",
+   "kind": "added",
+   "network": "https://ayodejierioluwa.github.io/accordweb/accord_guardian",
+   "detail": "accord_guardian, ranked 268 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://cek-izin-pindar.vercel.app",
+   "kind": "added",
+   "network": "https://cek-izin-pindar.vercel.app/cek_izin_pindar",
+   "detail": "cek_izin_pindar, ranked 133 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://hydrogrid-agentic-desk.vercel.app",
+   "kind": "added",
+   "network": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "detail": "hydrogrid, ranked 269 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://iksanpolo.github.io",
+   "kind": "added",
+   "network": "https://iksanpolo.github.io/rightsmesh-oaw2027/northstar_privacy",
+   "detail": "northstar_privacy, ranked 265 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://pinjam-aman.vercel.app",
+   "kind": "added",
+   "network": "https://pinjam-aman.vercel.app/pinjam_aman",
+   "detail": "pinjam_aman, ranked 140 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://prazo-certo.designmaster.workers.dev",
+   "kind": "added",
+   "network": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "detail": "prazo_certo, ranked 106 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://raw.githubusercontent.com",
+   "kind": "added",
+   "network": "https://raw.githubusercontent.com/Manu577228/HydroGrid/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/exercise_review",
+   "detail": "exercise_review, ranked 276 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://rightsmesh-desk.vercel.app",
+   "kind": "added",
+   "network": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "detail": "rightsmesh_desk, ranked 270 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://statuteclock-peer.vercel.app",
+   "kind": "added",
+   "network": "https://statuteclock-peer.vercel.app/statute_clock",
+   "detail": "statute_clock, ranked 266 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://velogrid-privacy.vercel.app",
+   "kind": "added",
+   "network": "https://velogrid-privacy.vercel.app/velogrid_privacy",
+   "detail": "velogrid_privacy, ranked 267 of 335"
+  },
   {
    "date": "2026-12-13",
    "origin": "https://agentcontract-judge-79059d8.pages.dev",
