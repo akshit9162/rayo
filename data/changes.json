@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:35:32.154Z",
+ "updated": "2026-12-14T19:27:14.392Z",
  "events": [
   {
    "date": "2026-12-14",
@@ -38,10 +38,31 @@
   },
   {
    "date": "2026-12-14",
+   "origin": "https://kolesnichenko575-boop.github.io",
+   "kind": "added",
+   "network": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "detail": "svitlo_planner, ranked 137 of 338"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://letschatua-source.github.io",
+   "kind": "added",
+   "network": "https://letschatua-source.github.io/specdrift-desk/specdrift",
+   "detail": "specdrift, ranked 144 of 338"
+  },
+  {
+   "date": "2026-12-14",
    "origin": "https://pinjam-aman.vercel.app",
    "kind": "added",
    "network": "https://pinjam-aman.vercel.app/pinjam_aman",
    "detail": "pinjam_aman, ranked 140 of 335"
+  },
+  {
+   "date": "2026-12-14",
+   "origin": "https://power-corner.mddatatools.com",
+   "kind": "added",
+   "network": "https://power-corner.mddatatools.com/power_corner",
+   "detail": "power_corner, ranked 256 of 338"
   },
   {
    "date": "2026-12-14",
