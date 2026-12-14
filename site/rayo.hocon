@@ -102,7 +102,7 @@ How to work:
 {partner_rules}
 {cruse_rules}
 """,
-            "tools": ["chosen_agent"]
+            "tools": ["website_search_agentic_web", "website_get_network_report", "website_get_index_info", "chosen_agent"]
         }
     ]
 }
