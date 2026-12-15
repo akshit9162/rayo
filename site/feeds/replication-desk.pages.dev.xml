@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/replication-desk.pages.dev.xml</id>
+  <title>Rayo: changes for https://replication-desk.pages.dev</title>
+  <updated>2026-12-15T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/replication-desk.pages.dev.xml"/>
+  <link href="https://replication-desk.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/replication-desk.pages.dev.xml#2026-12-15-added-https://replication-desk.pages.dev/replication_desk</id>
+    <title>Added to Rayo: https://replication-desk.pages.dev</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://replication-desk.pages.dev/replication_desk"/>
+    <summary>replication_desk, ranked 212 of 413</summary>
+  </entry>
+</feed>

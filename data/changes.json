@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-14T19:27:14.392Z",
+ "updated": "2026-12-15T23:15:36.368Z",
  "events": [
+  {
+   "date": "2026-12-15",
+   "origin": "https://careaccess-directory.vercel.app",
+   "kind": "added",
+   "network": "https://careaccess-directory.vercel.app/careaccess_directory",
+   "detail": "careaccess_directory, ranked 148 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://carebenefits-oracle.vercel.app",
+   "kind": "added",
+   "network": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
+   "detail": "carebenefits_oracle, ranked 228 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://carerelay-desk.vercel.app",
+   "kind": "added",
+   "network": "https://carerelay-desk.vercel.app/carerelay_desk",
+   "detail": "carerelay_desk, ranked 154 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://d3o16d19ewibyc.cloudfront.net",
+   "kind": "added",
+   "network": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+   "detail": "clinic, ranked 251 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://djwthd98lrnlp.cloudfront.net",
+   "kind": "added",
+   "network": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+   "detail": "pharmacy, ranked 397 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://fixworks.onrender.com",
+   "kind": "added",
+   "network": "https://fixworks.onrender.com/fixworks_network",
+   "detail": "fixworks_network, ranked 278 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://fleet.whyiyhw.com",
+   "kind": "added",
+   "network": "https://fleet.whyiyhw.com/opc_fleet_console",
+   "detail": "opc_fleet_console, ranked 209 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://jm-03.github.io",
+   "kind": "added",
+   "network": "https://jm-03.github.io/mandate-desk/mandate_desk",
+   "detail": "mandate_desk, ranked 358 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://lee2017-bit.github.io",
+   "kind": "added",
+   "network": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "detail": "fresh_catch, ranked 158 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://offgrid.mddatatools.com",
+   "kind": "added",
+   "network": "https://offgrid.mddatatools.com/offgrid_planner",
+   "detail": "offgrid_planner, ranked 294 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://outofhowmany.pages.dev",
+   "kind": "added",
+   "network": "https://outofhowmany.pages.dev/trial_desk",
+   "detail": "trial_desk, ranked 308 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://pafdesk.delvir.co",
+   "kind": "added",
+   "network": "https://pafdesk.delvir.co/paf_desk",
+   "detail": "paf_desk, ranked 295 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://partsloop.onrender.com",
+   "kind": "added",
+   "network": "https://partsloop.onrender.com/partsloop_network",
+   "detail": "partsloop_network, ranked 279 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://repairlink-o1j7.onrender.com",
+   "kind": "added",
+   "network": "https://repairlink-o1j7.onrender.com/repairlink_network",
+   "detail": "repairlink_network, ranked 296 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://replication-desk.pages.dev",
+   "kind": "added",
+   "network": "https://replication-desk.pages.dev/replication_desk",
+   "detail": "replication_desk, ranked 212 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://review.whyiyhw.com",
+   "kind": "added",
+   "network": "https://review.whyiyhw.com/review_desk",
+   "detail": "review_desk, ranked 312 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://strategy-shelf.pages.dev",
+   "kind": "added",
+   "network": "https://strategy-shelf.pages.dev/strategy_shelf",
+   "detail": "strategy_shelf, ranked 313 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://uselookbook.com",
+   "kind": "added",
+   "network": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "detail": "lookbook_studio, ranked 214 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://wagefloor.delvir.co",
+   "kind": "added",
+   "network": "https://wagefloor.delvir.co/wage_floor",
+   "detail": "wage_floor, ranked 145 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://zoupeng-ai.github.io",
+   "kind": "added",
+   "network": "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor",
+   "detail": "license_auditor, ranked 330 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://zoupeng-ai.github.io",
+   "kind": "added",
+   "network": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
+   "detail": "security_advisory, ranked 331 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://zoupeng-ai.github.io",
+   "kind": "added",
+   "network": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+   "detail": "release_coordinator, ranked 310 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://zoupeng-ai.github.io",
+   "kind": "added",
+   "network": "https://zoupeng-ai.github.io/contractlens/contractlens",
+   "detail": "contractlens, ranked 314 of 413"
+  },
+  {
+   "date": "2026-12-15",
+   "origin": "https://zoupeng-ai.github.io",
+   "kind": "added",
+   "network": "https://zoupeng-ai.github.io/flightrights/flightrights",
+   "detail": "flightrights, ranked 325 of 413"
+  },
   {
    "date": "2026-12-14",
    "origin": "https://arena.timeprooflabs.com",
