@@ -162,7 +162,8 @@ export function parseLinks(json, networkName) {
 export function parseBridgeActions(sources) {
   const text = sources.join("\n");
   const actions = [];
-  const re = /name:\s*["'`]([A-Za-z0-9_]+)["'`][\s\S]{0,1200}?effect:\s*["'`]([a-z]+)["'`]/g;
+  // Another quoted name before the effect means the first one named something else, such as a schema's strategy.
+  const re = /name:\s*["'`]([A-Za-z0-9_]+)["'`](?:(?!\bname:\s*["'`])[\s\S]){0,1200}?effect:\s*["'`]([a-z]+)["'`]/g;
   for (const m of text.matchAll(re)) {
     if (!EFFECTS.has(m[2])) continue;
     if (actions.some((a) => a.name === m[1])) continue;
@@ -172,7 +173,10 @@ export function parseBridgeActions(sources) {
   const everySite = [...text.matchAll(/([A-Za-z_$][\w$]*)\s*=\s*\[\s*["']\*["']\s*\]/g)].map((m) => m[1]);
   // A dotted reference such as BridgeActions.EVERY_SITE (the upstream template) names its last part.
   const callers = [...text.matchAll(/callerOrigins:\s*([A-Za-z_$][\w$.]*|\[\s*["']\*["'])/g)].map((m) => m[1].split(".").pop());
-  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.includes(c));
+  // A choice such as callerOrigins: isPublicRead ? ["*"] : [ownOrigin] opens the actions it picks.
+  const choices = [...text.matchAll(/callerOrigins:\s*[^,;{}\[\]]*\?\s*([^:;{}]+):\s*([^,;{}]+)/g)].flatMap((m) => [m[1].trim(), m[2].trim()]);
+  const opensAll = (v) => /^\[\s*["']\*["']\s*\]/.test(v) || everySite.includes(v.split(".").pop());
+  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.includes(c)) || choices.some(opensAll);
   return { actions, publicCallers };
 }
 

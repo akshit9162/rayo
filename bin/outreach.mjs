@@ -34,7 +34,16 @@ function listLines(checkout) {
   }
   for (const { number } of JSON.parse(gh("pr", "list", "-R", UPSTREAM, "--state", "open", "--limit", "100", "--json", "number"))) {
     let file = false;
-    for (const l of gh("pr", "diff", String(number), "-R", UPSTREAM).split("\n")) {
+    // GitHub refuses diffs over 20,000 lines. Such a PR changes the runtime, not just the list, so skip it.
+    let diff;
+    try {
+      diff = gh("pr", "diff", String(number), "-R", UPSTREAM);
+    } catch (error) {
+      if (!/HTTP 406/.test(String(error.stderr))) throw error;
+      console.warn(`::warning::PR #${number}'s diff is too large to read; its list entries are skipped`);
+      continue;
+    }
+    for (const l of diff.split("\n")) {
       if (l.startsWith("diff --git")) file = l.endsWith(`b/${LIST}`);
       else if (file && l.startsWith("+|")) lines.push({ text: l.slice(1), pr: number });
     }
