@@ -93,6 +93,7 @@ Deploy with `cd worker && npx wrangler deploy`. It reads the published `data/ind
 - **Check your site:** paste it into [Check your site](https://akshit9162.github.io/rayo/#check), or run `node bin/check.mjs https://your-site.example/`. It reads your site the way the crawl does and lists what must be fixed and what would rank higher.
 - **Follow changes:** after each daily crawl, Rayo records networks that were added, moved, dropped, or whose required checks broke or were fixed, in [`data/changes.json`](data/changes.json) and as Atom feeds at `feeds/<host>.xml` (all sites: `feeds/all.xml`).
 - **Get mentioned:** add `{ "site": "https://your-site.example/", "github": "your-handle" }` to [`data/watch.json`](data/watch.json) with a pull request, and the crawl mentions you on a `Watch: <origin>` issue when your site changes. Only people who opt in get these mentions.
+- **Check your runtime:** `node bin/runtime.mjs https://your-site.example/` lists the fixes in the agentify-website runtime that your site's copy is missing.
 - **One note per new site:** after each daily crawl, Rayo opens one issue on a new site's repo (or comments on the agentic-web PR that added it) saying what to fix and what would rank it higher. Up to 15 a day, and each owner is written to once, ever ([`data/outreach.json`](data/outreach.json)).
 
 ## Run it
