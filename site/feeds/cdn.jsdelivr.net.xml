@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/cdn.jsdelivr.net.xml</id>
+  <title>Rayo: changes for https://cdn.jsdelivr.net</title>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/cdn.jsdelivr.net.xml"/>
+  <link href="https://cdn.jsdelivr.net"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/cdn.jsdelivr.net.xml#2026-12-16-check-failed-https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion</id>
+    <title>Check failing: https://cdn.jsdelivr.net</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion"/>
+    <summary>definition: network definition unavailable (HTTP 404); using the record from 2026-12-15</summary>
+  </entry>
+</feed>

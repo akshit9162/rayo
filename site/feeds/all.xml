@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-16-check-failed-https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion</id>
+    <title>Check failing: https://cdn.jsdelivr.net</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion"/>
+    <summary>definition: network definition unavailable (HTTP 404); using the record from 2026-12-15</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-16-added-https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk</id>
+    <title>Added to Rayo: https://cdn.statically.io</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk"/>
+    <summary>character_sheet_desk, ranked 371 of 414</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-15-added-https://careaccess-directory.vercel.app/careaccess_directory</id>
     <title>Added to Rayo: https://careaccess-directory.vercel.app</title>
