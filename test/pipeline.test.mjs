@@ -153,3 +153,17 @@ test("a sample query the site turns down does not make it a match", () => {
   assert.deepEqual(search(prepared, "flowers"), []);
   assert.equal(search(prepared, "collagen shots")[0].url, "https://shot.example/shop");
 });
+
+test("the index carries each network's track record, and a record of failures lowers its score", async () => {
+  const { result, index } = await run();
+  const url = index.networks[0].url;
+  const days = { "2026-11-17": 0, "2026-11-18": 0, "2026-11-19": 0 };
+  const bad = buildIndex(result, { now: new Date("2026-11-20T00:00:00Z"), history: { days: { [url]: days } } });
+  const before = index.networks.find((n) => n.url === url);
+  const after = bad.networks.find((n) => n.url === url);
+  assert.equal(before.signals.record, null, "one day is too little history");
+  assert.equal(before.record.text, "seen on 1 crawl day so far");
+  assert.equal(after.signals.record, 0.25);
+  assert.match(after.record.text, /^passed 1 of the last 4 crawl days, passing since 2026-11-20/);
+  assert.ok(after.score < before.score);
+});

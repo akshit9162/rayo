@@ -15,6 +15,9 @@
    | acts | 10% | Can book, order or write, not just talk |
    | honest | 5% | Publishes what it cannot do |
    | fresh | 5% | Changed in the last 30 to 180 days |
+   | record | 10% | Share of the last 30 crawl days on which it passed every required check (manifest, definition, CORS, integrity, safety); left out with fewer than 3 days |
+
+   Weights are relative: a signal that isn't measured drops out and the rest are rescaled. A day counts under the checks Rayo ran that day, so when Rayo adds a check, sites that fail it start losing days from then on. Adding `record` left the eval unchanged (nDCG@5 83.6 either way): it measures how long a site has worked, which the judged queries don't test.
 
    Penalties multiply the score: definition does not match its declared sha256 ×0.2, expired claim ×0.5, text aimed at other agents, rankers or keys ×0.3, near-copy of a higher-ranked network on another origin ×0.5.
 

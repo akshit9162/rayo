@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- Each result shows its track record, such as "passed 19 of the last 22 crawl days, passing since 2026-11-28". It counts toward rank, so a site that keeps breaking sinks. Compare tables show it too.
 - The crawl is documented as a dataset: where to get each file, what every field means, and the daily history in git. See [docs/dataset.md](docs/dataset.md).
 - `bin/stand-in.mjs` runs a chat turn on any agent site's page with `claude -p` as the model, so an end-to-end test needs no router key. See [docs/stand-in.md](docs/stand-in.md).
 

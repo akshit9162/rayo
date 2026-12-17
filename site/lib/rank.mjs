@@ -2,14 +2,17 @@
 
 import { splitNetworkUrl, normalizeBase } from "./parse.mjs";
 import { tokenize } from "./search.mjs";
+import { describeRecord, passedToday, recordSignal, trackRecord } from "./history.mjs";
 
 // Probes weigh most: they measure behaviour. A network with no probe result is scored on
 // the other signals, renormalised, and says so in its checks.
-export const WEIGHTS = { probes: 0.3, conformance: 0.25, links: 0.15, live: 0.1, acts: 0.1, honest: 0.05, fresh: 0.05 };
+// record is the share of recent crawl days on which the network passed its required checks.
+export const WEIGHTS = { probes: 0.3, conformance: 0.25, links: 0.15, live: 0.1, acts: 0.1, honest: 0.05, fresh: 0.05, record: 0.1 };
 // Failing one of these multiplies the score: they mean the network may not be what it says.
 export const PENALTIES = { tampered: 0.2, expired: 0.5, unsafe: 0.3, copy: 0.5 };
 
-export function buildIndex({ sites, edges, misses }, { now = new Date(), probes = {}, expansions = {} } = {}) {
+export function buildIndex({ sites, edges, misses }, { now = new Date(), probes = {}, expansions = {}, history = { days: {} } } = {}) {
+  const today = now.toISOString().slice(0, 10);
   const known = sites.map((s) => s.base);
   const graph = siteGraph(edges, known);
   const pr = pagerank(known, graph);
@@ -40,6 +43,8 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
         check("honest", n.cannotDo.length > 0, n.cannotDo[0] ?? "publishes no can't-do list"),
       ];
       const pass = Object.fromEntries(checks.map((c) => [c.id, c.pass ? 1 : 0]));
+      // Earlier crawl days plus today, so a network's record never lags its checks.
+      const record = trackRecord({ ...(history.days?.[n.url] ?? {}), [today]: passedToday(checks) });
       const signals = {
         probes: probe ? probe.passed / probe.total : null,
         conformance: (pass.manifest + pass.definition + pass.cors) / 3,
@@ -48,12 +53,13 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
         acts: writes.length > 0 ? 1 : site.agentTools.length > 0 ? 0.5 : 0,
         honest: pass.honest,
         fresh: freshness(n.lastModified ?? site.lastModified, now),
+        record: recordSignal(record),
       };
       let penalty = 1;
       if (integrity.state === "tampered") penalty *= PENALTIES.tampered;
       if (integrity.state === "expired") penalty *= PENALTIES.expired;
       if (findings.length) penalty *= PENALTIES.unsafe;
-      rows.push({ site, n, checks, signals, penalty, tokens: new Set(tokenize(`${n.description} ${n.instructions}`)) });
+      rows.push({ site, n, checks, signals, penalty, record, tokens: new Set(tokenize(`${n.description} ${n.instructions}`)) });
     }
   }
 
@@ -67,7 +73,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     if (original) r.penalty *= PENALTIES.copy;
   }
 
-  const networks = rows.map(({ site, n, checks, signals, penalty }) => ({
+  const networks = rows.map(({ site, n, checks, signals, penalty, record }) => ({
     url: n.url,
     name: n.name,
     site: site.base,
@@ -85,6 +91,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     digest: n.digest,
     checks,
     signals,
+    record: { ...record, text: describeRecord(record) },
     penalty: round(penalty),
     score: round(weighted(signals) * penalty),
     inbound: inbound.get(site.base) ?? [],

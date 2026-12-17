@@ -330,6 +330,13 @@ function BoardRow({ row }: { row: Row }) {
               {row.linkedFrom ? `linked from ${row.linkedFrom} other site${row.linkedFrom > 1 ? "s" : ""}` : "no other site links here yet"}
             </span>
           </li>
+          <li className="check">
+            <span className="check-mark">
+              <Minus aria-hidden="true" weight="bold" />
+            </span>
+            <span className="check-id">record</span>
+            <span>{row.record}</span>
+          </li>
         </ul>
         <p className="row-url">
           Network URL <code>{row.url}</code>

@@ -43,6 +43,7 @@ export function lineUp(page, results, self) {
       evidence: {
         rank: n.score,
         probes: n.checks.find((c) => c.id === "probes")?.detail ?? "not probed yet",
+        trackRecord: n.record?.text ?? "no history yet",
         sharesLiveData: result("live_for_callers") === true,
         canAct: n.signals.acts > 0,
         saysItCannot: n.cannotDo[0]?.slice(0, 200) ?? null,

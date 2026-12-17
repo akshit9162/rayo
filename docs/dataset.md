@@ -20,6 +20,7 @@ The page copy sends `Access-Control-Allow-Origin: *`, so a browser or another ag
 | `crawl.json` | Everything the crawler saw per site: manifest fields, peer policy, the actions its bridge shares, problems found, and the links between sites (`edges`). Also the sites it could not read (`misses`). |
 | `changes.json` | Events between crawls, one per network: `added`, `dropped`, `moved`, `check-failed` or `check-fixed`. |
 | `probes.json` | Probe results by definition digest: the model, the judge, each test's pass or fail and the reply. A network keeps its result until its definition changes. |
+| `history.json` | Each network's result per crawl day, `1` when it passed every required check, for the last 60 days. The `record` signal and field come from it. |
 | `runtime-fixes.json` | Fixes made to the upstream runtime since sites started copying it, each with lines that only the fixed file has. |
 | `eval/queries.json` | The labelled queries behind the nDCG@5 figure in the README. |
 
@@ -40,6 +41,7 @@ Each row in `networks`:
 | `digest` | sha256 of the network definition |
 | `checks` | A list of `{id, pass, detail}`. `pass` is `true`, `false`, or `null` when the check does not apply. |
 | `signals` | Each ranking signal from 0 to 1, or `null` when not measured |
+| `record` | The last 30 crawl days: `days`, `passed`, `since`, `passingSince` or `failingSince`, `regressions` (pass then fail), `lastFail`, and `text`, one line for a person |
 | `penalty`, `score` | The penalty multiplier and the final score |
 | `inbound` | Sites that link to this network |
 | `sources` | How the crawler found it: `list` (the community list), `pr:#N` (a pull request upstream), `github:<repo>` (GitHub code search), `link:<url>` (another site's link or `links.json`), `peer:<url>` (another site's `allowed_peers`) or `submitted` (`data/seeds.txt`) |
