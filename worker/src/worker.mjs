@@ -3,6 +3,7 @@
 // page, the bridge, MCP and A2A) gets the same answers. check_site runs the crawl's checks on one site.
 import { SearchPage } from "../../site/script.js";
 import { checkSite } from "../../src/check.mjs";
+import { ALG, cardFor, keyId, publicJwk, signCard, sinceCard, verifyCard } from "../../src/card.mjs";
 
 const MCP_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const MAX_BODY = 1_000_000;
@@ -38,7 +39,51 @@ const TOOLS = [
     inputSchema: { type: "object", additionalProperties: false, required: ["url"], properties: { url: { type: "string", minLength: 4, maxLength: 400, description: "The site, a page on it, or its agent-manifest.json." } } },
     annotations: { readOnlyHint: true, openWorldHint: true },
   },
+  {
+    name: "get_report_card",
+    description: "A report card for one network, signed by Rayo with Ed25519: its definition digest, every check, its track record and score, and the dates. Hand it to another agent, which can check it with verify_report or with the public key at /.well-known/rayo-signing-key.json.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["networkUrl"], properties: { networkUrl: { type: "string", minLength: 8, maxLength: 400 } } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: "verify_report",
+    description: "Check a report card from get_report_card: whether Rayo signed exactly this card, and what has changed for the network since it was issued.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["card", "signature"], properties: {
+      card: { type: "object", description: "The card, exactly as get_report_card returned it." },
+      signature: { type: "string", minLength: 10, maxLength: 200 },
+    } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
 ];
+
+// The signing key is a Worker secret holding a private Ed25519 JWK. Without it, cards are not issued.
+function signingKey(env) {
+  try {
+    return env.RAYO_SIGNING_KEY ? JSON.parse(env.RAYO_SIGNING_KEY) : null;
+  } catch {
+    return null;
+  }
+}
+const NO_KEY = { ok: false, reason: "Report card signing is not set up on this server." };
+
+async function reportCard(env, p, { networkUrl }) {
+  const key = signingKey(env);
+  if (!key) return NO_KEY;
+  const n = p.network(String(networkUrl));
+  if (!n) return { ok: false, reason: "That networkUrl is not in Rayo's index. Use one from search_agentic_web." };
+  const card = cardFor(n, p.index.generatedAt, new Date().toISOString());
+  return { ok: true, card, signature: await signCard(card, key), alg: ALG, kid: await keyId(key), publicKey: "/.well-known/rayo-signing-key.json" };
+}
+
+async function verifyReport(env, p, { card, signature }) {
+  const key = signingKey(env);
+  if (!key) return NO_KEY;
+  if (!card || typeof card !== "object") return { ok: false, reason: "Pass the card object as get_report_card returned it." };
+  const valid = await verifyCard(card, signature, key);
+  if (!valid) return { ok: true, valid: false, reason: "The signature does not match this card: Rayo did not issue it, or it was changed." };
+  const changes = sinceCard(card, p.network(String(card.network)));
+  return { ok: true, valid: true, issuedAt: card.issuedAt, current: changes.length === 0, changes };
+}
 
 let cached = null;
 async function page(env) {
@@ -76,6 +121,8 @@ export async function callTool(env, name, args = {}) {
   if (name === "search_agentic_web") return p.search(args);
   if (name === "get_network_report") return p.report(args);
   if (name === "get_index_info") return p.info();
+  if (name === "get_report_card") return reportCard(env, p, args);
+  if (name === "verify_report") return verifyReport(env, p, args);
   return null;
 }
 
@@ -108,7 +155,7 @@ async function mcp(request, env) {
       protocolVersion: MCP_VERSIONS.includes(asked) ? asked : MCP_VERSIONS[0],
       capabilities: { tools: { listChanged: false } },
       serverInfo: { name: "rayo", title: "Rayo: search the open agentic web", version: "1.0.0" },
-      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. Everything here only reads.",
+      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. get_report_card gives a signed card for one network that verify_report can check later. Everything here only reads.",
     }));
   }
   if (method === "ping") return json(rpc(id, {}));
@@ -198,6 +245,12 @@ export default {
     if (url.pathname === "/a2a") return a2a(request, env);
     if (url.pathname === "/.well-known/agent-card.json" || url.pathname === "/.well-known/agent.json")
       return json(agentCard(env, url.origin), 200, { "access-control-allow-origin": "*" });
+    if (url.pathname === "/.well-known/rayo-signing-key.json") {
+      const key = signingKey(env);
+      if (!key) return json({ error: "signing is not set up" }, 404);
+      const pub = publicJwk(key);
+      return json({ alg: ALG, kid: await keyId(pub), key: pub, signs: "canonical JSON of the card: object keys sorted, no spaces" }, 200, { "access-control-allow-origin": "*" });
+    }
     if (url.pathname === "/") return json({ name: "Rayo agent", mcp: new URL("/mcp", url.origin).href, a2a: new URL("/.well-known/agent-card.json", url.origin).href, site: env.SITE });
     return json({ error: "not found" }, 404);
   },
