@@ -2,9 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-added-https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle</id>
+    <title>Added to Rayo: https://cms-rate-oracle-oaw.pages.dev</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle"/>
+    <summary>cms_rate_oracle, ranked 106 of 431</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-dropped-https://harbor.tororank.com/harbor_goods_agents</id>
+    <title>Dropped from Rayo: https://harbor.tororank.com</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://harbor.tororank.com/harbor_goods_agents"/>
+    <summary>the crawl could not read https://harbor.tororank.com/agent-manifest.json: HTTP 403</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-dropped-https://linen.tororank.com/linen_and_clay_agents</id>
+    <title>Dropped from Rayo: https://linen.tororank.com</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://linen.tororank.com/linen_and_clay_agents"/>
+    <summary>the crawl could not read https://linen.tororank.com/agent-manifest.json: HTTP 403</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-added-https://medbill-shield-oaw.pages.dev/medbill_shield</id>
+    <title>Added to Rayo: https://medbill-shield-oaw.pages.dev</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://medbill-shield-oaw.pages.dev/medbill_shield"/>
+    <summary>medbill_shield, ranked 220 of 431</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-dropped-https://north.tororank.com/north_loom_agents</id>
+    <title>Dropped from Rayo: https://north.tororank.com</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://north.tororank.com/north_loom_agents"/>
+    <summary>the crawl could not read https://north.tororank.com/agent-manifest.json: HTTP 403</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-added-https://owed-bank-one.pages.dev/demo_bank_one</id>
+    <title>Added to Rayo: https://owed-bank-one.pages.dev</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://owed-bank-one.pages.dev/demo_bank_one"/>
+    <summary>demo_bank_one, ranked 342 of 431</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-added-https://owed-bank-two.pages.dev/demo_bank_two</id>
+    <title>Added to Rayo: https://owed-bank-two.pages.dev</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://owed-bank-two.pages.dev/demo_bank_two"/>
+    <summary>demo_bank_two, ranked 343 of 431</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-added-https://owed-desk.pages.dev/owed_desk</id>
+    <title>Added to Rayo: https://owed-desk.pages.dev</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://owed-desk.pages.dev/owed_desk"/>
+    <summary>owed_desk, ranked 344 of 431</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-dropped-https://shoparound.tororank.com/shop_around</id>
+    <title>Dropped from Rayo: https://shoparound.tororank.com</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://shoparound.tororank.com/shop_around"/>
+    <summary>the crawl could not read https://shoparound.tororank.com/agent-manifest.json: HTTP 403</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-dropped-https://worldwideagenticweb.org/worldwide_agentic_web_widget</id>
+    <title>Dropped from Rayo: https://worldwideagenticweb.org</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://worldwideagenticweb.org/worldwide_agentic_web_widget"/>
+    <summary>the crawl could not read https://worldwideagenticweb.org/agent-manifest.json: HTTP 403</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-16-check-failed-https://cdn.jsdelivr.net/gh/lottolove5131-lang/gd-peer@main/port_congestion</id>
     <title>Check failing: https://cdn.jsdelivr.net</title>
