@@ -86,6 +86,7 @@ export class SiteActions {
         required: ["job"],
         properties: {
           job: { type: "string", minLength: 2, maxLength: 200, description: "The job in a few plain words, without names, dates or other details." },
+          limits: { type: "array", maxItems: 3, items: { type: "string", enum: ["read_only", "no_irreversible", "no_onward_calls"] }, description: "Limits the visitor asked for: read_only (sites that can't change anything), no_irreversible (no actions that can't be undone), no_onward_calls (sites that contact no other site). The page's own limits always apply as well." },
         },
       },
       execute: (args) => app.page.lineUp(args, (links) => app.bindSlots(links)),

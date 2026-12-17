@@ -184,6 +184,31 @@ test("the line-up is the three best sites, one per origin, none that failed a ch
   assert.deepEqual(r.sites.map((s) => s.slot), SLOTS);
 });
 
+test("visitor limits hold in code: the page's limits stay, a request can only add", async () => {
+  const none = { reads: [], writes: [], irreversible: [], partners: [], mcp: [] };
+  const perms = {
+    "https://one.example/a": { ...none, irreversible: ["book"] },
+    "https://two.example/d": { ...none, writes: ["hold"] },
+    "https://three.example/e": { ...none, partners: ["https://x.example"] },
+    "https://four.example/f": none,
+  };
+  const page = refundPage();
+  for (const n of page.index.networks) if (perms[n.url]) n.permissions = perms[n.url];
+  const picked = async (args) => {
+    const r = await page.lineUp({ job: "flight refund", ...args }, () => true);
+    return r.ok ? r.sites.map((s) => s.networkUrl) : r.reason;
+  };
+  assert.deepEqual(await picked({ limits: ["no_irreversible"] }), ["https://two.example/d", "https://three.example/e", "https://four.example/f"]);
+  assert.deepEqual(await picked({ limits: ["read_only"] }), ["https://three.example/e", "https://four.example/f"]);
+  page.limits = ["read_only"];
+  assert.deepEqual(await picked({ limits: [] }), ["https://three.example/e", "https://four.example/f"], "a request cannot drop the page's limits");
+  assert.deepEqual(await picked({ limits: ["no_onward_calls", "made_up"] }), ["https://four.example/f"]);
+  page.limits = [];
+  // A network Rayo has no permissions for never passes a limit.
+  delete page.index.networks.find((n) => n.url === "https://four.example/f").permissions;
+  assert.match(await picked({ limits: ["no_onward_calls", "read_only"] }), /^4 sites could do this job, but none within the visitor's limits/);
+});
+
 test("a job no site does lines up nobody and clears the slots of the job before", async () => {
   let links;
   const r = await refundPage().lineUp({ job: "walk my dog" }, (l) => ((links = l), true));

@@ -90,6 +90,8 @@ a:hover { color: var(--color-accent); }
 }
 .btn--soft:hover { background: var(--color-paper-2); color: var(--color-ink); border-color: var(--color-rule); box-shadow: 0 1px 2px oklch(16% 0.014 262 / 0.12); }
 .tick { display: inline-flex; align-items: center; text-align: left; gap: var(--space-xs); font-size: var(--text-sm); color: var(--color-ink-2); cursor: pointer; }
+.limits { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-xs) var(--space-sm); border: 0; margin: 0; padding: 0; }
+.limits legend { width: 100%; font-size: var(--text-sm); color: var(--color-ink-2); margin-bottom: var(--space-2xs); }
 .tick input { width: 18px; height: 18px; margin: 0; accent-color: var(--color-accent); }
 .handoff { max-width: 52ch; min-height: 1.5em; font-size: var(--text-sm); font-weight: 500; color: var(--color-accent); }
 .handoff:empty { display: none; }

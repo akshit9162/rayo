@@ -10,11 +10,21 @@ import { toRow, type Check as CheckT, type IndexNetwork, type Row } from "./rows
 // The page script the agent bundle ships (site/script.js). Importing it by URL gives the
 // form the same SearchPage instance the assistant's website_* tools use.
 type Result = { networkUrl: string };
+
+// The limits a visitor can put on the sites "Ask the top 3" contacts. The ids and labels
+// are site/lineup.js's LIMITS, which enforces them; the page only chooses them.
+const LIMITS: [string, string][] = [
+  ["read_only", "Only sites that can't change anything"],
+  ["no_irreversible", "No actions that can't be undone"],
+  ["no_onward_calls", "Only sites that contact no other site"],
+];
+const LIMITS_KEY = "rayo-ask-limits";
 type SearchPage = {
   search(args: { query: string; limit: number; mustAct?: boolean }): Promise<
     { ok: false; reason: string } | { ok: true; query: string; fullMatch: boolean; results: Result[] }
   >;
   network(url: string): IndexNetwork | null;
+  limits?: string[];
 };
 let pageModule: Promise<SearchPage> | null = null;
 function searchPage(): Promise<SearchPage> {
@@ -140,6 +150,26 @@ export function Search({
   const [board, setBoard] = useState<Board>({ kind: "top", rows: top });
   const [query, setQuery] = useState("");
   const [mustAct, setMustAct] = useState(false);
+  const [limits, setLimits] = useState<string[]>([]);
+
+  // Limits persist across visits, and the page's SearchPage enforces them in every line-up,
+  // whether the button or the chat starts it.
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(LIMITS_KEY) ?? "[]");
+      if (Array.isArray(saved)) setLimits(saved.filter((id) => LIMITS.some(([k]) => k === id)));
+    } catch {
+      // Nothing saved, or storage is blocked.
+    }
+  }, []);
+  useEffect(() => {
+    void searchPage().then((p) => (p.limits = limits));
+    try {
+      localStorage.setItem(LIMITS_KEY, JSON.stringify(limits));
+    } catch {
+      // Storage is blocked: the limits still hold for this visit.
+    }
+  }, [limits]);
   const [handoff, setHandoff] = useState("");
   const [handed, setHanded] = useState(0);
 
@@ -244,6 +274,19 @@ export function Search({
               <input type="checkbox" checked={mustAct} onChange={(e) => setMustAct(e.target.checked)} />
               Only sites that can act: book, order, write
             </label>
+            <fieldset className="limits">
+              <legend>When asking sites</legend>
+              {LIMITS.map(([id, label]) => (
+                <label className="tick" key={id}>
+                  <input
+                    type="checkbox"
+                    checked={limits.includes(id)}
+                    onChange={(e) => setLimits((l) => (e.target.checked ? [...l, id] : l.filter((x) => x !== id)))}
+                  />
+                  {label}
+                </label>
+              ))}
+            </fieldset>
           </form>
           <p className="handoff" role="status">
             {handoff}

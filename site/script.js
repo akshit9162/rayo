@@ -2,7 +2,7 @@
 // The page's own form, the assistant's website_* tools (site-actions.js) and other sites'
 // agents (bridge/bridge-actions.js) all call SearchPage, so they share one set of rules.
 import { prepare, search } from "./lib/search.mjs";
-import { lineUp } from "./lineup.js";
+import { LIMITS, lineUp } from "./lineup.js";
 
 // Resolved on first use: in a Cloudflare Worker (worker/) import.meta.url is not a URL, and the worker passes its index in.
 const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
@@ -95,14 +95,20 @@ export class SearchPage {
    * :param bind: Links slots to network URLs: ({slot: url}) => boolean. A slot it is not
    *   given is cleared, so a site from an earlier job is never asked again.
    */
-  async lineUp({ job }, bind) {
+  async lineUp({ job, limits: asked = [] }, bind) {
     const found = await this.search({ query: job, limit: MAX_LIMIT, callableOnly: true });
     if (!found.ok) return found;
-    const sites = lineUp(this, found.results, new URL("./", import.meta.url).origin);
+    // The page's limits always hold; a request can only add to them.
+    const limits = [...new Set([...(this.limits ?? []), ...asked])].filter((id) => id in LIMITS);
+    const { picked: sites, skipped } = lineUp(this, found.results, new URL("./", import.meta.url).origin, limits);
     if (!bind(Object.fromEntries(sites.map((s) => [s.slot, s.networkUrl])))) return { ok: false, reason: "The sites could not be linked. Reload the page and try again." };
-    if (!sites.length) return { ok: false, reason: "No site in the index both does this job and passes Rayo's checks, so there is nobody to ask." };
+    if (!sites.length) {
+      return { ok: false, reason: skipped
+        ? `${skipped} site${skipped === 1 ? "" : "s"} could do this job, but none within the visitor's limits (${limits.map((id) => LIMITS[id].label.toLowerCase()).join("; ")}), so there is nobody to ask.`
+        : "No site in the index both does this job and passes Rayo's checks, so there is nobody to ask." };
+    }
     this.lastSites = sites;
-    return { ok: true, job: found.query, builtAt: found.builtAt, sites };
+    return { ok: true, job: found.query, builtAt: found.builtAt, sites, ...(limits.length ? { limits: limits.map((id) => LIMITS[id].label), leftOutForLimits: skipped } : {}) };
   }
 
   network(url) {

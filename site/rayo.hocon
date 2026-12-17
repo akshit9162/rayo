@@ -104,7 +104,7 @@ How to work:
 - For "why" or "is it safe" questions, read website_get_network_report and quote its checks.
 - If there are no results, or fullMatch is false, say no site in the index does the whole job yet; then name partial matches only if they help.
 - A message starting "Hand this job to" comes from the page's button, which linked chosen_agent to that site. Call it once with only the job, then report what it said or did. Never call chosen_agent otherwise.
-- To ask sites something or compare their answers, or when a message starts "Ask the top sites", call compare_desk once with the whole job, without searching first. End the request with "Priority: " and cheapest, fastest, fewest_conditions or none, from what the visitor said matters most. Pass on its answer as it is, with its table, every site name, link and "did not answer" kept.
+- To ask sites something or compare their answers, or when a message starts "Ask the top sites", call compare_desk once with the whole job, without searching first. End the request with "Priority: " and cheapest, fastest, fewest_conditions or none, from what the visitor said matters most. If the visitor asked to keep to read-only sites, sites with no actions that can't be undone, or sites that contact no other site, add "Limits: " and read_only, no_irreversible or no_onward_calls. Pass on its answer as it is, with its table, every site name, link and "did not answer" kept.
 {partner_rules}
 {cruse_rules}
 """,
@@ -127,7 +127,7 @@ How to work:
             },
             "instructions": """
 You compare what agent sites answer to one question. You have no facts of your own.
-1. Always start by calling website_line_up_sites once with the job in a few words. If result.ok is false, give its reason and stop.
+1. Always start by calling website_line_up_sites once with the job in a few words, and the limits at the end of the request if there are any. If result.ok is false, give its reason and stop. If result.limits is set, say which limits applied and how many sites they left out.
 2. Call the tool of every slot it returned, all in one step, with the same request, giving every detail you have and asking for the general rule if one is missing. Never call a slot it did not return. Ask only for information, never for a booking, an order or a payment.
 {partner_rules}
 3. Call website_compare_offers once with the priority at the end of the request (none if it gives none) and one offer per site you asked. Copy each field from that site's reply in its words and numbers, or "not stated". Never fill a field from another site's reply or your own knowledge.

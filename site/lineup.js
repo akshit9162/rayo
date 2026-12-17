@@ -12,15 +12,29 @@ const MIN_COVER = 0.37;
 const MIN_OF_BEST = 2 / 3;
 
 /**
+ * Limits a visitor can put on the sites Rayo asks, each a test of a network's permissions.
+ * A network with no permissions recorded fails every limit, so a limit never lets through
+ * a site Rayo knows nothing about.
+ */
+export const LIMITS = {
+  read_only: { label: "Only sites that can't change anything", ok: (p) => !p.writes.length && !p.irreversible.length },
+  no_irreversible: { label: "No actions that can't be undone", ok: (p) => !p.irreversible.length },
+  no_onward_calls: { label: "Only sites that contact no other site", ok: (p) => !p.partners.length && !p.mcp.length },
+};
+const allowed = (n, limits) => limits.every((id) => n.permissions && LIMITS[id]?.ok(n.permissions));
+
+/**
  * The best site for each comparison slot, at most one per origin, since the visitor allows
  * each origin once and the runtime asks each network once per message.
  *
  * :param page: A loaded SearchPage.
  * :param results: Results of page.search(), best first.
  * :param self: This page's origin, which is never asked.
- * :return: One entry per filled slot.
+ * :param limits: Names from LIMITS that every site asked must meet.
+ * :return: One entry per filled slot, and how many sites the limits ruled out.
  */
-export function lineUp(page, results, self) {
+export function lineUp(page, results, self, limits = []) {
+  const skipped = new Set();
   const floor = Math.max(MIN_COVER, MIN_OF_BEST * Math.max(0, ...results.map((r) => r.cover)));
   const origins = new Set([self]);
   const picked = [];
@@ -33,6 +47,10 @@ export function lineUp(page, results, self) {
     if (MUST_PASS.some((id) => result(id) === false)) continue;
     // Its bridge never answers, so the visitor would have to open a window to go on.
     if (n.bridgeAnswers === false) continue;
+    if (!allowed(n, limits)) {
+      skipped.add(origin);
+      continue;
+    }
     origins.add(origin);
     picked.push({
       slot: SLOTS[picked.length],
@@ -51,5 +69,5 @@ export function lineUp(page, results, self) {
       },
     });
   }
-  return picked;
+  return { picked, skipped: skipped.size };
 }

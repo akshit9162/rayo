@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- Limits for "Ask the top 3": only sites that can't change anything, no actions that can't be undone, or only sites that contact no other site. The page enforces them in code; asking in the chat can add a limit but not remove one.
 - Signed report cards: `get_report_card` on the MCP server returns a network's checks, track record and definition digest, signed with Ed25519. `verify_report` checks one and says what changed since. The public key is at `/.well-known/rayo-signing-key.json`.
 - Comparisons use fixed fields (price, included, timing, conditions, valid until). Rayo checks in code that every number in the table appears in that site's reply, marks the rest "not in its answer", and picks the best fit from what the visitor said matters most.
 - Each result says what the site may do once called: reads, changes, actions that can't be undone, and the other sites it contacts. When a site gains a new power, its feed and watchers get a "Can do more" change.
