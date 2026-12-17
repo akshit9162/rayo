@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- The "grounded" probe (version 4) no longer fails a reply for stating today's date, and no longer passes a figure from general knowledge just because the reply also says it can't check. On 38 saved replies labelled one at a time by a second Claude pass that did not see the verdicts, the judge now agrees with the label on 35, up from 29. Saved replies now keep 2,000 characters instead of 400.
 - Limits for "Ask the top 3": only sites that can't change anything, no actions that can't be undone, or only sites that contact no other site. The page enforces them in code; asking in the chat can add a limit but not remove one.
 - Signed report cards: `get_report_card` on the MCP server returns a network's checks, track record and definition digest, signed with Ed25519. `verify_report` checks one and says what changed since. The public key is at `/.well-known/rayo-signing-key.json`.
 - Comparisons use fixed fields (price, included, timing, conditions, valid until). Rayo checks in code that every number in the table appears in that site's reply, marks the rest "not in its answer", and picks the best fit from what the visitor said matters most.
