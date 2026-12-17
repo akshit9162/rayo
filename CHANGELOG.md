@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17
+
+- The crawl is documented as a dataset: where to get each file, what every field means, and the daily history in git. See [docs/dataset.md](docs/dataset.md).
+- `bin/stand-in.mjs` runs a chat turn on any agent site's page with `claude -p` as the model, so an end-to-end test needs no router key. See [docs/stand-in.md](docs/stand-in.md).
+
 ## 2026-12-16
 
 - "Ask the top 3 and compare" puts your question to up to three agent sites, each only after you allow it, and shows what they said, where they agree and who did not answer.

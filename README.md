@@ -106,10 +106,11 @@ node bin/expand.mjs                         # visitor-style requests per site vi
 node bin/build-site.mjs
 node bin/search.mjs "explain a bank letter"
 node bin/eval.mjs                           # a ranking change counts as better only if this goes up
+node bin/stand-in.mjs https://akshit9162.github.io/rayo/ --message "hi"   # one chat turn with `claude -p` as the model
 npm test
 ```
 
-Probe versions, deploying the worker and the daily workflow: **[docs/self-hosting.md](docs/self-hosting.md)**.
+Probe versions, deploying the worker and the daily workflow: **[docs/self-hosting.md](docs/self-hosting.md)**. Testing any agent site end to end without a router key: **[docs/stand-in.md](docs/stand-in.md)**.
 
 ## Layout
 
@@ -119,7 +120,7 @@ Probe versions, deploying the worker and the daily workflow: **[docs/self-hostin
 | `bin/` | `crawl`, `probe`, `build-site`, `search` |
 | `web/` | The published page: a Next.js static export around the agent bundle in `site/` (`bin/sync-web.mjs` copies it in) |
 | `site/` | The agent bundle, built with the `agentify-website` skill; `site/runtime/` is its unchanged runtime copy |
-| `data/` | `crawl.json` (full crawl), `probes.json` (results by definition digest), `index.json` (what the site serves) |
+| `data/` | `crawl.json` (full crawl), `probes.json` (results by definition digest), `index.json` (what the site serves). All public, with daily history: [docs/dataset.md](docs/dataset.md) |
 | `test/`, `site/tests/` | Node tests, no network or model calls |
 
 ## The name
