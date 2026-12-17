@@ -135,6 +135,11 @@ export function parseNetwork(json, frontMan) {
     }
   }
   for (const url of Object.keys(json?.link_labels ?? {})) externalRefs.add(url);
+  // The runtime refuses the whole network when an agent lists a tool nobody defines (its
+  // validate_missing_nodes), so no site can call it. Link slots are bound later and are fine.
+  const slots = new Set(Object.keys(json?.link_slots ?? {}));
+  const missing = [...symbolicRefs].filter((ref) => !slots.has(ref));
+  if (missing.length) problems.push(`the runtime refuses to run it: agents list ${missing.slice(0, 4).join(", ")}${missing.length > 4 ? ` and ${missing.length - 4} more` : ""}, which the network does not define`);
   if (frontMan && !names.has(frontMan)) problems.push(`front agent ${frontMan} is not defined`);
   return {
     description: str(json?.metadata?.description),

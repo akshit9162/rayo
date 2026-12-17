@@ -2,6 +2,7 @@
 // The page's own form, the assistant's website_* tools (site-actions.js) and other sites'
 // agents (bridge/bridge-actions.js) all call SearchPage, so they share one set of rules.
 import { prepare, search } from "./lib/search.mjs";
+import { lineUp } from "./lineup.js";
 
 // Resolved on first use: in a Cloudflare Worker (worker/) import.meta.url is not a URL, and the worker passes its index in.
 const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
@@ -67,6 +68,7 @@ export class SearchPage {
           canAct: h.why.canAct,
           matched: h.why.matched,
           coverage: h.why.coverage,
+          cover: h.why.cover,
           failedChecks: n.checks.filter((c) => c.pass === false).map((c) => `${c.id}: ${c.detail}`.slice(0, 200)),
           probes: n.checks.find((c) => c.id === "probes")?.detail ?? "not probed yet",
           linkedFrom: h.why.linkedFrom.length,
@@ -84,6 +86,22 @@ export class SearchPage {
     return { ok: true, networkUrl: url, name: brand || name, description, sampleQueries, cannotDo, siteActions, sharedActions, checks, signals, penalty, score, linkedFrom: inbound, foundVia: sources.slice(0, 5) };
   }
 
+  /**
+   * Choose up to three sites to ask the same question, and link them to the comparison slots.
+   * Contacts no site: the visitor still allows each one on the runtime's card.
+   *
+   * :param bind: Links slots to network URLs: ({slot: url}) => boolean. A slot it is not
+   *   given is cleared, so a site from an earlier job is never asked again.
+   */
+  async lineUp({ job }, bind) {
+    const found = await this.search({ query: job, limit: MAX_LIMIT, callableOnly: true });
+    if (!found.ok) return found;
+    const sites = lineUp(this, found.results, new URL("./", import.meta.url).origin);
+    if (!bind(Object.fromEntries(sites.map((s) => [s.slot, s.networkUrl])))) return { ok: false, reason: "The sites could not be linked. Reload the page and try again." };
+    if (!sites.length) return { ok: false, reason: "No site in the index both does this job and passes Rayo's checks, so there is nobody to ask." };
+    return { ok: true, job: found.query, builtAt: found.builtAt, sites };
+  }
+
   network(url) {
     return this.index.networks.find((n) => n.url === url) ?? null;
   }
@@ -95,6 +113,8 @@ export class SearchPage {
  */
 export class App {
   static page = new SearchPage();
+  /** Links comparison slots to network URLs. The assistant sets it once it has booted (site.js). */
+  static bindSlots = () => false;
 
   static async mount() {
     const form = document.querySelector("#search-form");

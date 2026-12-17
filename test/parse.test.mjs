@@ -102,3 +102,10 @@ test("submitted seeds: one https URL per line, comments and other schemes skippe
   ]);
   assert.deepEqual(seedsFromFile(join(tmpdir(), "rayo-missing-seeds.txt")), []);
 });
+
+test("a network whose agent lists an undefined tool is refused, as the runtime refuses it; a link slot is fine", () => {
+  const net = { tools: [{ name: "front", tools: ["website_read", "/partner", "https://a.example/x", "slot"] }, { name: "website_read", toolbox: "website_read" }], link_slots: { slot: "A partner" } };
+  assert.deepEqual(parseNetwork(net, "front").problems, []);
+  const broken = parseNetwork({ ...net, tools: net.tools.slice(0, 1) }, "front");
+  assert.match(broken.problems[0], /refuses to run it: agents list website_read,/);
+});

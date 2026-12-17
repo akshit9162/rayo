@@ -10,10 +10,35 @@ import { App } from "./script.js";
 export class SiteActions {
   static registerActions(actions) {
     for (const definition of SiteActions.definitions(App.page)) actions.register(definition);
+    actions.register(SiteActions.lineUp(App));
   }
 
   /**
-   * The three reads. The bridge registers the same definitions, so the network's
+   * Links the comparison slots on this page. It is not shared through the bridge, because
+   * the slots belong to the page the visitor is on.
+   *
+   * :param app: The page object, with its SearchPage and bindSlots().
+   * :return: The action definition.
+   */
+  static lineUp(app) {
+    return {
+      name: "line_up_sites",
+      description: "Choose up to 3 agent sites for one job and link them to the tools site_1, site_2 and site_3. Returns each site's slot, name, page and the evidence Rayo has for it. Contacts no site. Call it once, before asking any site.",
+      effect: "write",
+      inputSchema: {
+        type: "object",
+        additionalProperties: false,
+        required: ["job"],
+        properties: {
+          job: { type: "string", minLength: 2, maxLength: 200, description: "The job in a few plain words, without names, dates or other details." },
+        },
+      },
+      execute: (args) => app.page.lineUp(args, (links) => app.bindSlots(links)),
+    };
+  }
+
+  /**
+   * The three shared reads. The bridge registers the same definitions, so the network's
    * instructions fit both.
    *
    * :param page: A SearchPage.

@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { crawl } from "../src/crawl.mjs";
+import { bridgeAnswers } from "../src/visit.mjs";
 import { buildIndex, pagerank } from "../src/rank.mjs";
 import { prepare, search, tokenize } from "../src/search.mjs";
 
@@ -76,6 +77,21 @@ test("bridge source gives shared reads, writes and public callers", async () => 
   assert.equal(pizza.signals.acts, 1);
   assert.equal(pizza.signals.live, 1);
   assert.equal(pizza.signals.honest, 1);
+});
+
+test("a bridge answers when its scripts speak the runtime's protocol, and is unknown when they cannot all be read", async () => {
+  const at = (files) => (url) => {
+    const text = files[new URL(url).pathname];
+    return Promise.resolve(text === undefined ? { ok: false, status: 404, finalUrl: url } : { ok: true, status: 200, finalUrl: url, text });
+  };
+  const page = (src) => `<script type="module" src="${src}"></script>`;
+  const answers = (files) => bridgeAnswers("https://a.example/bridge/b.html", at(files));
+  const transport = `const protocol = "nsdeploy-actions-v1";`;
+  assert.equal(await answers({ "/bridge/b.html": page("../runtime/x.js"), "/runtime/x.js": `import { y } from "./y.js";`, "/runtime/y.js": transport }), true);
+  assert.equal(await answers({ "/bridge/b.html": page("../x.js"), "/x.js": `addEventListener("message", (e) => e.data.type === "ping");` }), false);
+  assert.equal(await answers({ "/bridge/b.html": page("../missing.js") }), null);
+  assert.equal(await answers({ "/bridge/b.html": `<script type="module">import { setup } from "some-package";</script>` }), null);
+  assert.equal(await answers({}), null);
 });
 
 test("evidence beats keyword stuffing", async () => {

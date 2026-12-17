@@ -16,7 +16,8 @@
         "Find me a site whose agent can actually place an order, not just talk about it.",
         "Why does Agent Customs rank where it does? Is it safe to link to?",
         "How fresh is your index and how do you rank sites?",
-        "Book me a table at a restaurant in Hyderabad tonight."
+        "Book me a table at a restaurant in Hyderabad tonight.",
+        "Ask three sites what a fair refund for a cancelled flight is, and compare their answers."
       ]
     }
   ],
@@ -29,7 +30,7 @@
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Calls no partner sites. Its searches are shared with every site through the bridge."
+    "note": "Contacts a site only when the visitor hands it a job or asks for a comparison, and only after they allow it. Its searches are shared with every site through the bridge."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",
@@ -82,7 +83,8 @@
     "agentTools": [
       "search_agentic_web",
       "get_network_report",
-      "get_index_info"
+      "get_index_info",
+      "line_up_sites"
     ]
   }
 }

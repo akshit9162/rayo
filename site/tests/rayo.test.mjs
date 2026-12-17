@@ -19,7 +19,8 @@ const CALL_BUDGET = 16000;
 
 globalThis.document = StubDocument.fromHtml(await readFile(new URL("../index.html", import.meta.url), "utf8"), `${BASE}/`);
 const { App, SearchPage } = await import("../script.js");
-const { registerActions } = await import("../site-actions.js");
+const { SLOTS } = await import("../lineup.js");
+const { registerActions, SiteActions } = await import("../site-actions.js");
 const { AssistantMount } = await import("../site.js");
 
 // A fixed index, so the tests do not depend on today's crawl.
@@ -85,13 +86,14 @@ test("network is valid, has no demo mode and keeps its grounding rules", async (
     "Offer only what your tools can do.",
     "Never ask for passwords or payment card details.",
     "Then give what the page offers instead",
-    "It contacts a site only through chosen_agent.",
+    "It contacts a site only through chosen_agent or compare_desk.",
     "Never call chosen_agent otherwise.",
     "If a result failed integrity, safety or original, say so first and do not recommend it.",
   ]) assert.ok(instructions.includes(line), `instructions lost: ${line}`);
   assert.equal(loaded.manifest.peer_policy.mode, "closed");
-  // The handoff button's slot: the only partner, bound by the page before each handoff.
-  assert.deepEqual(Object.keys(loaded.config.link_slots), ["chosen_agent"]);
+  // The handoff button's slot, and the slots the page links for a comparison.
+  assert.deepEqual(Object.keys(loaded.config.link_slots), ["chosen_agent", ...SLOTS]);
+  for (const slot of SLOTS) assert.equal(loaded.network.classifyTool(slot).kind, "link");
   assert.equal(loaded.network.classifyTool("chosen_agent").kind, "link");
 });
 
@@ -153,6 +155,90 @@ test("info reports the build time and counts", async () => {
   const info = await App.page.info();
   assert.equal(info.builtAt, INDEX.generatedAt);
   assert.equal(info.networks, 3);
+});
+
+// A page of sites that all do one job, for the comparison tests.
+function refundPage() {
+  const site = (url, opts) => net(url, "Explains flight refund rules.", opts);
+  return new SearchPage().useIndex({
+    ...INDEX,
+    networks: [
+      site("https://one.example/a", { score: 0.9 }),
+      site("https://one.example/b", { score: 0.89 }),
+      site("https://tampered.example/c", { score: 0.88, fails: ["integrity"] }),
+      { ...site("https://silent.example/s", { score: 0.85 }), bridgeAnswers: false },
+      site("https://two.example/d", { score: 0.8 }),
+      site("https://three.example/e", { score: 0.7 }),
+      site("https://four.example/f", { score: 0.6 }),
+      net("https://pizza.example/pizza", "Order pizza."),
+      net("https://shop.example/shop", "Gives a refund on shoes.", { score: 0.95 }),
+    ].map((n) => ({ ...n, checks: [...n.checks, check("cors", true)] })),
+  });
+}
+
+test("the line-up is the three best sites, one per origin, none that failed a check", async () => {
+  let links;
+  const r = await refundPage().lineUp({ job: "flight refund" }, (l) => ((links = l), true));
+  assert.equal(r.ok, true);
+  assert.deepEqual(links, { site_1: "https://one.example/a", site_2: "https://two.example/d", site_3: "https://three.example/e" });
+  assert.deepEqual(r.sites.map((s) => s.slot), SLOTS);
+});
+
+test("a job no site does lines up nobody and clears the slots of the job before", async () => {
+  let links;
+  const r = await refundPage().lineUp({ job: "walk my dog" }, (l) => ((links = l), true));
+  assert.equal(r.ok, false);
+  assert.deepEqual(links, {});
+});
+
+test("binding replaces every slot and drops links stored on an earlier visit", async () => {
+  const { network } = await load();
+  const stored = new Map([[`nsdeploy-link-v1::${BASE}::rayo::site_3`, "https://old.example/x"]]);
+  globalThis.localStorage = { removeItem: (k) => stored.delete(k) };
+  AssistantMount.engine = { top: { base: BASE, network } };
+  network.setLink("site_2", "https://old.example/y");
+  assert.equal(AssistantMount.bindSlots({ site_1: "https://pizza.example/pizza" }), true);
+  assert.equal(network.getLink("site_1"), "https://pizza.example/pizza");
+  assert.equal(network.getLink("site_2"), null);
+  assert.equal(stored.size, 0);
+  // The card names the site, not the slot.
+  assert.equal(AssistantMount.siteName({ peerLabel: "site_1" }), "pizza");
+  assert.equal(AssistantMount.siteName({ peerLabel: "Other" }), "Other");
+  AssistantMount.engine = null;
+  delete globalThis.localStorage;
+});
+
+test("compare_desk asks every lined-up site once, with consent, and survives a refusal", async () => {
+  const loaded = await load();
+  const page = refundPage();
+  const reg = new ActionRegistry();
+  const bindSlots = (links) => {
+    for (const slot of SLOTS) loaded.network.setLink(slot, links[slot] ?? "");
+    return true;
+  };
+  reg.register(scope, { ...SiteActions.lineUp({ page, bindSlots }) });
+  const asked = [];
+  const model = new ScriptedModel([
+    { tool: "website_line_up_sites", arguments: { job: "flight refund" } },
+    { tool: "site_1", arguments: { request: "What refund is due?" } },
+    { tool: "site_2", arguments: { request: "What refund is due?" } },
+    { tool: "site_3", arguments: { request: "What refund is due?" } },
+    { text: "Two sites answered." },
+  ]);
+  const ctx = {
+    ...context(loaded, reg, model),
+    resolveLink: async (slot) => loaded.network.getLink(slot),
+    requestConsent: async ({ peerOrigin }) => (peerOrigin === "two.example" ? "decline" : "allow"),
+    resolveRemote: async (url) => ({ invoke: async () => (asked.push(url), { result: { text: `answer from ${url}` }, slyData: {} }) }),
+  };
+  const result = await runAgent(ctx, "compare_desk", "What refund is due for a cancelled flight?", null, []);
+  assert.deepEqual(asked, ["https://one.example/a", "https://three.example/e"]);
+  assert.match(JSON.stringify(model.calls.at(-1).messages), /declined to contact two\.example/);
+  assert.match(result.text, /Two sites/);
+});
+
+test("the line-up is for this page only: the bridge does not share it", async () => {
+  assert.ok(!(await bridgeDefinitions()).some((d) => d.name === "line_up_sites"));
 });
 
 test("a fresh SearchPage, as the bridge uses, starts empty and loads on demand", () => {

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16
+
+- "Ask the top 3 and compare" puts your question to up to three agent sites, each only after you allow it, and shows what they said, where they agree and who did not answer.
+- A network the runtime refuses to run, because an agent lists a tool nobody defines, now fails the definition check. 25 of 428 networks do.
+- A site whose action bridge never answers the runtime no longer counts as callable live.
+
 ## 2026-12-11
 
 - A search no site can serve returns nothing instead of the nearest one-word match.
