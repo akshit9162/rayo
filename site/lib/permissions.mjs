@@ -61,7 +61,7 @@ export function widened(before, after) {
   if (irr.length) out.push(`new cannot-undo action${irr.length > 1 ? "s" : ""}: ${irr.join(", ")}`);
   // An action that went from read to write is new to the writes list.
   const writes = added("writes");
-  if (writes.length) out.push(`new action${writes.length > 1 ? "s" : ""} that change things: ${writes.join(", ")}`);
+  if (writes.length) out.push(`new action${writes.length > 1 ? "s that change" : " that changes"} things: ${writes.join(", ")}`);
   const partners = added("partners");
   if (partners.length) out.push(`now contacts ${partners.map(hostOf).join(", ")}`);
   const mcp = added("mcp");

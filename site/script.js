@@ -101,6 +101,7 @@ export class SearchPage {
     const sites = lineUp(this, found.results, new URL("./", import.meta.url).origin);
     if (!bind(Object.fromEntries(sites.map((s) => [s.slot, s.networkUrl])))) return { ok: false, reason: "The sites could not be linked. Reload the page and try again." };
     if (!sites.length) return { ok: false, reason: "No site in the index both does this job and passes Rayo's checks, so there is nobody to ask." };
+    this.lastSites = sites;
     return { ok: true, job: found.query, builtAt: found.builtAt, sites };
   }
 

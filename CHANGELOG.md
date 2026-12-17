@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- Comparisons use fixed fields (price, included, timing, conditions, valid until). Rayo checks in code that every number in the table appears in that site's reply, marks the rest "not in its answer", and picks the best fit from what the visitor said matters most.
 - Each result says what the site may do once called: reads, changes, actions that can't be undone, and the other sites it contacts. When a site gains a new power, its feed and watchers get a "Can do more" change.
 - Each result shows its track record, such as "passed 19 of the last 22 crawl days, passing since 2026-11-28". It counts toward rank, so a site that keeps breaking sinks. Compare tables show it too.
 - The crawl is documented as a dataset: where to get each file, what every field means, and the daily history in git. See [docs/dataset.md](docs/dataset.md).

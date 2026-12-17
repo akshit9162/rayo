@@ -237,6 +237,39 @@ test("compare_desk asks every lined-up site once, with consent, and survives a r
   assert.match(result.text, /Two sites/);
 });
 
+test("compare_offers checks each offer against what that site said and picks by priority", async () => {
+  const loaded = await load();
+  const page = refundPage();
+  const bindSlots = (links) => {
+    for (const slot of SLOTS) loaded.network.setLink(slot, links[slot] ?? "");
+    return true;
+  };
+  const app = { page, replies: new Map() };
+  await SiteActions.lineUp({ page, bindSlots }).execute({ job: "flight refund" });
+  // What the runtime's trace reports for each partner, through the page's recorder.
+  const saved = App.replies;
+  App.replies = app.replies;
+  AssistantMount.recordReply({ phase: "note", kind: "agent_result", origin: "one.example", text: "You are owed EUR 400 within 7 days." }, "akshit9162.github.io");
+  AssistantMount.recordReply({ phase: "note", kind: "agent_result", origin: "three.example", text: "The refund is EUR 250, paid in 14 days." }, "akshit9162.github.io");
+  AssistantMount.recordReply({ phase: "note", kind: "agent_result", origin: "akshit9162.github.io", text: "Rayo's own words" }, "akshit9162.github.io");
+  App.replies = saved;
+  assert.equal(app.replies.size, 2);
+  const blank = { included: "not stated", conditions: [], validUntil: "not stated" };
+  const out = await SiteActions.compareOffers(app).execute({
+    priority: "cheapest",
+    offers: [
+      { slot: "site_1", price: "400", currency: "EUR", timing: "7 days", ...blank },
+      // A price site_3 never said: the model invented it.
+      { slot: "site_3", price: "150", currency: "EUR", timing: "14 days", ...blank },
+    ],
+  });
+  assert.equal(out.ok, true);
+  const row = (slot) => out.rows.find((r) => r.slot === slot);
+  assert.deepEqual(row("site_3").notInItsAnswer, ["price"]);
+  assert.equal(row("site_2").answered, false, "a site with no reply did not answer");
+  assert.equal(out.best.slot, "site_1", "the invented lower price cannot win");
+});
+
 test("the line-up is for this page only: the bridge does not share it", async () => {
   assert.ok(!(await bridgeDefinitions()).some((d) => d.name === "line_up_sites"));
 });

@@ -84,7 +84,8 @@
       "search_agentic_web",
       "get_network_report",
       "get_index_info",
-      "line_up_sites"
+      "line_up_sites",
+      "compare_offers"
     ]
   }
 }
