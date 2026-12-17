@@ -13,6 +13,7 @@ export type IndexNetwork = {
   signals: Record<string, number | null>;
   checks: Check[];
   record?: { text: string };
+  permissions?: { text: string };
 };
 
 export type Index = {
@@ -35,6 +36,7 @@ export type Row = {
   linkedFrom: number;
   checks: Check[];
   record: string;
+  permissions: string | null;
 };
 
 export function toRow(n: IndexNetwork): Row {
@@ -50,6 +52,7 @@ export function toRow(n: IndexNetwork): Row {
     linkedFrom: n.inbound.length,
     checks: n.checks,
     record: n.record?.text ?? "no history yet",
+    permissions: n.permissions?.text ?? null,
   };
 }
 

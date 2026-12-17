@@ -337,6 +337,15 @@ function BoardRow({ row }: { row: Row }) {
             <span className="check-id">record</span>
             <span>{row.record}</span>
           </li>
+          {row.permissions && (
+            <li className="check">
+              <span className="check-mark">
+                <Minus aria-hidden="true" weight="bold" />
+              </span>
+              <span className="check-id">may do</span>
+              <span>{row.permissions}</span>
+            </li>
+          )}
         </ul>
         <p className="row-url">
           Network URL <code>{row.url}</code>

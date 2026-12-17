@@ -3,6 +3,7 @@
 import { splitNetworkUrl, normalizeBase } from "./parse.mjs";
 import { tokenize } from "./search.mjs";
 import { describeRecord, passedToday, recordSignal, trackRecord } from "./history.mjs";
+import { describePermissions, permissionsOf } from "./permissions.mjs";
 
 // Probes weigh most: they measure behaviour. A network with no probe result is scored on
 // the other signals, renormalised, and says so in its checks.
@@ -59,7 +60,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
       if (integrity.state === "tampered") penalty *= PENALTIES.tampered;
       if (integrity.state === "expired") penalty *= PENALTIES.expired;
       if (findings.length) penalty *= PENALTIES.unsafe;
-      rows.push({ site, n, checks, signals, penalty, record, tokens: new Set(tokenize(`${n.description} ${n.instructions}`)) });
+      rows.push({ site, n, checks, signals, penalty, record, permissions: permissionsOf(site, n, edges), tokens: new Set(tokenize(`${n.description} ${n.instructions}`)) });
     }
   }
 
@@ -73,7 +74,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     if (original) r.penalty *= PENALTIES.copy;
   }
 
-  const networks = rows.map(({ site, n, checks, signals, penalty, record }) => ({
+  const networks = rows.map(({ site, n, checks, signals, penalty, record, permissions }) => ({
     url: n.url,
     name: n.name,
     site: site.base,
@@ -92,6 +93,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     checks,
     signals,
     record: { ...record, text: describeRecord(record) },
+    permissions: { ...permissions, text: describePermissions(permissions) },
     penalty: round(penalty),
     score: round(weighted(signals) * penalty),
     inbound: inbound.get(site.base) ?? [],

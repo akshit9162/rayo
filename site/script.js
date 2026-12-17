@@ -72,6 +72,7 @@ export class SearchPage {
           failedChecks: n.checks.filter((c) => c.pass === false).map((c) => `${c.id}: ${c.detail}`.slice(0, 200)),
           probes: n.checks.find((c) => c.id === "probes")?.detail ?? "not probed yet",
           trackRecord: n.record?.text ?? "no history yet",
+          permissions: n.permissions?.text ?? null,
           linkedFrom: h.why.linkedFrom.length,
         };
       }),
@@ -84,7 +85,7 @@ export class SearchPage {
     const n = this.network(networkUrl);
     if (!n) return { ok: false, reason: "That network is not in the index. Use a networkUrl from a search result." };
     const { url, name, brand, description, sampleQueries, cannotDo, siteActions, sharedActions, checks, signals, penalty, score, inbound, sources } = n;
-    return { ok: true, networkUrl: url, name: brand || name, description, sampleQueries, cannotDo, siteActions, sharedActions, checks, signals, trackRecord: n.record?.text ?? "no history yet", penalty, score, linkedFrom: inbound, foundVia: sources.slice(0, 5) };
+    return { ok: true, networkUrl: url, name: brand || name, description, sampleQueries, cannotDo, siteActions, sharedActions, checks, signals, trackRecord: n.record?.text ?? "no history yet", permissions: n.permissions ?? null, penalty, score, linkedFrom: inbound, foundVia: sources.slice(0, 5) };
   }
 
   /**
@@ -185,6 +186,12 @@ export class App {
       record.className = "na";
       record.textContent = `– record: ${n.record?.text ?? "no history yet"}`;
       ul.append(record);
+      if (n.permissions) {
+        const may = document.createElement("li");
+        may.className = "na";
+        may.textContent = `– permissions: ${n.permissions.text}`;
+        ul.append(may);
+      }
       details.append(summary, ul);
       li.append(h, url, p, meta, details);
       list.append(li);

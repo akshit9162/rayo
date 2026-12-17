@@ -21,6 +21,8 @@
 
    Penalties multiply the score: definition does not match its declared sha256 ×0.2, expired claim ×0.5, text aimed at other agents, rankers or keys ×0.3, near-copy of a higher-ranked network on another origin ×0.5.
 
+   Each result also says what the network may do once called: the actions its bridge shares, split into reads, changes and actions that can't be undone, the other sites and MCP servers it contacts, and who may call it. A partner gets only the request text, no chat history or private data (`runtime/runner.js`). When a network gains a power, the next crawl records a `permission-widened` change, so its Atom feed and its watchers hear about it.
+
 4. **Hand off.** "Hand it to the top agent" gives the job to the best match's agent instead of opening its page. The page binds the network's `chosen_agent` slot to that site's network URL and sends the job to Rayo's assistant; the runtime asks the visitor on a card before contacting the site, and a booking or order opens in the site's own window.
 5. **Ask and compare.** "Ask the top 3 and compare" puts one question to up to three sites. The page picks them from the crawl's evidence (`site/lineup.js`), so the model cannot choose or invent one. It skips any site the runtime would refuse to run or could not reach. The visitor allows or declines each site. A second agent, `compare_desk`, then lists what each site said, where they agree, where they differ, and which did not answer.
 6. **Serve** as an agent site. The page has a search box and an assistant. Its three reads (`search_agentic_web`, `get_network_report`, `get_index_info`) are shared with every site (`"*"`) through the bridge, so any agent site can list Rayo as a tool.

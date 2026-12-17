@@ -18,7 +18,7 @@ The page copy sends `Access-Control-Allow-Origin: *`, so a browser or another ag
 |---|---|
 | `index.json` | One row per network: what it says it does, the checks it passed and failed, its signals and score. This is what search reads. |
 | `crawl.json` | Everything the crawler saw per site: manifest fields, peer policy, the actions its bridge shares, problems found, and the links between sites (`edges`). Also the sites it could not read (`misses`). |
-| `changes.json` | Events between crawls, one per network: `added`, `dropped`, `moved`, `check-failed` or `check-fixed`. |
+| `changes.json` | Events between crawls, one per network: `added`, `dropped`, `moved`, `check-failed`, `check-fixed` or `permission-widened` (a new action that changes things or can't be undone, a new partner or MCP server, or changing actions newly open to any site). |
 | `probes.json` | Probe results by definition digest: the model, the judge, each test's pass or fail and the reply. A network keeps its result until its definition changes. |
 | `history.json` | Each network's result per crawl day, `1` when it passed every required check, for the last 60 days. The `record` signal and field come from it. |
 | `runtime-fixes.json` | Fixes made to the upstream runtime since sites started copying it, each with lines that only the fixed file has. |
@@ -41,6 +41,7 @@ Each row in `networks`:
 | `digest` | sha256 of the network definition |
 | `checks` | A list of `{id, pass, detail}`. `pass` is `true`, `false`, or `null` when the check does not apply. |
 | `signals` | Each ranking signal from 0 to 1, or `null` when not measured |
+| `permissions` | What the network may do once called: `reads`, `writes` and `irreversible` (action names its bridge shares), `partners` (other origins it links to), `mcp` (MCP server hosts), `callers` (`any site`, `named sites` or `none`), and `text`, one line for a person |
 | `record` | The last 30 crawl days: `days`, `passed`, `since`, `passingSince` or `failingSince`, `regressions` (pass then fail), `lastFail`, and `text`, one line for a person |
 | `penalty`, `score` | The penalty multiplier and the final score |
 | `inbound` | Sites that link to this network |
