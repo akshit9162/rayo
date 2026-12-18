@@ -1306,6 +1306,81 @@
     "https://kettlewick-cafe.github.io/"
    ],
    "issue": "https://github.com/kettlewick-cafe/kettlewick-cafe.github.io/issues/1"
+  },
+  {
+   "to": "pr#261",
+   "date": "2026-12-18",
+   "sites": [
+    "https://mendwell-agentic.vercel.app/",
+    "https://voltparts-agentic.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/261#issuecomment-7836657590"
+  },
+  {
+   "to": "pr#271",
+   "date": "2026-12-18",
+   "sites": [
+    "https://siwa-efcs-passport.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/271#issuecomment-7836665548"
+  },
+  {
+   "to": "anayamanik34-art/access-day",
+   "date": "2026-12-18",
+   "sites": [
+    "https://anayamanik34-art.github.io/access-day/venues/kettlewick-cafe/"
+   ],
+   "issue": "https://github.com/anayamanik34-art/access-day/issues/8"
+  },
+  {
+   "to": "pr#263",
+   "date": "2026-12-18",
+   "sites": [
+    "https://blindmesh-helio.kaosbey21.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/263#issuecomment-7836680946"
+  },
+  {
+   "to": "rishabhcli/open-agentic-web-entry",
+   "date": "2026-12-18",
+   "sites": [
+    "https://open-agentic-web-entry.netlify.app/",
+    "https://open-agentic-web-entry.netlify.app/sites/holidays/"
+   ],
+   "issue": "https://github.com/rishabhcli/open-agentic-web-entry/issues/1"
+  },
+  {
+   "to": "Adeolu5678/legalease-agentic",
+   "date": "2026-12-18",
+   "sites": [
+    "https://legalease-agentic.vercel.app/"
+   ],
+   "issue": "https://github.com/Adeolu5678/legalease-agentic/issues/1"
+  },
+  {
+   "to": "rudimentall1/gatekeeper",
+   "date": "2026-12-18",
+   "sites": [
+    "https://rudimentall1.github.io/gatekeeper/"
+   ],
+   "issue": "https://github.com/rudimentall1/gatekeeper/issues/1"
+  },
+  {
+   "to": "vipulgote1999/rera-saathi",
+   "date": "2026-12-18",
+   "sites": [
+    "https://vipulgote1999.github.io/rera-saathi/templates/"
+   ],
+   "issue": "https://github.com/vipulgote1999/rera-saathi/issues/1"
+  },
+  {
+   "to": "pr#240",
+   "date": "2026-12-18",
+   "sites": [
+    "https://harbor.tororank.com/",
+    "https://shoparound.tororank.com/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/240#issuecomment-7836720044"
   }
  ]
 }
