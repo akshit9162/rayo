@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-17T09:57:28.983Z",
+ "updated": "2026-12-18T09:42:31.372Z",
  "events": [
+  {
+   "date": "2026-12-18",
+   "origin": "https://aaaa255.github.io",
+   "kind": "added",
+   "network": "https://aaaa255.github.io/memory-court/memory_court",
+   "detail": "memory_court, ranked 105 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://agenttrust-livid.vercel.app",
+   "kind": "added",
+   "network": "https://agenttrust-livid.vercel.app/agenttrust",
+   "detail": "agenttrust, ranked 228 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://ahawissenschaft.github.io",
+   "kind": "added",
+   "network": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "detail": "veriforge_audit, ranked 229 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://blindmesh-aurora.kaosbey21.workers.dev",
+   "kind": "added",
+   "network": "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers",
+   "detail": "aurora_careers, ranked 136 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://blindmesh-helio.kaosbey21.workers.dev",
+   "kind": "added",
+   "network": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
+   "detail": "helio_careers, ranked 393 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://blindmesh-hub.kaosbey21.workers.dev",
+   "kind": "added",
+   "network": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub",
+   "detail": "blindmesh_hub, ranked 254 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://blindmesh-mirage.kaosbey21.workers.dev",
+   "kind": "added",
+   "network": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
+   "detail": "mirage_careers, ranked 137 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://heliodesk-wujwo.netlify.app",
+   "kind": "added",
+   "network": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
+   "detail": "heliodesk_solar, ranked 255 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://jm-03.github.io",
+   "kind": "permission-widened",
+   "network": "https://jm-03.github.io/mandate-desk/mandate_desk",
+   "detail": "new actions that change things: website_arbiter_decide, website_create_mandate, website_kill_switch; its changing actions are now open to any site"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://lee2017-bit.github.io",
+   "kind": "permission-widened",
+   "network": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "detail": "now contacts agenttrust-livid.vercel.app, ahawissenschaft.github.io, aidless.github.io, blindmesh-aurora.kaosbey21.workers.dev, blindmesh-helio.kaosbey21.workers.dev, blindmesh-hub.kaosbey21.workers.dev, blindmesh-mirage.kaosbey21.workers.dev, cms-rate-oracle-oaw.pages.dev, heliodesk-wujwo.netlify.app, medbill-shield-oaw.pages.dev, mendwell-agentic.vercel.app, mnbvcxzz1375.github.io, owed-bank-one.pages.dev, owed-bank-two.pages.dev, owed-desk.pages.dev, promptbiblejp.github.io, tariffledger-wujwo.netlify.app, voltparts-agentic.vercel.app, w3gent.vercel.app"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://legalease-agentic.nuelbuilds.dev",
+   "kind": "added",
+   "network": "https://legalease-agentic.nuelbuilds.dev/peers/compliance_verifier",
+   "detail": "compliance_verifier, ranked 370 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://legalease-agentic.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://legalease-agentic.vercel.app/legalease_node",
+   "detail": "now contacts legalease-agentic.nuelbuilds.dev"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://mendwell-agentic.vercel.app",
+   "kind": "added",
+   "network": "https://mendwell-agentic.vercel.app/repair_service",
+   "detail": "repair_service, ranked 87 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://mohamed-oda245.github.io",
+   "kind": "check-fixed",
+   "network": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://promptbiblejp.github.io",
+   "kind": "added",
+   "network": "https://promptbiblejp.github.io/hitokoto/hitokoto",
+   "detail": "hitokoto, ranked 233 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://siwa-efcs-passport.pages.dev",
+   "kind": "added",
+   "network": "https://siwa-efcs-passport.pages.dev/siwa_ai",
+   "detail": "siwa_ai, ranked 325 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://tariffledger-wujwo.netlify.app",
+   "kind": "added",
+   "network": "https://tariffledger-wujwo.netlify.app/tariff_ledger",
+   "detail": "tariff_ledger, ranked 250 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://voltparts-agentic.vercel.app",
+   "kind": "added",
+   "network": "https://voltparts-agentic.vercel.app/parts_supply",
+   "detail": "parts_supply, ranked 93 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://w3gent.vercel.app",
+   "kind": "added",
+   "network": "https://w3gent.vercel.app/w3gent",
+   "detail": "w3gent, ranked 9 of 447"
+  },
+  {
+   "date": "2026-12-18",
+   "origin": "https://worldwideagenticweb.org",
+   "kind": "added",
+   "network": "https://worldwideagenticweb.org/worldwide_agentic_web_widget",
+   "detail": "worldwide_agentic_web_widget, ranked 235 of 447"
+  },
   {
    "date": "2026-12-17",
    "origin": "https://cms-rate-oracle-oaw.pages.dev",

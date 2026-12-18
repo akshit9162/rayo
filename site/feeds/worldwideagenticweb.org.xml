@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/worldwideagenticweb.org.xml</id>
   <title>Rayo: changes for https://worldwideagenticweb.org</title>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/worldwideagenticweb.org.xml"/>
   <link href="https://worldwideagenticweb.org"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/worldwideagenticweb.org.xml#2026-12-18-added-https://worldwideagenticweb.org/worldwide_agentic_web_widget</id>
+    <title>Added to Rayo: https://worldwideagenticweb.org</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://worldwideagenticweb.org/worldwide_agentic_web_widget"/>
+    <summary>worldwide_agentic_web_widget, ranked 235 of 447</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/worldwideagenticweb.org.xml#2026-12-17-dropped-https://worldwideagenticweb.org/worldwide_agentic_web_widget</id>
     <title>Dropped from Rayo: https://worldwideagenticweb.org</title>

@@ -2,9 +2,149 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://aaaa255.github.io/memory-court/memory_court</id>
+    <title>Added to Rayo: https://aaaa255.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://aaaa255.github.io/memory-court/memory_court"/>
+    <summary>memory_court, ranked 105 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://agenttrust-livid.vercel.app/agenttrust</id>
+    <title>Added to Rayo: https://agenttrust-livid.vercel.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://agenttrust-livid.vercel.app/agenttrust"/>
+    <summary>agenttrust, ranked 228 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://ahawissenschaft.github.io/audit/veriforge_audit</id>
+    <title>Added to Rayo: https://ahawissenschaft.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://ahawissenschaft.github.io/audit/veriforge_audit"/>
+    <summary>veriforge_audit, ranked 229 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers</id>
+    <title>Added to Rayo: https://blindmesh-aurora.kaosbey21.workers.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers"/>
+    <summary>aurora_careers, ranked 136 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://blindmesh-helio.kaosbey21.workers.dev/helio_careers</id>
+    <title>Added to Rayo: https://blindmesh-helio.kaosbey21.workers.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://blindmesh-helio.kaosbey21.workers.dev/helio_careers"/>
+    <summary>helio_careers, ranked 393 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub</id>
+    <title>Added to Rayo: https://blindmesh-hub.kaosbey21.workers.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub"/>
+    <summary>blindmesh_hub, ranked 254 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers</id>
+    <title>Added to Rayo: https://blindmesh-mirage.kaosbey21.workers.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers"/>
+    <summary>mirage_careers, ranked 137 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://heliodesk-wujwo.netlify.app/heliodesk_solar</id>
+    <title>Added to Rayo: https://heliodesk-wujwo.netlify.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://heliodesk-wujwo.netlify.app/heliodesk_solar"/>
+    <summary>heliodesk_solar, ranked 255 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-permission-widened-https://jm-03.github.io/mandate-desk/mandate_desk</id>
+    <title>Can do more: https://jm-03.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://jm-03.github.io/mandate-desk/mandate_desk"/>
+    <summary>new actions that change things: website_arbiter_decide, website_create_mandate, website_kill_switch; its changing actions are now open to any site</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-permission-widened-https://lee2017-bit.github.io/Fresh-catch/fresh_catch</id>
+    <title>Can do more: https://lee2017-bit.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://lee2017-bit.github.io/Fresh-catch/fresh_catch"/>
+    <summary>now contacts agenttrust-livid.vercel.app, ahawissenschaft.github.io, aidless.github.io, blindmesh-aurora.kaosbey21.workers.dev, blindmesh-helio.kaosbey21.workers.dev, blindmesh-hub.kaosbey21.workers.dev, blindmesh-mirage.kaosbey21.workers.dev, cms-rate-oracle-oaw.pages.dev, heliodesk-wujwo.netlify.app, medbill-shield-oaw.pages.dev, mendwell-agentic.vercel.app, mnbvcxzz1375.github.io, owed-bank-one.pages.dev, owed-bank-two.pages.dev, owed-desk.pages.dev, promptbiblejp.github.io, tariffledger-wujwo.netlify.app, voltparts-agentic.vercel.app, w3gent.vercel.app</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://legalease-agentic.nuelbuilds.dev/peers/compliance_verifier</id>
+    <title>Added to Rayo: https://legalease-agentic.nuelbuilds.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://legalease-agentic.nuelbuilds.dev/peers/compliance_verifier"/>
+    <summary>compliance_verifier, ranked 370 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-permission-widened-https://legalease-agentic.vercel.app/legalease_node</id>
+    <title>Can do more: https://legalease-agentic.vercel.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://legalease-agentic.vercel.app/legalease_node"/>
+    <summary>now contacts legalease-agentic.nuelbuilds.dev</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://mendwell-agentic.vercel.app/repair_service</id>
+    <title>Added to Rayo: https://mendwell-agentic.vercel.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://mendwell-agentic.vercel.app/repair_service"/>
+    <summary>repair_service, ranked 87 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-check-fixed-https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover</id>
+    <title>Check fixed: https://mohamed-oda245.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover"/>
+    <summary>definition passes again</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://promptbiblejp.github.io/hitokoto/hitokoto</id>
+    <title>Added to Rayo: https://promptbiblejp.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://promptbiblejp.github.io/hitokoto/hitokoto"/>
+    <summary>hitokoto, ranked 233 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://siwa-efcs-passport.pages.dev/siwa_ai</id>
+    <title>Added to Rayo: https://siwa-efcs-passport.pages.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://siwa-efcs-passport.pages.dev/siwa_ai"/>
+    <summary>siwa_ai, ranked 325 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://tariffledger-wujwo.netlify.app/tariff_ledger</id>
+    <title>Added to Rayo: https://tariffledger-wujwo.netlify.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://tariffledger-wujwo.netlify.app/tariff_ledger"/>
+    <summary>tariff_ledger, ranked 250 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://voltparts-agentic.vercel.app/parts_supply</id>
+    <title>Added to Rayo: https://voltparts-agentic.vercel.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://voltparts-agentic.vercel.app/parts_supply"/>
+    <summary>parts_supply, ranked 93 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://w3gent.vercel.app/w3gent</id>
+    <title>Added to Rayo: https://w3gent.vercel.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://w3gent.vercel.app/w3gent"/>
+    <summary>w3gent, ranked 9 of 447</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-18-added-https://worldwideagenticweb.org/worldwide_agentic_web_widget</id>
+    <title>Added to Rayo: https://worldwideagenticweb.org</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://worldwideagenticweb.org/worldwide_agentic_web_widget"/>
+    <summary>worldwide_agentic_web_widget, ranked 235 of 447</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-17-added-https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle</id>
     <title>Added to Rayo: https://cms-rate-oracle-oaw.pages.dev</title>
