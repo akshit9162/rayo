@@ -1381,6 +1381,65 @@
     "https://shoparound.tororank.com/"
    ],
    "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/240#issuecomment-7836720044"
+  },
+  {
+   "to": "ari-octopus/octopus-chaos-lab",
+   "date": "2026-12-19",
+   "sites": [
+    "https://ari-octopus.github.io/octopus-chaos-lab/"
+   ],
+   "issue": "https://github.com/ari-OCTOPUS/octopus-chaos-lab/issues/1"
+  },
+  {
+   "to": "shaikhabdul2015-max/agentmesh-web",
+   "date": "2026-12-19",
+   "sites": [
+    "https://agentmesh-web-lime.vercel.app/"
+   ],
+   "issue": "https://github.com/shaikhabdul2015-max/agentmesh-web/issues/1"
+  },
+  {
+   "to": "didrod205/doorframe",
+   "date": "2026-12-19",
+   "sites": [
+    "https://didrod205.github.io/doorframe/",
+    "https://didrod205.github.io/doorframe/peer/",
+    "https://cdn.jsdelivr.net/gh/didrod205/doorframe@peer-v1/peer/"
+   ],
+   "issue": "https://github.com/didrod205/doorframe/issues/1"
+  },
+  {
+   "to": "pr#280",
+   "date": "2026-12-19",
+   "sites": [
+    "https://scilab-12-368646961693.asia-southeast1.run.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/280#issuecomment-7864571462"
+  },
+  {
+   "to": "pr#276",
+   "date": "2026-12-19",
+   "sites": [
+    "https://kitale.shambalink.codewitheugene.top/",
+    "https://molo.shambalink.codewitheugene.top/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/276#issuecomment-7864576406"
+  },
+  {
+   "to": "ajfaysal/orbitpay-agent",
+   "date": "2026-12-19",
+   "sites": [
+    "https://ajfaysal.github.io/orbitpay-agent/"
+   ],
+   "issue": "https://github.com/ajfaysal/orbitpay-agent/issues/1"
+  },
+  {
+   "to": "pr#282",
+   "date": "2026-12-19",
+   "sites": [
+    "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/282#issuecomment-7864586216"
   }
  ]
 }
