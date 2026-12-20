@@ -1440,6 +1440,67 @@
     "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/"
    ],
    "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/282#issuecomment-7864586216"
+  },
+  {
+   "to": "pr#292",
+   "date": "2026-12-20",
+   "sites": [
+    "https://owc-apex-supply.vercel.app/",
+    "https://owc-ironclad-vault.vercel.app/",
+    "https://owc-velvet-broker.vercel.app/",
+    "https://open-web-colosseum.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/292#issuecomment-7884261725"
+  },
+  {
+   "to": "pr#288",
+   "date": "2026-12-20",
+   "sites": [
+    "https://fairrelay-arbiter.pages.dev/",
+    "https://fairrelay-clinic.pages.dev/",
+    "https://fairrelay-coop.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/288#issuecomment-7884266225"
+  },
+  {
+   "to": "pr#265",
+   "date": "2026-12-20",
+   "sites": [
+    "https://ahawissenschaft.github.io/audit/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/265#issuecomment-7884270841"
+  },
+  {
+   "to": "marrow-point-parcel/marrow-point-parcel.github.io",
+   "date": "2026-12-20",
+   "sites": [
+    "https://marrow-point-parcel.github.io/"
+   ],
+   "issue": "https://github.com/marrow-point-parcel/marrow-point-parcel.github.io/issues/1"
+  },
+  {
+   "to": "marrow-point-savings/marrow-point-savings.github.io",
+   "date": "2026-12-20",
+   "sites": [
+    "https://marrow-point-savings.github.io/"
+   ],
+   "issue": "https://github.com/marrow-point-savings/marrow-point-savings.github.io/issues/1"
+  },
+  {
+   "to": "pr#287",
+   "date": "2026-12-20",
+   "sites": [
+    "https://somali-opportunity-network.pages.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/287#issuecomment-7884284718"
+  },
+  {
+   "to": "keiruff/civicspan-opportunity-navigator",
+   "date": "2026-12-20",
+   "sites": [
+    "https://keiruff.github.io/civicspan-opportunity-navigator/"
+   ],
+   "issue": "https://github.com/keiruff/civicspan-opportunity-navigator/issues/1"
   }
  ]
 }
