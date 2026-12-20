@@ -2,9 +2,177 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-permission-widened-https://agent-porter-site.vercel.app/agent_porter</id>
+    <title>Can do more: https://agent-porter-site.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://agent-porter-site.vercel.app/agent_porter"/>
+    <summary>now contacts montbaga.github.io</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-check-failed-https://ahawissenschaft.github.io/audit/veriforge_audit</id>
+    <title>Check failing: https://ahawissenschaft.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://ahawissenschaft.github.io/audit/veriforge_audit"/>
+    <summary>definition: network definition unavailable (HTTP 404); using the record from 2026-12-19</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://ask-the-sender.github.io/ask_the_sender</id>
+    <title>Added to Rayo: https://ask-the-sender.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://ask-the-sender.github.io/ask_the_sender"/>
+    <summary>ask_the_sender, ranked 245 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://fairrelay-arbiter.pages.dev/fair_arbiter</id>
+    <title>Added to Rayo: https://fairrelay-arbiter.pages.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://fairrelay-arbiter.pages.dev/fair_arbiter"/>
+    <summary>fair_arbiter, ranked 344 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://fairrelay-clinic.pages.dev/mercy_clinic</id>
+    <title>Added to Rayo: https://fairrelay-clinic.pages.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://fairrelay-clinic.pages.dev/mercy_clinic"/>
+    <summary>mercy_clinic, ranked 345 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://fairrelay-coop.pages.dev/harbor_coop</id>
+    <title>Added to Rayo: https://fairrelay-coop.pages.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://fairrelay-coop.pages.dev/harbor_coop"/>
+    <summary>harbor_coop, ranked 346 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://fairrelay-hub.pages.dev/fairrelay_hub</id>
+    <title>Added to Rayo: https://fairrelay-hub.pages.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://fairrelay-hub.pages.dev/fairrelay_hub"/>
+    <summary>fairrelay_hub, ranked 268 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-permission-widened-https://lee2017-bit.github.io/Fresh-catch/fresh_catch</id>
+    <title>Can do more: https://lee2017-bit.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://lee2017-bit.github.io/Fresh-catch/fresh_catch"/>
+    <summary>now contacts ari-octopus.github.io, ask-the-sender.github.io, coastal-depot.pages.dev, fairrelay-arbiter.pages.dev, fairrelay-clinic.pages.dev, fairrelay-coop.pages.dev, fairrelay-hub.pages.dev, marrow-point-parcel.github.io, marrow-point-savings.github.io, mzigo-oracle.pages.dev, nijama.tnjobs.site, pay.tnjobs.site, rift-coop.pages.dev, sokorelay.pages.dev, somali-opportunity-network.pages.dev</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://localrig-studio.vercel.app/localrig_studio</id>
+    <title>Added to Rayo: https://localrig-studio.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://localrig-studio.vercel.app/localrig_studio"/>
+    <summary>localrig_studio, ranked 246 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://marrow-point-parcel.github.io/parcel_desk</id>
+    <title>Added to Rayo: https://marrow-point-parcel.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://marrow-point-parcel.github.io/parcel_desk"/>
+    <summary>parcel_desk, ranked 362 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://marrow-point-savings.github.io/savings_desk</id>
+    <title>Added to Rayo: https://marrow-point-savings.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://marrow-point-savings.github.io/savings_desk"/>
+    <summary>savings_desk, ranked 363 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://modelspec-atlas.vercel.app/modelspec_atlas</id>
+    <title>Added to Rayo: https://modelspec-atlas.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://modelspec-atlas.vercel.app/modelspec_atlas"/>
+    <summary>modelspec_atlas, ranked 202 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://nijama.tnjobs.site/nijama</id>
+    <title>Added to Rayo: https://nijama.tnjobs.site</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://nijama.tnjobs.site/nijama"/>
+    <summary>nijama, ranked 269 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://northstar-cloud-lake.vercel.app/northstar_privacy</id>
+    <title>Added to Rayo: https://northstar-cloud-lake.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://northstar-cloud-lake.vercel.app/northstar_privacy"/>
+    <summary>northstar_privacy, ranked 30 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://open-web-colosseum.vercel.app/colosseum_arena</id>
+    <title>Added to Rayo: https://open-web-colosseum.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://open-web-colosseum.vercel.app/colosseum_arena"/>
+    <summary>colosseum_arena, ranked 301 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://owc-apex-supply.vercel.app/apex_supply</id>
+    <title>Added to Rayo: https://owc-apex-supply.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://owc-apex-supply.vercel.app/apex_supply"/>
+    <summary>apex_supply, ranked 296 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://owc-ironclad-vault.vercel.app/ironclad_vault</id>
+    <title>Added to Rayo: https://owc-ironclad-vault.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://owc-ironclad-vault.vercel.app/ironclad_vault"/>
+    <summary>ironclad_vault, ranked 297 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://owc-velvet-broker.vercel.app/velvet_broker</id>
+    <title>Added to Rayo: https://owc-velvet-broker.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://owc-velvet-broker.vercel.app/velvet_broker"/>
+    <summary>velvet_broker, ranked 298 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://pay.tnjobs.site/tnjobs_pay</id>
+    <title>Added to Rayo: https://pay.tnjobs.site</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://pay.tnjobs.site/tnjobs_pay"/>
+    <summary>tnjobs_pay, ranked 263 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://releasesignal.ysangy.workers.dev/release_signal</id>
+    <title>Added to Rayo: https://releasesignal.ysangy.workers.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://releasesignal.ysangy.workers.dev/release_signal"/>
+    <summary>release_signal, ranked 272 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-permission-widened-https://rightsmesh-desk.vercel.app/rightsmesh_desk</id>
+    <title>Can do more: https://rightsmesh-desk.vercel.app</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://rightsmesh-desk.vercel.app/rightsmesh_desk"/>
+    <summary>now contacts northstar-cloud-lake.vercel.app</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-added-https://somali-opportunity-network.pages.dev/somali_opportunity_network</id>
+    <title>Added to Rayo: https://somali-opportunity-network.pages.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://somali-opportunity-network.pages.dev/somali_opportunity_network"/>
+    <summary>somali_opportunity_network, ranked 376 of 487</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-dropped-https://webinstudio-plugins.github.io/recalldesk/recall_desk</id>
+    <title>Dropped from Rayo: https://webinstudio-plugins.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://webinstudio-plugins.github.io/recalldesk/recall_desk"/>
+    <summary>the crawl could not read https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json: HTTP 404</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-dropped-https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub</id>
+    <title>Dropped from Rayo: https://webinstudio-plugins.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub"/>
+    <summary>the crawl could not read https://webinstudio-plugins.github.io/webin-agentic-web-hub/agent-manifest.json: HTTP 404</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-19-added-https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab</id>
     <title>Added to Rayo: https://ari-octopus.github.io</title>

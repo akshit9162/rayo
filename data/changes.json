@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-19T09:19:15.875Z",
+ "updated": "2026-12-20T09:28:51.338Z",
  "events": [
+  {
+   "date": "2026-12-20",
+   "origin": "https://agent-porter-site.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://agent-porter-site.vercel.app/agent_porter",
+   "detail": "now contacts montbaga.github.io"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://ahawissenschaft.github.io",
+   "kind": "check-failed",
+   "network": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "detail": "definition: network definition unavailable (HTTP 404); using the record from 2026-12-19"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://ask-the-sender.github.io",
+   "kind": "added",
+   "network": "https://ask-the-sender.github.io/ask_the_sender",
+   "detail": "ask_the_sender, ranked 245 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://fairrelay-arbiter.pages.dev",
+   "kind": "added",
+   "network": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
+   "detail": "fair_arbiter, ranked 344 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://fairrelay-clinic.pages.dev",
+   "kind": "added",
+   "network": "https://fairrelay-clinic.pages.dev/mercy_clinic",
+   "detail": "mercy_clinic, ranked 345 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://fairrelay-coop.pages.dev",
+   "kind": "added",
+   "network": "https://fairrelay-coop.pages.dev/harbor_coop",
+   "detail": "harbor_coop, ranked 346 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://fairrelay-hub.pages.dev",
+   "kind": "added",
+   "network": "https://fairrelay-hub.pages.dev/fairrelay_hub",
+   "detail": "fairrelay_hub, ranked 268 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://lee2017-bit.github.io",
+   "kind": "permission-widened",
+   "network": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "detail": "now contacts ari-octopus.github.io, ask-the-sender.github.io, coastal-depot.pages.dev, fairrelay-arbiter.pages.dev, fairrelay-clinic.pages.dev, fairrelay-coop.pages.dev, fairrelay-hub.pages.dev, marrow-point-parcel.github.io, marrow-point-savings.github.io, mzigo-oracle.pages.dev, nijama.tnjobs.site, pay.tnjobs.site, rift-coop.pages.dev, sokorelay.pages.dev, somali-opportunity-network.pages.dev"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://localrig-studio.vercel.app",
+   "kind": "added",
+   "network": "https://localrig-studio.vercel.app/localrig_studio",
+   "detail": "localrig_studio, ranked 246 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://marrow-point-parcel.github.io",
+   "kind": "added",
+   "network": "https://marrow-point-parcel.github.io/parcel_desk",
+   "detail": "parcel_desk, ranked 362 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://marrow-point-savings.github.io",
+   "kind": "added",
+   "network": "https://marrow-point-savings.github.io/savings_desk",
+   "detail": "savings_desk, ranked 363 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://modelspec-atlas.vercel.app",
+   "kind": "added",
+   "network": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+   "detail": "modelspec_atlas, ranked 202 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://nijama.tnjobs.site",
+   "kind": "added",
+   "network": "https://nijama.tnjobs.site/nijama",
+   "detail": "nijama, ranked 269 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://northstar-cloud-lake.vercel.app",
+   "kind": "added",
+   "network": "https://northstar-cloud-lake.vercel.app/northstar_privacy",
+   "detail": "northstar_privacy, ranked 30 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://open-web-colosseum.vercel.app",
+   "kind": "added",
+   "network": "https://open-web-colosseum.vercel.app/colosseum_arena",
+   "detail": "colosseum_arena, ranked 301 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://owc-apex-supply.vercel.app",
+   "kind": "added",
+   "network": "https://owc-apex-supply.vercel.app/apex_supply",
+   "detail": "apex_supply, ranked 296 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://owc-ironclad-vault.vercel.app",
+   "kind": "added",
+   "network": "https://owc-ironclad-vault.vercel.app/ironclad_vault",
+   "detail": "ironclad_vault, ranked 297 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://owc-velvet-broker.vercel.app",
+   "kind": "added",
+   "network": "https://owc-velvet-broker.vercel.app/velvet_broker",
+   "detail": "velvet_broker, ranked 298 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://pay.tnjobs.site",
+   "kind": "added",
+   "network": "https://pay.tnjobs.site/tnjobs_pay",
+   "detail": "tnjobs_pay, ranked 263 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://releasesignal.ysangy.workers.dev",
+   "kind": "added",
+   "network": "https://releasesignal.ysangy.workers.dev/release_signal",
+   "detail": "release_signal, ranked 272 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://rightsmesh-desk.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "detail": "now contacts northstar-cloud-lake.vercel.app"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://somali-opportunity-network.pages.dev",
+   "kind": "added",
+   "network": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+   "detail": "somali_opportunity_network, ranked 376 of 487"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://webinstudio-plugins.github.io",
+   "kind": "dropped",
+   "network": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
+   "detail": "the crawl could not read https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-20",
+   "origin": "https://webinstudio-plugins.github.io",
+   "kind": "dropped",
+   "network": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+   "detail": "the crawl could not read https://webinstudio-plugins.github.io/webin-agentic-web-hub/agent-manifest.json: HTTP 404"
+  },
   {
    "date": "2026-12-19",
    "origin": "https://ari-octopus.github.io",

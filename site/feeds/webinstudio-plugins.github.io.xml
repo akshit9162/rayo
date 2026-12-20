@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/webinstudio-plugins.github.io.xml</id>
   <title>Rayo: changes for https://webinstudio-plugins.github.io</title>
-  <updated>2026-12-13T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/webinstudio-plugins.github.io.xml"/>
   <link href="https://webinstudio-plugins.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/webinstudio-plugins.github.io.xml#2026-12-20-dropped-https://webinstudio-plugins.github.io/recalldesk/recall_desk</id>
+    <title>Dropped from Rayo: https://webinstudio-plugins.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://webinstudio-plugins.github.io/recalldesk/recall_desk"/>
+    <summary>the crawl could not read https://webinstudio-plugins.github.io/recalldesk/agent-manifest.json: HTTP 404</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/webinstudio-plugins.github.io.xml#2026-12-20-dropped-https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub</id>
+    <title>Dropped from Rayo: https://webinstudio-plugins.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub"/>
+    <summary>the crawl could not read https://webinstudio-plugins.github.io/webin-agentic-web-hub/agent-manifest.json: HTTP 404</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/webinstudio-plugins.github.io.xml#2026-12-13-added-https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub</id>
     <title>Added to Rayo: https://webinstudio-plugins.github.io</title>
