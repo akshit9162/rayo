@@ -2,9 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-21-added-https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge</id>
+    <title>Added to Rayo: https://dividendforensics.github.io</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge"/>
+    <summary>tripmesh_concierge, ranked 450 of 516</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-21-added-https://localstay.mentarich.com/local_stay</id>
+    <title>Added to Rayo: https://localstay.mentarich.com</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://localstay.mentarich.com/local_stay"/>
+    <summary>local_stay, ranked 365 of 516</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-21-added-https://localtours.mentarich.com/local_tours</id>
+    <title>Added to Rayo: https://localtours.mentarich.com</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://localtours.mentarich.com/local_tours"/>
+    <summary>local_tours, ranked 366 of 516</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-21-added-https://visadesk.mentarich.com/visa_desk</id>
+    <title>Added to Rayo: https://visadesk.mentarich.com</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://visadesk.mentarich.com/visa_desk"/>
+    <summary>visa_desk, ranked 368 of 516</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-21-added-https://wayweave.mentarich.com/wayweave_coordinator</id>
+    <title>Added to Rayo: https://wayweave.mentarich.com</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://wayweave.mentarich.com/wayweave_coordinator"/>
+    <summary>wayweave_coordinator, ranked 422 of 516</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-20-permission-widened-https://agent-porter-site.vercel.app/agent_porter</id>
     <title>Can do more: https://agent-porter-site.vercel.app</title>
