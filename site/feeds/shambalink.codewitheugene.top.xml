@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/shambalink.codewitheugene.top.xml</id>
   <title>Rayo: changes for https://shambalink.codewitheugene.top</title>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/shambalink.codewitheugene.top.xml"/>
   <link href="https://shambalink.codewitheugene.top"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/shambalink.codewitheugene.top.xml#2026-12-22-permission-widened-https://shambalink.codewitheugene.top/shambalink</id>
+    <title>Can do more: https://shambalink.codewitheugene.top</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link href="https://shambalink.codewitheugene.top/shambalink"/>
+    <summary>now contacts mzigo-oracle.pages.dev</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/shambalink.codewitheugene.top.xml#2026-12-19-added-https://shambalink.codewitheugene.top/shambalink</id>
     <title>Added to Rayo: https://shambalink.codewitheugene.top</title>

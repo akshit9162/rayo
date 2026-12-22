@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-21T10:42:38.639Z",
+ "updated": "2026-12-22T10:21:09.464Z",
  "events": [
+  {
+   "date": "2026-12-22",
+   "origin": "https://design-drill-one.vercel.app",
+   "kind": "added",
+   "network": "https://design-drill-one.vercel.app/design_drill",
+   "detail": "design_drill, ranked 403 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://finsecretary-commons.pages.dev",
+   "kind": "added",
+   "network": "https://finsecretary-commons.pages.dev/commons_quotes",
+   "detail": "commons_quotes, ranked 445 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://finsecretary-cornerstone.pages.dev",
+   "kind": "added",
+   "network": "https://finsecretary-cornerstone.pages.dev/cornerstone_prices",
+   "detail": "cornerstone_prices, ranked 446 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://finsecretary-harbourquill.pages.dev",
+   "kind": "added",
+   "network": "https://finsecretary-harbourquill.pages.dev/harbourquill_quotes",
+   "detail": "harbourquill_quotes, ranked 447 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://finsecretary-maplebasket.pages.dev",
+   "kind": "added",
+   "network": "https://finsecretary-maplebasket.pages.dev/maplebasket_prices",
+   "detail": "maplebasket_prices, ranked 539 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://finsecretary-northlight.pages.dev",
+   "kind": "added",
+   "network": "https://finsecretary-northlight.pages.dev/northlight_quotes",
+   "detail": "northlight_quotes, ranked 540 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://finsecretary.pages.dev",
+   "kind": "added",
+   "network": "https://finsecretary.pages.dev/finsecretary",
+   "detail": "finsecretary, ranked 314 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://leesm9840.github.io",
+   "kind": "added",
+   "network": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
+   "detail": "flight_rights_desk, ranked 109 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://news.packetwraith.site",
+   "kind": "added",
+   "network": "https://news.packetwraith.site/altera_news",
+   "detail": "altera_news, ranked 169 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://shambalink.codewitheugene.top",
+   "kind": "permission-widened",
+   "network": "https://shambalink.codewitheugene.top/shambalink",
+   "detail": "now contacts mzigo-oracle.pages.dev"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://sketch-desk.vercel.app",
+   "kind": "added",
+   "network": "https://sketch-desk.vercel.app/sketch_desk",
+   "detail": "sketch_desk, ranked 225 of 548"
+  },
+  {
+   "date": "2026-12-22",
+   "origin": "https://startupbros.github.io",
+   "kind": "added",
+   "network": "https://startupbros.github.io/agentic-web-caller-check/story_desk",
+   "detail": "story_desk, ranked 410 of 548"
+  },
   {
    "date": "2026-12-21",
    "origin": "https://dividendforensics.github.io",

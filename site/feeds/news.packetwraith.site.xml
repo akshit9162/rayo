@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml</id>
+  <title>Rayo: changes for https://news.packetwraith.site</title>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml"/>
+  <link href="https://news.packetwraith.site"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml#2026-12-22-added-https://news.packetwraith.site/altera_news</id>
+    <title>Added to Rayo: https://news.packetwraith.site</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link href="https://news.packetwraith.site/altera_news"/>
+    <summary>altera_news, ranked 169 of 548</summary>
+  </entry>
+</feed>
