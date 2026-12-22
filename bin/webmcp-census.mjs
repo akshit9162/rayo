@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // WebMCP census. Two steps, both run locally (needs `gh` and a Playwright Chromium):
-//   node bin/webmcp-census.mjs discover [--max N]   GitHub code search -> data/webmcp-seeds.json
+//   node bin/webmcp-census.mjs discover [--max N] [--merge] [--query Q]   GitHub code search -> data/webmcp-seeds.json
 //   node bin/webmcp-census.mjs scan [--limit N] [--url U]   load each seed, record its tools -> data/webmcp.json
 // One page load per site, with a 25 s budget. Tools registered only after a click or on another
 // route are not seen; the report says so.
@@ -20,6 +20,7 @@ const log = (m) => process.stderr.write(`${m}\n`);
 const QUERIES = [
   '"toolManager.registerTool"',
   '"modelContext.registerTool"',
+  '"document.modelContext.registerTool"',
   '"modelContext.provideContext"',
   '"tooldescription=" toolname',
 ];
@@ -29,8 +30,13 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function discover() {
   const max = Number(opt("--max", 1000));
+  // --merge: keep data/webmcp-seeds.json and look up only repos it doesn't have yet.
+  const merge = args.includes("--merge");
+  const old = merge ? readJson("webmcp-seeds.json", { seeds: [], repoList: [] }) : { seeds: [], repoList: [] };
+  const known = new Set(old.repoList ?? old.seeds.map((s) => s.repo));
+  const only = opt("--query");
   const repos = new Map();
-  for (const q of QUERIES) {
+  for (const q of only ? [only] : QUERIES) {
     for (let page = 1; page <= 10; page++) {
       let res;
       try { res = gh(["search/code", "-f", `q=${q}`, "-f", "per_page=100", "-f", `page=${page}`]); }
@@ -45,8 +51,9 @@ async function discover() {
       await sleep(7_000); // code search allows 10 requests a minute
     }
   }
-  const seeds = [];
+  const seeds = [...old.seeds];
   for (const r of repos.values()) {
+    if (known.has(r.repo)) continue;
     let meta;
     try { meta = gh([`repos/${r.repo}`]); } catch { continue; }
     if (meta.fork || meta.archived) continue;
@@ -62,8 +69,9 @@ async function discover() {
   const extra = opt("--extra");
   if (extra) for (const url of readFileSync(extra, "utf8").split("\n").map((l) => l.trim()).filter((l) => /^https?:\/\//.test(l))) seeds.push({ url, repo: null, stars: null, queries: ["list"] });
   const unique = [...new Map(seeds.map((s) => [s.url.replace(/\/+$/, ""), s])).values()];
-  writeJson("webmcp-seeds.json", { at: new Date().toISOString(), queries: QUERIES, repos: repos.size, seeds: unique });
-  log(`${repos.size} repos, ${unique.length} live URLs -> data/webmcp-seeds.json`);
+  const repoList = [...new Set([...known, ...repos.keys()])];
+  writeJson("webmcp-seeds.json", { at: new Date().toISOString(), queries: QUERIES, repos: repoList.length, repoList, seeds: unique });
+  log(`${repoList.length} repos, ${unique.length} live URLs -> data/webmcp-seeds.json`);
 }
 
 function chromium() {

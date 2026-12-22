@@ -18,19 +18,20 @@ The data files stay local, since they name sites beside the checks they fail.
 
 ## First run, 2026-12-22
 
-1,126 repos matched; 519 had a live URL; 508 loaded; 123 registered at least one tool. 1,459 tools in all, median 5 per site. One site registers 394, so the figures below count sites, not tools, where that matters.
+More than 1,100 repos matched; with the awesome-webmcp sites, 728 URLs were live; 717 loaded; 303 registered at least one tool. 2,892 tools in all, median 5 per site. One site registers 394, so the figures count sites unless they say tools.
 
-| Finding | Sites (of 123) | Related |
+| Finding | Sites (of 303) | Related |
 | --- | --- | --- |
-| Register only through `navigator.modelContext`, none through the spec's `window.toolManager` | 96 | API rename |
-| Use `window.toolManager` | 10 | |
-| Of those, tools with no `outputSchema`, which the IDL marks required | 21 of 115 tools | spec IDL |
-| Set any annotation | 77 | #53 |
-| Set `untrustedContentHint: true` | 20 | #390 |
-| Set `consequentialHint: true` | 3 | #53 |
-| Have a tool named like an action with no `consequentialHint` | 31 | #53 |
-| Use MCP annotation names WebMCP does not define (`destructiveHint`, `idempotentHint`, `openWorldHint`) | 10 | #53 |
-| Register one tool name twice (imperative plus declarative, or `registerTool` plus `provideContext`) | 8 | `registerTool` rejects a duplicate name |
-| Any `outputSchema` at all | 11 | |
+| Call `document.modelContext` | 254 | #416 moved `registerTool` to `window.toolManager` |
+| Call `navigator.modelContext` | 46 | |
+| Call `window.toolManager` | 8 | |
+| Call only `document.modelContext` or `navigator.modelContext` | 273 | |
+| Expose one name through both `registerTool` and a `toolname` form | 4 | `registerTool` rejects a duplicate name |
+| Set any annotation | 238 | #53 |
+| Use the `untrustedContentHint` key | 123 | #390 |
+| Set `consequentialHint: true` | 13 | #53 |
+| Use MCP's `destructiveHint`, `idempotentHint` or `openWorldHint` | 22 | #53 |
+| Have a tool named like an action with no `consequentialHint: true` | 93 | #53 |
+| Declare an `outputSchema` on any tool | 17 | |
 
-Tool by tool: 0 invalid names, 0 empty or whitespace-only descriptions (#372), 0 tools with invisible characters in their text (#360), 5 with no input schema, 353 with at least one undescribed parameter. 253 of 2,055 string parameters set `maxLength` (#359). Seven tools set `destructiveHint: true` without `consequentialHint`, so an agent reading only WebMCP's annotations gets no warning for them.
+Tool by tool: 2,747 of 2,892 tools use the flat shape rather than `naturalLanguageProperties`; 21 of the 114 that use it have no `outputSchema`, which the IDL marks required. 0 invalid names, 0 empty or whitespace-only descriptions (#372), 0 tools with invisible characters (#360). 680 of 4,279 string parameters set `maxLength` (#359). 17 tools set `destructiveHint: true` without `consequentialHint`.

@@ -28,6 +28,31 @@ test("webmcp: the recorder captures the spec shape and the older navigator.model
   assert.equal(tools[0].annotations.consequentialHint, true);
 });
 
+test("webmcp: the recorder captures document.modelContext.registerTool", () => {
+  class Navigator {}
+  class Document {}
+  const navigator = new Navigator();
+  const document = new Document();
+  const window = { navigator, document };
+  const ctx = vm.createContext({ window, navigator, document, Navigator, Document, EventTarget, AbortSignal, Object, Array, Promise });
+  vm.runInContext(RECORDER, ctx);
+  vm.runInContext(`document.modelContext.registerTool({ name: "quote", description: "q", execute() {} })`, ctx);
+  const calls = JSON.parse(JSON.stringify(window.__webmcpCensus.calls));
+  assert.deepEqual(calls.map((c) => c.api), ["document.modelContext.registerTool"]);
+  assert.equal(normalize(calls)[0].name, "quote");
+});
+
+test("webmcp: tool fields defined as class getters are recorded", () => {
+  const p = page();
+  vm.runInContext(`
+    class T { get name() { return "find_asset"; } get description() { return "Find"; } execute() {} }
+    navigator.modelContext.registerTool(new T());
+  `, p.ctx);
+  const [t] = normalize(p.log());
+  assert.equal(t.name, "find_asset");
+  assert.equal(t.description, "Find");
+});
+
 test("webmcp: a polyfill that installs its own navigator.modelContext is wrapped, and still runs", () => {
   const p = page();
   vm.runInContext(`

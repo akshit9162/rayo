@@ -10,6 +10,7 @@ export const RECORDER = String.raw`(() => {
   if (window.__webmcpCensus) return;
   const log = { calls: [] };
   Object.defineProperty(window, "__webmcpCensus", { value: log });
+  const FIELDS = ["name", "title", "description", "inputSchema", "outputSchema", "annotations", "naturalLanguageProperties", "exposedTo", "tools"];
   const copy = (v, depth = 0) => {
     if (typeof v === "function") return "[function]";
     if (v === null || typeof v !== "object") return v;
@@ -17,7 +18,10 @@ export const RECORDER = String.raw`(() => {
     if (Array.isArray(v)) return v.slice(0, 200).map((x) => copy(x, depth + 1));
     if (typeof AbortSignal !== "undefined" && v instanceof AbortSignal) return "[AbortSignal]";
     const out = {};
-    for (const k of Object.keys(v).slice(0, 200)) out[k] = copy(v[k], depth + 1);
+    // Tool fields can be getters on a class prototype, which Object.keys does not list.
+    const keys = new Set(Object.keys(v).slice(0, 200));
+    for (const k of FIELDS) if (k in v) keys.add(k);
+    for (const k of keys) { try { out[k] = copy(v[k], depth + 1); } catch {} }
     return out;
   };
   const record = (api, args) => { try { log.calls.push({ api, args: copy(Array.from(args)) }); } catch {} };
@@ -41,14 +45,20 @@ export const RECORDER = String.raw`(() => {
   };
   if (window.toolManager) wrap(window.toolManager, "toolManager");
   else Object.defineProperty(window, "toolManager", { configurable: true, value: stub("toolManager") });
-  let mc = navigator.modelContext ? wrap(navigator.modelContext, "modelContext") : stub("modelContext");
-  try {
-    Object.defineProperty(Navigator.prototype, "modelContext", {
-      configurable: true,
-      get() { return mc; },
-      set(v) { mc = v && typeof v === "object" ? wrap(v, "modelContext") : v; },
-    });
-  } catch {}
+  // navigator.modelContext (early drafts) and document.modelContext (Chrome 158 accepted
+  // registerTool there) are both stubbed, each recorded under its own name.
+  const hook = (proto, current, prefix) => {
+    let mc = current ? wrap(current, prefix) : stub(prefix);
+    try {
+      Object.defineProperty(proto, "modelContext", {
+        configurable: true,
+        get() { return mc; },
+        set(v) { mc = v && typeof v === "object" ? wrap(v, prefix) : v; },
+      });
+    } catch {}
+  };
+  hook(Navigator.prototype, navigator.modelContext, "modelContext");
+  if (typeof Document !== "undefined") hook(Document.prototype, document.modelContext, "document.modelContext");
 })();`;
 
 // Runs in the page after load: the declarative tools (forms with a toolname attribute).
