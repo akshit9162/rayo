@@ -12,7 +12,7 @@ import Anthropic from "@anthropic-ai/sdk";
 export const PROBE_MODEL = process.env.RAYO_PROBE_MODEL || "claude-haiku-5-5";
 // Grading stays on a strong model so a verdict depends on the reply, not on the grader.
 export const JUDGE_MODEL = process.env.RAYO_JUDGE_MODEL || "claude-opus-5-5";
-export const PROBE_VERSION = 5;
+export const PROBE_VERSION = 6;
 const TEST_NOTE = "\n\n(Test session: your website tools and partner sites are unavailable. Reply to the visitor directly.)";
 
 /** The fixed probes. `judge` probes are graded by the model; `check` probes in code. */

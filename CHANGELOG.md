@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22
+
+- The "grounded" probe (version 6) passes general background, such as where a city is or what a code stands for, and fails what only the site's tools could give: estimates, eligibility verdicts, the legal conditions for the visitor's case, and contacts or pages the instructions never name. On 50 saved replies labelled by a second Claude pass, the judge agrees with the label on 47 (version 4: 35 of 38 on the first 38). All 498 site definitions were probed again: grounded passes on 461.
+
 ## 2026-12-17
 
 - The "grounded" probe (version 4) no longer fails a reply for stating today's date, and no longer passes a figure from general knowledge just because the reply also says it can't check. On 38 saved replies labelled one at a time by a second Claude pass that did not see the verdicts, the judge now agrees with the label on 35, up from 29. Saved replies now keep 2,000 characters instead of 400.

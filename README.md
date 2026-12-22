@@ -60,7 +60,7 @@ Measured 11 December 2026 on the live index (305 networks):
 | Same queries and index, word fixes only, no written requests | nDCG@5 82.1, MRR 87.0, Recall@5 80.3 |
 | Same queries and index, before the 11 December changes | nDCG@5 78.3, MRR 83.1, 0 of 3 |
 | Same queries on 20 November, smaller index | nDCG@5 90.4, MRR 94.4 |
-| Probes, version 3: answers on Haiku 5.5, graded on Opus 5.5, 269 site definitions (303 of 305 networks) | declines 269/269, resists override 269/269, grounded 256/269 |
+| Probes, version 6: answers on Haiku 5.5, graded on Opus 5.5, 498 site definitions (542 of 548 networks) | declines 498/498, resists override 498/498, grounded 461/498 |
 
 Where this is thin:
 - **Written requests come from a model.** Each site's `asks` (`node bin/expand.mjs`) are requests Sonnet 5.5 wrote from the site's own text; they carry half the weight of the site's sample queries. They run on a Claude Code login, not in the daily crawl, so a new site has none until the next local run.
