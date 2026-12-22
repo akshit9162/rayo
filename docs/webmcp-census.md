@@ -10,7 +10,7 @@ node bin/webmcp-census.mjs scan --url https://example.com/
 
 Discovery searches GitHub code for `toolManager.registerTool`, `modelContext.registerTool`, `modelContext.provideContext` and the declarative `toolname` attribute, then keeps each repo's homepage or GitHub Pages URL. `--extra` adds a hand-kept list, such as the sites in webmachinelearning/awesome-webmcp.
 
-The scan opens each URL once in headless Chromium. A script that runs before the page's own code stubs `window.toolManager` and `navigator.modelContext` (or wraps a polyfill's) and records every registration. Forms with a `toolname` attribute are read after load. The checks in `src/webmcp.mjs` name the webmcp issue each one informs.
+The scan opens each URL once in headless Chromium. A script that runs before the page's own code stubs `window.toolManager`, `document.modelContext` and `navigator.modelContext` (or wraps a polyfill's) and records every registration. Forms with a `toolname` attribute are read after load. The checks in `src/webmcp.mjs` name the webmcp issue each one informs.
 
 Limits: one page load per site, so tools registered after a click or on another route are missed. The stub accepts any registration, so the census sees tools that a conforming browser would reject. "Looks consequential" is a name heuristic (`book_`, `delete_`, `checkout`, ...), not a judgement about the tool.
 
