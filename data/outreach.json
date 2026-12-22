@@ -1572,6 +1572,81 @@
     "https://karthaa.github.io/dawasaathi/"
    ],
    "issue": "https://github.com/Karthaa/dawasaathi/issues/1"
+  },
+  {
+   "to": "pawarvinod1967/grant-desk",
+   "date": "2026-12-22",
+   "sites": [
+    "https://pawarvinod1967.github.io/grant-desk/"
+   ],
+   "issue": "https://github.com/pawarvinod1967/grant-desk/issues/1"
+  },
+  {
+   "to": "pr#324",
+   "date": "2026-12-22",
+   "sites": [
+    "https://agent-passport-ruby.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/324#issuecomment-7947073028"
+  },
+  {
+   "to": "pr#331",
+   "date": "2026-12-22",
+   "sites": [
+    "https://design-drill-one.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/331#issuecomment-7947083395"
+  },
+  {
+   "to": "DLAte-1201/anyang-agent-helper",
+   "date": "2026-12-22",
+   "sites": [
+    "https://dlate-1201.github.io/anyang-agent-helper/"
+   ],
+   "issue": "https://github.com/DLAte-1201/anyang-agent-helper/issues/1"
+  },
+  {
+   "to": "pr#320",
+   "date": "2026-12-22",
+   "sites": [
+    "https://fernwick-desk.vercel.app/",
+    "https://hopwell-agency.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/320#issuecomment-7947104187"
+  },
+  {
+   "to": "FourBis/4bis.relay-showcase",
+   "date": "2026-12-22",
+   "sites": [
+    "https://fourbis.github.io/4bis.relay-showcase/agent/"
+   ],
+   "issue": "https://github.com/FourBis/4bis.relay-showcase/issues/49"
+  },
+  {
+   "to": "pr#319",
+   "date": "2026-12-22",
+   "sites": [
+    "https://pqtrust.hero-apps.com/",
+    "https://pqtrust-oldmill.vercel.app/",
+    "https://pqtrust-quick.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/319#issuecomment-7947125080"
+  },
+  {
+   "to": "robin1987china/strategy-pre-study-desk",
+   "date": "2026-12-22",
+   "sites": [
+    "https://robin1987china.github.io/strategy-pre-study-desk/"
+   ],
+   "issue": "https://github.com/Robin1987China/strategy-pre-study-desk/issues/1"
+  },
+  {
+   "to": "startupbros/agentic-web-caller-check",
+   "date": "2026-12-22",
+   "sites": [
+    "https://startupbros.github.io/agentic-web-caller-check/"
+   ],
+   "issue": "https://github.com/StartupBros/agentic-web-caller-check/issues/4"
   }
  ]
 }
