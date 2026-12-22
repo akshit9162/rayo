@@ -2,6 +2,8 @@
 // WebMCP census. Two steps, both run locally (needs `gh` and a Playwright Chromium):
 //   node bin/webmcp-census.mjs discover [--max N] [--merge] [--query Q]   GitHub code search -> data/webmcp-seeds.json
 //   node bin/webmcp-census.mjs scan [--limit N] [--url U]   load each seed, record its tools -> data/webmcp.json
+//   node bin/webmcp-census.mjs a11y [--limit N] [--url U]   reload sites with tools, record their accessibility
+//     tree, lang and declarative-form labels -> data/webmcp-a11y.json (see src/webmcp-a11y.mjs)
 // One page load per site, with a 25 s budget. Tools registered only after a click or on another
 // route are not seen; the report says so.
 
@@ -11,6 +13,7 @@ import { homedir } from "node:os";
 import { join } from "node:path";
 import { RECORDER, DECLARATIVE, normalize, summarize } from "../src/webmcp.mjs";
 import { readJson, writeJson } from "../src/store.mjs";
+import { DECLARATIVE_A11Y, measure, summarizeA11y } from "../src/webmcp-a11y.mjs";
 
 const args = process.argv.slice(2);
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
@@ -135,7 +138,61 @@ async function scan() {
   console.log(JSON.stringify(one ? sites[0] : summary, null, 2));
 }
 
+async function a11yOne(browser, url) {
+  const ctx = await browser.newContext({ userAgent: "Rayo WebMCP census (+https://akshit9162.github.io/rayo/)" });
+  await ctx.addInitScript(RECORDER);
+  const page = await ctx.newPage();
+  const site = { url, ok: false, error: null, tools: [], forms: [], lang: null, ax: [] };
+  try {
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20_000 });
+    await page.waitForLoadState("networkidle", { timeout: 8_000 }).catch(() => {});
+    await page.waitForTimeout(1_500);
+    const calls = await page.evaluate(() => window.__webmcpCensus?.calls ?? []);
+    const forms = await page.evaluate(DECLARATIVE).catch(() => []);
+    site.tools = normalize(calls, forms).map(({ api, name, title, description }) => ({ api, name, title, description }));
+    site.forms = await page.evaluate(DECLARATIVE_A11Y).catch(() => []);
+    site.lang = await page.evaluate(() => document.documentElement.getAttribute("lang"));
+    const cdp = await ctx.newCDPSession(page);
+    const { nodes } = await cdp.send("Accessibility.getFullAXTree");
+    site.ax = nodes.map((n) => ({ ignored: !!n.ignored, role: { value: n.role?.value }, name: { value: n.name?.value ?? "" } }))
+      .filter((n) => !n.ignored && n.role.value && n.role.value !== "none" && n.role.value !== "generic" && n.role.value !== "StaticText" && n.role.value !== "InlineTextBox");
+    site.ok = true;
+  } catch (e) {
+    site.error = String(e.message).split("\n")[0].slice(0, 200);
+  } finally {
+    await ctx.close().catch(() => {});
+  }
+  return site;
+}
+
+async function a11y() {
+  const { chromium: pw } = await import("playwright-core");
+  const one = opt("--url");
+  const census = readJson("webmcp.json", { sites: [] });
+  const urls = one ? [one] : census.sites.filter((s) => s.ok && s.tools.length).map((s) => s.finalUrl || s.url);
+  const todo = urls.slice(0, Number(opt("--limit", Infinity)));
+  const browser = await pw.launch({ executablePath: chromium(), headless: true });
+  const sites = [];
+  let i = 0;
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    while (i < todo.length) {
+      const url = todo[i++];
+      const r = await a11yOne(browser, url);
+      sites.push(r);
+      log(`${sites.length}/${todo.length} ${r.ok ? `${r.tools.length} tools, ${r.ax.length} ax nodes` : `error ${r.error}`}  ${url}`);
+    }
+  }));
+  await browser.close();
+  sites.sort((a, b) => a.url.localeCompare(b.url));
+  // Sites whose tools did not register this time are left out of the measures.
+  const rows = sites.filter((s) => s.ok && s.tools.length).map(measure);
+  const summary = summarizeA11y(rows);
+  if (!one) writeJson("webmcp-a11y.json", { at: new Date().toISOString(), summary, rows, sites });
+  console.log(JSON.stringify(one ? { row: rows[0], site: sites[0] } : summary, null, 2));
+}
+
 const cmd = args[0];
 if (cmd === "discover") await discover();
 else if (cmd === "scan") await scan();
-else { log("usage: node bin/webmcp-census.mjs discover|scan [--max N] [--limit N] [--url U]"); process.exit(2); }
+else if (cmd === "a11y") await a11y();
+else { log("usage: node bin/webmcp-census.mjs discover|scan|a11y [--max N] [--limit N] [--url U]"); process.exit(2); }

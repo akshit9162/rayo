@@ -35,3 +35,24 @@ More than 1,100 repos matched; with the awesome-webmcp sites, 728 URLs were live
 | Declare an `outputSchema` on any tool | 17 | |
 
 Tool by tool: 2,747 of 2,892 tools use the flat shape rather than `naturalLanguageProperties`; 21 of the 114 that use it have no `outputSchema`, which the IDL marks required. 0 invalid names, 0 empty or whitespace-only descriptions (#372), 0 tools with invisible characters (#360). 680 of 4,279 string parameters set `maxLength` (#359). 17 tools set `destructiveHint: true` without `consequentialHint`.
+
+## Can people reach what the tools do?
+
+The TAG's review of WebMCP (w3ctag/design-reviews#1238) worries that tools describe functions "unreachable by human users or screen readers". `node bin/webmcp-census.mjs a11y` reloads each site that registered tools, reads Chromium's accessibility tree, and records every `form[toolname]` with its visibility and the labels a person gets for its fields. It ran on 2026-12-22 and reached 294 of the 303 sites.
+
+| Finding | Count |
+| --- | --- |
+| Sites that have declarative (`form[toolname]`) tools | 22 |
+| Declarative tool forms | 31 |
+| Forms hidden from people (`display: none`, `hidden`, `aria-hidden`) | 10, on 4 sites |
+| Form fields with a `toolparamdescription` but no label a person can see | 1 of 69 |
+| Pages whose `lang` names one script while the tool text is in another | 10 |
+| Pages with no `lang` at all | 1 |
+
+I checked each of the 10 hidden forms by hand. All are hidden on purpose, inside a container that is never shown (one is a `div` with the id `webmcp-declarative-tools`), not in a menu or dialog that opens. So on 4 of 22 sites the declarative API is used to give agents forms that people can't use.
+
+Nine of the 10 script mismatches are pages in Japanese, Korean, Chinese or Greek whose tool text is in Latin script. Imperative tools carry only the page's language and direction, so an agent there is told the text is in a language it isn't.
+
+Imperative tools are harder to pair with a control. The pass counts a tool as matched when a word of its name or title appears in the accessible name of a button, link, field or other control on the page, ignoring words most of a site's tool names share. That matched 1,079 of 2,627 tools. On 40 tools picked at random, my own labels agreed with the matcher on 33. Of the 15 it matched, only 9 had a control that does the same thing; the rest shared a word with something unrelated, such as a "Create first resume" button for `open_resume`. Treat the tool-level number as an upper bound, not a measurement. Many unmatched tools are reads of page state (`get_board_state`, `list_subtitles`) that a person sees on the page without a control.
+
+Limits: one load per site, no clicks, and only the first page. The per-site data stays out of git with the rest of the census.
