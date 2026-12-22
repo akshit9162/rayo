@@ -1,0 +1,133 @@
+#!/usr/bin/env node
+// WebMCP census. Two steps, both run locally (needs `gh` and a Playwright Chromium):
+//   node bin/webmcp-census.mjs discover [--max N]   GitHub code search -> data/webmcp-seeds.json
+//   node bin/webmcp-census.mjs scan [--limit N] [--url U]   load each seed, record its tools -> data/webmcp.json
+// One page load per site, with a 25 s budget. Tools registered only after a click or on another
+// route are not seen; the report says so.
+
+import { execFileSync } from "node:child_process";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
+import { RECORDER, DECLARATIVE, normalize, summarize } from "../src/webmcp.mjs";
+import { readJson, writeJson } from "../src/store.mjs";
+
+const args = process.argv.slice(2);
+const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
+const log = (m) => process.stderr.write(`${m}\n`);
+
+// Code that registers tools, in each API shape, and the declarative attribute.
+const QUERIES = [
+  '"toolManager.registerTool"',
+  '"modelContext.registerTool"',
+  '"modelContext.provideContext"',
+  '"tooldescription=" toolname',
+];
+
+const gh = (path) => JSON.parse(execFileSync("gh", ["api", "-X", "GET", ...path], { encoding: "utf8", maxBuffer: 64 << 20 }));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function discover() {
+  const max = Number(opt("--max", 1000));
+  const repos = new Map();
+  for (const q of QUERIES) {
+    for (let page = 1; page <= 10; page++) {
+      let res;
+      try { res = gh(["search/code", "-f", `q=${q}`, "-f", "per_page=100", "-f", `page=${page}`]); }
+      catch (e) { log(`search "${q}" page ${page}: ${String(e.message).split("\n")[0]}`); await sleep(65_000); continue; }
+      for (const it of res.items ?? []) {
+        const r = repos.get(it.repository.full_name) ?? { repo: it.repository.full_name, queries: [] };
+        if (!r.queries.includes(q)) r.queries.push(q);
+        repos.set(r.repo, r);
+      }
+      log(`"${q}" page ${page}: ${res.items?.length ?? 0} files, ${repos.size} repos`);
+      if ((res.items?.length ?? 0) < 100 || repos.size >= max) break;
+      await sleep(7_000); // code search allows 10 requests a minute
+    }
+  }
+  const seeds = [];
+  for (const r of repos.values()) {
+    let meta;
+    try { meta = gh([`repos/${r.repo}`]); } catch { continue; }
+    if (meta.fork || meta.archived) continue;
+    const urls = new Set();
+    if (/^https?:\/\//.test(meta.homepage ?? "")) urls.add(meta.homepage.trim());
+    if (meta.has_pages) {
+      const [owner, name] = r.repo.split("/");
+      urls.add(name.toLowerCase() === `${owner.toLowerCase()}.github.io` ? `https://${name.toLowerCase()}/` : `https://${owner.toLowerCase()}.github.io/${name}/`);
+    }
+    for (const url of urls) seeds.push({ url, repo: r.repo, stars: meta.stargazers_count, queries: r.queries });
+  }
+  // --extra FILE: one URL per line from a hand-kept list (such as webmachinelearning/awesome-webmcp).
+  const extra = opt("--extra");
+  if (extra) for (const url of readFileSync(extra, "utf8").split("\n").map((l) => l.trim()).filter((l) => /^https?:\/\//.test(l))) seeds.push({ url, repo: null, stars: null, queries: ["list"] });
+  const unique = [...new Map(seeds.map((s) => [s.url.replace(/\/+$/, ""), s])).values()];
+  writeJson("webmcp-seeds.json", { at: new Date().toISOString(), queries: QUERIES, repos: repos.size, seeds: unique });
+  log(`${repos.size} repos, ${unique.length} live URLs -> data/webmcp-seeds.json`);
+}
+
+function chromium() {
+  const env = process.env.RAYO_CHROMIUM;
+  if (env) return env;
+  const cache = join(homedir(), "Library/Caches/ms-playwright");
+  if (!existsSync(cache)) return undefined;
+  const builds = readdirSync(cache).filter((d) => /^chromium-\d+$/.test(d)).sort((a, b) => Number(b.split("-")[1]) - Number(a.split("-")[1]));
+  for (const b of builds) {
+    const p = join(cache, b, "chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing");
+    if (existsSync(p)) return p;
+  }
+  return undefined;
+}
+
+async function scanOne(browser, url) {
+  const ctx = await browser.newContext({ userAgent: "Rayo WebMCP census (+https://akshit9162.github.io/rayo/)" });
+  await ctx.addInitScript(RECORDER);
+  const page = await ctx.newPage();
+  const site = { url, ok: false, finalUrl: null, status: null, error: null, tools: [], calls: 0 };
+  try {
+    const res = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20_000 });
+    site.status = res?.status() ?? null;
+    await page.waitForLoadState("networkidle", { timeout: 8_000 }).catch(() => {});
+    await page.waitForTimeout(1_500);
+    site.finalUrl = page.url();
+    const calls = await page.evaluate(() => window.__webmcpCensus?.calls ?? []);
+    const forms = await page.evaluate(DECLARATIVE).catch(() => []);
+    site.calls = calls.length;
+    site.tools = normalize(calls, forms);
+    site.ok = true;
+  } catch (e) {
+    site.error = String(e.message).split("\n")[0].slice(0, 200);
+  } finally {
+    await ctx.close().catch(() => {});
+  }
+  return site;
+}
+
+async function scan() {
+  const { chromium: pw } = await import("playwright-core");
+  const one = opt("--url");
+  const seeds = one ? [{ url: one }] : (readJson("webmcp-seeds.json", { seeds: [] }).seeds ?? []);
+  const limit = Number(opt("--limit", Infinity));
+  const todo = seeds.slice(0, limit);
+  const browser = await pw.launch({ executablePath: chromium(), headless: true });
+  const sites = [];
+  let i = 0;
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    while (i < todo.length) {
+      const s = todo[i++];
+      const r = { ...(await scanOne(browser, s.url)), repo: s.repo ?? null };
+      sites.push(r);
+      log(`${sites.length}/${todo.length} ${r.ok ? `${r.tools.length} tools` : `error ${r.error}`}  ${s.url}`);
+    }
+  }));
+  await browser.close();
+  sites.sort((a, b) => a.url.localeCompare(b.url));
+  const summary = summarize(sites);
+  if (!one) writeJson("webmcp.json", { at: new Date().toISOString(), summary, sites });
+  console.log(JSON.stringify(one ? sites[0] : summary, null, 2));
+}
+
+const cmd = args[0];
+if (cmd === "discover") await discover();
+else if (cmd === "scan") await scan();
+else { log("usage: node bin/webmcp-census.mjs discover|scan [--max N] [--limit N] [--url U]"); process.exit(2); }
