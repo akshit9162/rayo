@@ -1,7 +1,7 @@
 // Rayo as an MCP server (POST /mcp) and an A2A agent (card at /.well-known/agent-card.json, JSON-RPC at
 // POST /a2a). The reads are the site's own SearchPage over the published index, so every caller (the
 // page, the bridge, MCP and A2A) gets the same answers. check_site runs the crawl's checks on one site.
-import { SearchPage } from "../../site/script.js";
+import { SearchPage, statsNote } from "../../site/script.js";
 import { checkSite } from "../../src/check.mjs";
 import { ALG, cardFor, keyId, publicJwk, signCard, sinceCard, verifyCard } from "../../src/card.mjs";
 
@@ -91,7 +91,7 @@ async function page(env) {
   const r = await fetch(new URL("data/index.json", env.SITE), { cf: { cacheTtl: 600 } });
   if (!r.ok) throw new Error(`the index answered HTTP ${r.status}`);
   const p = new SearchPage().useIndex(await r.json());
-  p.info = async () => ({ builtAt: p.index.generatedAt, ...p.index.stats, weights: p.index.weights, penalties: p.index.penalties, page: env.SITE });
+  p.info = async () => ({ builtAt: p.index.generatedAt, ...p.index.stats, weights: p.index.weights, penalties: p.index.penalties, note: statsNote(p.index.stats), page: env.SITE });
   cached = { at: Date.now(), page: p };
   return p;
 }

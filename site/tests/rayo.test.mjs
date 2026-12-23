@@ -155,6 +155,7 @@ test("info reports the build time and counts", async () => {
   const info = await App.page.info();
   assert.equal(info.builtAt, INDEX.generatedAt);
   assert.equal(info.networks, 3);
+  assert.match(info.note, /of 3, not sites/);
 });
 
 // A page of sites that all do one job, for the comparison tests.

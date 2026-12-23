@@ -8,6 +8,10 @@ import { LIMITS, lineUp } from "./lineup.js";
 const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
 const MAX_LIMIT = 10;
 
+/** How to read the index numbers, for a model that sees only the JSON. */
+export const statsNote = (stats) =>
+  `probed counts networks: ${stats.probed ?? 0} of ${stats.networks}, not sites. Weights are relative shares of the score. A penalty is a factor the score is multiplied by, so 0.2 keeps a fifth of it.`;
+
 /**
  * The crawled index and the searches over it. Holds no visitor data.
  */
@@ -44,6 +48,7 @@ export class SearchPage {
       ...stats,
       weights,
       penalties,
+      note: statsNote(stats),
       page: new URL("./", indexUrl()).href.replace(/data\/$/, ""),
     };
   }
