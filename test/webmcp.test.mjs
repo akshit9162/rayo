@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import vm from "node:vm";
-import { RECORDER, normalize, check, summarize } from "../src/webmcp.mjs";
+import { RECORDER, normalize, check, summarize, frameKind } from "../src/webmcp.mjs";
 
 function page() {
   class Navigator {}
@@ -111,4 +111,28 @@ test("webmcp: the summary counts per tool and finds pages that register one name
   assert.equal(s.looksConsequentialWithoutHint, 1);
   assert.equal(s.readOnlyHint, 1);
   assert.equal(s.looksReadWithoutReadOnly, 0);
+});
+
+test("webmcp: frameKind tells the top page from same-origin and cross-origin frames", () => {
+  const top = "https://shop.example/cart";
+  assert.equal(frameKind(top, top, true), "top");
+  assert.equal(frameKind("https://shop.example/widget", top, false), "same-origin");
+  assert.equal(frameKind("about:blank", top, false), "same-origin");
+  assert.equal(frameKind("https://pay.other.example/embed", top, false), "cross-origin");
+  assert.equal(frameKind("data:text/html,x", top, false), "cross-origin");
+});
+
+test("webmcp: the summary counts tools in frames and names registered in two frames", () => {
+  const tool = (name, frameId, frame) => ({ api: "toolManager.registerTool", shape: "spec", name, description: "d", inputSchema: {}, annotations: null, exposedTo: null, frameId, frame });
+  const s = summarize([
+    { url: "https://a.example", ok: true, tools: [tool("update", 0, "top"), tool("update", 1, "cross-origin"), tool("pay", 1, "cross-origin")] },
+    { url: "https://b.example", ok: true, tools: [tool("search", 0, "top"), tool("help", 2, "same-origin")] },
+    { url: "https://c.example", ok: true, tools: [tool("x", 0, "top"), tool("x", 0, "top")] },
+  ]);
+  assert.equal(s.toolsInFrames, 3);
+  assert.equal(s.toolsInCrossOriginFrames, 2);
+  assert.equal(s.sitesWithFrameTools, 2);
+  assert.equal(s.sitesWithCrossOriginFrameTools, 1);
+  assert.equal(s.sitesWithNameInTwoFrames, 1);
+  assert.equal(s.sitesWithDuplicateNames, 1);
 });

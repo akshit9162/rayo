@@ -173,7 +173,18 @@ export function summarize(sites) {
   const withTools = ok.filter((s) => s.tools.length);
   const all = withTools.flatMap((s) => s.tools.map((t) => ({ t, c: check(t) })));
   const n = (f) => all.filter(({ t, c }) => f(c, t)).length;
-  const dupes = withTools.filter((s) => new Set(s.tools.map((t) => t.name)).size < s.tools.length).length;
+  // A name registered twice in one frame, and one name registered in two frames (the case
+  // webmcp-tools#732 found), are counted apart. Tools from before frames were read have no frameId.
+  const inFrame = (t) => (t.frame ?? "top") !== "top";
+  const dupes = withTools.filter((s) => {
+    const seen = s.tools.map((t) => `${t.frameId ?? 0}\u0000${t.name}`);
+    return new Set(seen).size < seen.length;
+  }).length;
+  const nameInTwoFrames = withTools.filter((s) => {
+    const frames = new Map();
+    for (const t of s.tools) frames.set(t.name, (frames.get(t.name) ?? new Set()).add(t.frameId ?? 0));
+    return [...frames.values()].some((f) => f.size > 1);
+  }).length;
   const sorted = all.map(({ c }) => c.descriptionLength).sort((x, y) => x - y);
   return {
     sitesTried: sites.length, sitesLoaded: ok.length, sitesWithTools: withTools.length, tools: all.length,
@@ -198,8 +209,26 @@ export function summarize(sites) {
     looksConsequentialWithoutHint: n((c) => c.looksConsequential && !c.annotations?.consequential),
     looksReadWithoutReadOnly: n((c) => c.looksRead && !c.annotations?.readOnly),
     sitesWithDuplicateNames: dupes,
+    toolsInFrames: n((_, t) => inFrame(t)),
+    toolsInCrossOriginFrames: n((_, t) => t.frame === "cross-origin"),
+    sitesWithFrameTools: withTools.filter((s) => s.tools.some(inFrame)).length,
+    sitesWithCrossOriginFrameTools: withTools.filter((s) => s.tools.some((t) => t.frame === "cross-origin")).length,
+    sitesWithNameInTwoFrames: nameInTwoFrames,
     withExposedTo: n((_, t) => Array.isArray(t.exposedTo) && t.exposedTo.length > 0),
   };
+}
+
+// Where a frame's tools come from, relative to the page being scanned. about:blank and
+// srcdoc frames take their parent's origin; data: frames get an opaque one.
+export function frameKind(frameUrl, topUrl, isTop) {
+  if (isTop) return "top";
+  if (frameUrl.startsWith("about:")) return "same-origin";
+  try {
+    const origin = new URL(frameUrl).origin;
+    return origin !== "null" && origin === new URL(topUrl).origin ? "same-origin" : "cross-origin";
+  } catch {
+    return "cross-origin";
+  }
 }
 
 const count = (xs) => xs.reduce((m, x) => ((m[x] = (m[x] ?? 0) + 1), m), {});

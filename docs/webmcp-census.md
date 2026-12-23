@@ -6,11 +6,12 @@
 node bin/webmcp-census.mjs discover --extra urls.txt   # GitHub code search -> data/webmcp-seeds.json
 node bin/webmcp-census.mjs scan                        # load each site -> data/webmcp.json
 node bin/webmcp-census.mjs scan --url https://example.com/
+node bin/webmcp-census.mjs scan --retry-errors         # rescan only the sites that failed last time
 ```
 
 Discovery searches GitHub code for `toolManager.registerTool`, `modelContext.registerTool`, `modelContext.provideContext` and the declarative `toolname` attribute, then keeps each repo's homepage or GitHub Pages URL. `--extra` adds a hand-kept list, such as the sites in webmachinelearning/awesome-webmcp.
 
-The scan opens each URL once in headless Chromium. A script that runs before the page's own code stubs `window.toolManager`, `document.modelContext` and `navigator.modelContext` (or wraps a polyfill's) and records every registration. Forms with a `toolname` attribute are read after load. The checks in `src/webmcp.mjs` name the webmcp issue each one informs.
+The scan opens each URL once in headless Chromium. A script that runs before the page's own code stubs `window.toolManager`, `document.modelContext` and `navigator.modelContext` (or wraps a polyfill's) and records every registration, in every frame of the page. Forms with a `toolname` attribute are read after load, also in every frame. Each tool is marked as registered by the top page, a same-origin frame or a cross-origin frame. The checks in `src/webmcp.mjs` name the webmcp issue each one informs.
 
 Limits: one page load per site, so tools registered after a click or on another route are missed. The stub accepts any registration, so the census sees tools that a conforming browser would reject. "Looks consequential" is a name heuristic (`book_`, `delete_`, `checkout`, ...), not a judgement about the tool.
 
@@ -35,6 +36,18 @@ More than 1,100 repos matched; with the awesome-webmcp sites, 728 URLs were live
 | Declare an `outputSchema` on any tool | 17 | |
 
 Tool by tool: 2,747 of 2,892 tools use the flat shape rather than `naturalLanguageProperties`; 21 of the 114 that use it have no `outputSchema`, which the IDL marks required. 0 invalid names, 0 empty or whitespace-only descriptions (#372), 0 tools with invisible characters (#360). 680 of 4,279 string parameters set `maxLength` (#359). 17 tools set `destructiveHint: true` without `consequentialHint`.
+
+## Tools inside frames, 2026-12-23
+
+The first run read only the top page. The second reads every frame. 720 of the 728 URLs loaded, 302 registered a tool, 2,958 tools in all.
+
+| Finding | Count |
+| --- | --- |
+| Tools registered inside a frame | 67, on 2 sites |
+| Tools registered inside a cross-origin frame | 0 |
+| Sites that register one name in two frames | 1 |
+
+Both sites use same-origin frames. On one, the page embeds a preview of itself, and the frame registers the same 14 tools again under the same names (webmcp#391, webmcp-tools#732). The other is a gallery whose demos each run in their own frame, with no tools on the top page. No site in the census would lose a tool if cross-origin frames had to opt in to exposure (webmcp#389).
 
 ## Can people reach what the tools do?
 

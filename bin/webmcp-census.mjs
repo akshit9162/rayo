@@ -11,7 +11,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
-import { RECORDER, DECLARATIVE, normalize, summarize } from "../src/webmcp.mjs";
+import { RECORDER, DECLARATIVE, normalize, summarize, frameKind } from "../src/webmcp.mjs";
 import { readJson, writeJson } from "../src/store.mjs";
 import { DECLARATIVE_A11Y, measure, summarizeA11y } from "../src/webmcp-a11y.mjs";
 
@@ -90,6 +90,10 @@ function chromium() {
   return undefined;
 }
 
+// A frame that never gets a script context makes frame.evaluate wait forever.
+const within = (promise, ms, fallback) =>
+  Promise.race([promise, new Promise((resolve) => setTimeout(() => resolve(fallback), ms).unref())]);
+
 async function scanOne(browser, url) {
   const ctx = await browser.newContext({ userAgent: "Rayo WebMCP census (+https://akshit9162.github.io/rayo/)" });
   await ctx.addInitScript(RECORDER);
@@ -101,10 +105,19 @@ async function scanOne(browser, url) {
     await page.waitForLoadState("networkidle", { timeout: 8_000 }).catch(() => {});
     await page.waitForTimeout(1_500);
     site.finalUrl = page.url();
-    const calls = await page.evaluate(() => window.__webmcpCensus?.calls ?? []);
-    const forms = await page.evaluate(DECLARATIVE).catch(() => []);
-    site.calls = calls.length;
-    site.tools = normalize(calls, forms);
+    // The recorder runs in every frame, so iframes' tools are read too and tagged with
+    // where they came from. A frame that detaches or never loads is skipped.
+    const frames = page.frames();
+    for (const [frameId, frame] of frames.entries()) {
+      const isTop = frame === page.mainFrame();
+      const calls = await within(frame.evaluate(() => window.__webmcpCensus?.calls ?? []), 5_000, null).catch(() => null) ?? (isTop ? null : []);
+      if (calls === null) throw new Error("top frame unreadable");
+      const forms = (await within(frame.evaluate(DECLARATIVE), 5_000, []).catch(() => [])) ?? [];
+      site.calls += calls.length;
+      const kind = frameKind(frame.url(), site.finalUrl, isTop);
+      for (const t of normalize(calls, forms)) site.tools.push({ ...t, frameId, frame: kind });
+    }
+    site.frames = frames.length;
     site.ok = true;
   } catch (e) {
     site.error = String(e.message).split("\n")[0].slice(0, 200);
@@ -117,7 +130,11 @@ async function scanOne(browser, url) {
 async function scan() {
   const { chromium: pw } = await import("playwright-core");
   const one = opt("--url");
-  const seeds = one ? [{ url: one }] : (readJson("webmcp-seeds.json", { seeds: [] }).seeds ?? []);
+  // --retry-errors rescans only the sites that failed last time (a dropped network, say)
+  // and keeps every other result as it was.
+  const retry = process.argv.includes("--retry-errors");
+  const previous = retry ? readJson("webmcp.json", { sites: [] }).sites : [];
+  const seeds = one ? [{ url: one }] : retry ? previous.filter((s) => !s.ok).map((s) => ({ url: s.url, repo: s.repo })) : (readJson("webmcp-seeds.json", { seeds: [] }).seeds ?? []);
   const limit = Number(opt("--limit", Infinity));
   const todo = seeds.slice(0, limit);
   const browser = await pw.launch({ executablePath: chromium(), headless: true });
@@ -132,6 +149,7 @@ async function scan() {
     }
   }));
   await browser.close();
+  if (retry) sites.push(...previous.filter((p) => !sites.some((s) => s.url === p.url)));
   sites.sort((a, b) => a.url.localeCompare(b.url));
   const summary = summarize(sites);
   if (!one) writeJson("webmcp.json", { at: new Date().toISOString(), summary, sites });
