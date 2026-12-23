@@ -170,6 +170,14 @@ export function Search({
       // Storage is blocked: the limits still hold for this visit.
     }
   }, [limits]);
+  // The globe's drawing holds up the assistant's startup on a slow device, so it waits,
+  // but not for ever: a stalled request can keep the assistant from ever settling.
+  const [assistantDone, setAssistantDone] = useState(false);
+  useEffect(() => {
+    const giveUp = setTimeout(() => setAssistantDone(true), 10_000);
+    void assistantEngine().then(() => setAssistantDone(true));
+    return () => clearTimeout(giveUp);
+  }, []);
   const [handoff, setHandoff] = useState("");
   const [handed, setHanded] = useState(0);
 
@@ -236,7 +244,7 @@ export function Search({
   return (
     <>
       <section className="hero" aria-labelledby="hero-title">
-        <Globe graph={graph} />
+        {assistantDone && <Globe graph={graph} />}
         <div className="hero-center container">
           <h1 id="hero-title" className="logo">
             {brand}

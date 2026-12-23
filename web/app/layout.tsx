@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Chivo_Mono } from "next/font/google";
 import "./globals.css";
+import { assistantModules } from "./preload";
 import { BRAND, SITE } from "./site";
 
 // Self-hosted at build: the spec allows no third-party scripts, and the font needs no request elsewhere.
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* The agent site contract: the manifest link, the assistant's styles and its boot script, all relative to this folder. */}
         <link rel="agent-manifest" href="agent-manifest.json" />
         <link rel="stylesheet" href="assistant.css" />
+        {assistantModules().map((file) => <link key={file} rel="modulepreload" href={file} />)}
         <script type="module" src="site.js" />
       </head>
       <body>{children}</body>

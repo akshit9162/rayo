@@ -31,6 +31,14 @@ test("the board is in the HTML, so it reads without scripting", () => {
   assert.ok((html.match(/class="board-row"/g) ?? []).length >= 5);
 });
 
+test("the assistant's modules are preloaded, so the chat is ready soon after the page", () => {
+  const preloaded = [...html.matchAll(/<link rel="modulepreload" href="([^"]+)"/g)].map((m) => m[1]);
+  for (const f of ["site.js", "script.js", "lib/search.mjs", "runtime/index.js", "runtime/ui.js", "runtime/engine.js", "runtime/runner.js", "runtime/generated/graph.gen.mjs"]) {
+    assert.ok(preloaded.includes(f), `${f} is not preloaded`);
+  }
+  for (const f of preloaded) assert.ok(existsSync(new URL(f, out)), `${f} is preloaded but missing from out/`);
+});
+
 test("the bundle's own page and tests are not published", () => {
   for (const f of ["styles.css", "tests"]) assert.ok(!existsSync(new URL(f, out)), `${f} is in out/`);
 });
