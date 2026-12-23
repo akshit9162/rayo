@@ -27,6 +27,7 @@ test("the prompt carries the request's system prompt, functions and messages", (
 test("a reply is read from the JSON object in it, or taken as text", () => {
   assert.deepEqual(parseStandIn('Sure.\n{"text": "", "tool_calls": [{"name": "lookup", "arguments_json": "{}"}]}'), { text: "", tool_calls: [{ name: "lookup", arguments_json: "{}" }] });
   assert.deepEqual(parseStandIn("No JSON here."), { text: "No JSON here.", tool_calls: [] });
+  assert.deepEqual(parseStandIn('{"text": "Two \\"quoted\\" lines:\n\n- one\ttab",\n"tool_calls": []}'), { text: 'Two "quoted" lines:\n\n- one\ttab', tool_calls: [] });
   assert.deepEqual(parseStandIn("{broken"), { text: "{broken", tool_calls: [] });
   assert.equal(parseStandIn('{"text":"hi","tool_calls":[{"name":"x","arguments":{"a":1}}]}').tool_calls[0].arguments_json, '{"a":1}');
 });

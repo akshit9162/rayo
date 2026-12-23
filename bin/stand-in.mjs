@@ -26,6 +26,7 @@ import { existsSync, mkdtempSync, readFileSync, statSync, writeFileSync } from "
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { extname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { STAND_IN_SYSTEM, parseStandIn, standInMessage, standInPrompt, standInResponse } from "../src/standin.mjs";
 
 const args = process.argv.slice(2);
@@ -52,7 +53,7 @@ const origin = (opts.origin || "https://stand-in.example").replace(/\/$/, "");
 const startUrl = folder ? `${origin}/` : target;
 
 function loadPlaywright() {
-  const bases = [opts.playwright, new URL("..", import.meta.url).pathname, process.env.PLAYWRIGHT_DIR].filter(Boolean);
+  const bases = [opts.playwright, fileURLToPath(new URL("..", import.meta.url)), process.env.PLAYWRIGHT_DIR].filter(Boolean);
   for (const base of bases) {
     try { return createRequire(join(resolve(base), "noop.js"))("playwright"); } catch { /* try the next */ }
   }
@@ -62,7 +63,7 @@ function loadPlaywright() {
 
 const workdir = mkdtempSync(join(tmpdir(), "stand-in-"));
 function askOnce(prompt) {
-  const argv = ["-p", prompt, "--model", model, "--system-prompt", STAND_IN_SYSTEM, "--tools", "",
+  const argv = ["-p", "--model", model, "--system-prompt", STAND_IN_SYSTEM, "--tools", "",
     "--setting-sources", "project", "--strict-mcp-config", "--no-session-persistence", "--output-format", "json"];
   return new Promise((ok, no) => {
     const child = execFile("claude", argv, { cwd: workdir, timeout: 170_000, maxBuffer: 1 << 24 }, (error, out) => {
@@ -72,7 +73,10 @@ function askOnce(prompt) {
         ok({ reply: parseStandIn(result.result), turns: result.num_turns });
       } catch (e) { no(error || e); }
     });
-    child.stdin.end();
+    // If claude exits before reading it all, the callback above has the real error.
+    child.stdin.on("error", () => {});
+    // On stdin, not in argv: Windows caps a command line at 32k characters.
+    child.stdin.end(prompt);
   });
 }
 // With no tools, a second turn means the stand-in tried to call a function itself.
@@ -100,19 +104,22 @@ page.on("pageerror", (e) => errors.push(e.message));
 page.on("console", (m) => { if (m.type() === "error") errors.push(m.text().slice(0, 300)); });
 
 const calls = [];
+let asked = 0;
 let pending = 0;
 const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "POST, OPTIONS" };
 await page.route("**/chat/completions", async (route) => {
   if (route.request().method() !== "POST") return route.fulfill({ status: 204, headers: cors });
   pending++;
-  const id = calls.length + 1;
+  const id = ++asked;
   const started = Date.now();
   const body = route.request().postDataJSON();
   const { system, prompt, tools } = standInPrompt(body);
+  const lastTurn = body.messages.findLastIndex((m) => m.role === "assistant");
+  const results = body.messages.slice(lastTurn + 1).filter((m) => m.role === "tool").map((m) => m.content);
   try {
     const reply = await ask(prompt);
     const { message, finish, dropped } = standInMessage(reply, tools, `call${id}`);
-    calls.push({ id, ms: Date.now() - started, agent: system.slice(0, 80), offered: tools.map((t) => t.name), calls: (message.tool_calls || []).map((c) => `${c.function.name} ${c.function.arguments.slice(0, 200)}`), dropped, text: message.content ?? "" });
+    calls.push({ id, ms: Date.now() - started, agent: system.slice(0, 80), offered: tools.map((t) => t.name), results, calls: (message.tool_calls || []).map((c) => `${c.function.name} ${c.function.arguments.slice(0, 200)}`), dropped, text: message.content ?? "" });
     console.error(`model call ${id}: ${message.tool_calls ? message.tool_calls.map((c) => c.function.name).join(", ") : "text"} (${Math.round((Date.now() - started) / 1000)} s)`);
     const response = standInResponse(message, finish, Boolean(body.stream));
     await route.fulfill({ status: 200, contentType: response.contentType, headers: cors, body: response.body });

@@ -33,7 +33,7 @@ Decline the card for one partner and allow the rest:
 node bin/stand-in.mjs https://your-site.example/ --message "Compare refund rules" --decline "Agent Atlas"
 ```
 
-The run prints each consent card, the chat's final text and any page errors. It exits 0 when the turn finished, 1 when it timed out or the page made no model call within a minute. `--out` saves every model call with the functions offered, the ones called and any the stand-in invented, which are dropped.
+The run prints each consent card, the chat's final text and any page errors. It exits 0 when the turn finished, 1 when it timed out or the page made no model call within a minute. `--out` saves every model call with the functions offered, the results of the last calls, the functions called and any the stand-in invented, which are dropped.
 
 ## How it answers
 

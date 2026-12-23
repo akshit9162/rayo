@@ -52,7 +52,9 @@ export function parseStandIn(reply) {
   if (start < 0 || end < start) return { text: out.trim(), tool_calls: [] };
   let parsed;
   try {
-    parsed = JSON.parse(out.slice(start, end + 1));
+    // Small models often put real line breaks inside the strings, which JSON does not allow.
+    const escaped = out.slice(start, end + 1).replace(/"(?:[^"\\]|\\.)*"/g, (s) => s.replace(/[\n\r\t]/g, (c) => ({ "\n": "\\n", "\r": "\\r", "\t": "\\t" })[c]));
+    parsed = JSON.parse(escaped);
   } catch {
     return { text: out.trim(), tool_calls: [] };
   }
