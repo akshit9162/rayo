@@ -30,3 +30,7 @@ test("the board is in the HTML, so it reads without scripting", () => {
   assert.match(html, /Top of the board/);
   assert.ok((html.match(/class="board-row"/g) ?? []).length >= 5);
 });
+
+test("the bundle's own page and tests are not published", () => {
+  for (const f of ["styles.css", "tests"]) assert.ok(!existsSync(new URL(f, out)), `${f} is in out/`);
+});
