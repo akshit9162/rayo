@@ -49,6 +49,32 @@ The first run read only the top page. The second reads every frame. 720 of the 7
 
 Both sites use same-origin frames. On one, the page embeds a preview of itself, and the frame registers the same 14 tools again under the same names (webmcp#391, webmcp-tools#732). The other is a gallery whose demos each run in their own frame, with no tools on the top page. No site in the census would lose a tool if cross-origin frames had to opt in to exposure (webmcp#389).
 
+## Demos and sites in use, 2026-12-23
+
+The 302 URLs are 276 distinct hosts. Split by where they are hosted, and whether the registrable domain is in the [Tranco](https://tranco-list.eu/) top 1M (list WNLP9):
+
+| Hosts | Count | `document.modelContext` | `navigator.modelContext` | `window.toolManager` |
+| --- | ---: | ---: | ---: | ---: |
+| On a shared host (`github.io`, `vercel.app`, `netlify.app`, `pages.dev`, user subdomains such as `*.chatgpt.site`) | 130 | 116 | 15 | 1 |
+| On their own domain | 146 | 119 | 25 | 6 |
+| Own domain, in the Tranco top 1M | 17 | 12 | 5 | 0 |
+
+Hosting is a weak signal: 31 of the 146 own-domain hosts have "demo", "example", "playground" or similar in the URL or repo name. Tranco ranks the registrable domain, not the host, and 8 of the 17 register their tools on a subdomain such as `docs.`. `window.toolManager` (webmcp#416) had been in the spec for 9 days.
+
+## Field lengths, 2026-12-23
+
+2,706 distinct tools on the 276 hosts, in code points, against the limits proposed in webmcp#359:
+
+| Field | Limit | p50 | p90 | p95 | p99 | Max | Pass rate |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Tool name | 128 | 17 | 32 | 37 | 43 | 50 | 100% |
+| Parameter name | 128 | 6 | 12 | 15 | 20 | 32 | 100% |
+| Tool description | 750 | 140 | 385 | 505 | 956 | 2,767 | 98.0% |
+| Parameter description | 500 | 45 | 120 | 175 | 345 | 1,740 | 99.8% |
+| Enum values, combined per field | 1,000 | 20 | 62 | 94 | 516 | 1,464 | 99.5% |
+
+The 54 tool descriptions over 750 come from 6 hosts. The median page registers 5 tools, whose descriptions and input schemas come to 2,120 code points; p90 is 17 tools and 9,974, p99 53 tools and 40,284.
+
 ## Can people reach what the tools do?
 
 The TAG's review of WebMCP (w3ctag/design-reviews#1238) worries that tools describe functions "unreachable by human users or screen readers". `node bin/webmcp-census.mjs a11y` reloads each site that registered tools, reads Chromium's accessibility tree, and records every `form[toolname]` with its visibility and the labels a person gets for its fields. It ran on 2026-12-22 and reached 294 of the 303 sites.
