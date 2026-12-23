@@ -176,6 +176,11 @@ function refundPage() {
   });
 }
 
+test("a limit that is not a number falls back to the default, not to no results", async () => {
+  const r = await refundPage().search({ query: "flight refund", limit: "abc" });
+  assert.equal(r.results.length, 5);
+});
+
 test("the line-up is the three best sites, one per origin, none that failed a check", async () => {
   let links;
   const r = await refundPage().lineUp({ job: "flight refund" }, (l) => ((links = l), true));

@@ -39,7 +39,13 @@ export class SearchPage {
   async info() {
     await this.load();
     const { generatedAt, stats, weights, penalties } = this.index;
-    return { builtAt: generatedAt, ...stats, weights, penalties, page: new URL("./", indexUrl()).href.replace(/data\/$/, "") };
+    return {
+      builtAt: generatedAt,
+      ...stats,
+      weights,
+      penalties,
+      page: new URL("./", indexUrl()).href.replace(/data\/$/, ""),
+    };
   }
 
   /**
@@ -50,7 +56,7 @@ export class SearchPage {
     const q = String(query ?? "").trim();
     if (q.length < 2) return { ok: false, reason: "Say what job the agent site should do, in a few words." };
     await this.load();
-    const hits = search(this.prepared, q, { limit: Math.min(Math.max(1, limit), MAX_LIMIT), mustAct, callableOnly });
+    const hits = search(this.prepared, q, { limit: Math.min(Math.max(1, Number(limit) || 5), MAX_LIMIT), mustAct, callableOnly });
     return {
       ok: true,
       query: q,
