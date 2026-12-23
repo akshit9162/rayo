@@ -1647,6 +1647,41 @@
     "https://startupbros.github.io/agentic-web-caller-check/"
    ],
    "issue": "https://github.com/StartupBros/agentic-web-caller-check/issues/4"
+  },
+  {
+   "to": "pr#343",
+   "date": "2026-12-23",
+   "sites": [
+    "https://labcommons-facility.rajathgadagkar.workers.dev/",
+    "https://labcommons-stockroom.rajathgadagkar.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/343#issuecomment-7988725876"
+  },
+  {
+   "to": "pr#340",
+   "date": "2026-12-23",
+   "sites": [
+    "https://pattern-atlas-omega.vercel.app/",
+    "https://creator-studio-pi-three.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/340#issuecomment-7988736360"
+  },
+  {
+   "to": "pr#337",
+   "date": "2026-12-23",
+   "sites": [
+    "https://mi-cole-2030.vercel.app/",
+    "https://pide-el-expediente.vercel.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/337#issuecomment-7988747452"
+  },
+  {
+   "to": "pr#335",
+   "date": "2026-12-23",
+   "sites": [
+    "https://signalcheckerhq.org/assistant/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/335#issuecomment-7988757939"
   }
  ]
 }
