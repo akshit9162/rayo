@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/a1-neet-mastery-cbt.ai.studio.xml</id>
+  <title>Rayo: changes for https://a1-neet-mastery-cbt.ai.studio</title>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/a1-neet-mastery-cbt.ai.studio.xml"/>
+  <link href="https://a1-neet-mastery-cbt.ai.studio"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/a1-neet-mastery-cbt.ai.studio.xml#2026-12-23-check-fixed-https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network</id>
+    <title>Check fixed: https://a1-neet-mastery-cbt.ai.studio</title>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <link href="https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network"/>
+    <summary>definition passes again</summary>
+  </entry>
+</feed>

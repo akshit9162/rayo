@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-22T10:21:09.464Z",
+ "updated": "2026-12-23T10:13:21.993Z",
  "events": [
+  {
+   "date": "2026-12-23",
+   "origin": "https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app",
+   "kind": "check-fixed",
+   "network": "https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app/A1_NEET_Mastery_CBT_Network",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://a1-neet-mastery-cbt.ai.studio",
+   "kind": "check-fixed",
+   "network": "https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://al-limite-agent.vercel.app",
+   "kind": "added",
+   "network": "https://al-limite-agent.vercel.app/al_limite_guide",
+   "detail": "al_limite_guide, ranked 276 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://bechna-agentic.pages.dev",
+   "kind": "added",
+   "network": "https://bechna-agentic.pages.dev/bechna_mesh",
+   "detail": "bechna_mesh, ranked 367 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://claimlens-web.github.io",
+   "kind": "added",
+   "network": "https://claimlens-web.github.io/claimlens",
+   "detail": "claimlens, ranked 330 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://creator-studio-pi-three.vercel.app",
+   "kind": "added",
+   "network": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+   "detail": "cutline_studio, ranked 403 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://labcommons-facility.rajathgadagkar.workers.dev",
+   "kind": "added",
+   "network": "https://labcommons-facility.rajathgadagkar.workers.dev/helios_core_facility",
+   "detail": "helios_core_facility, ranked 363 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://labcommons-stockroom.rajathgadagkar.workers.dev",
+   "kind": "added",
+   "network": "https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom",
+   "detail": "vanguard_biosafety_stockroom, ranked 364 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://labcommons.rajathgadagkar.workers.dev",
+   "kind": "added",
+   "network": "https://labcommons.rajathgadagkar.workers.dev/labcommons_desk",
+   "detail": "labcommons_desk, ranked 368 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://mi-cole-2030.vercel.app",
+   "kind": "added",
+   "network": "https://mi-cole-2030.vercel.app/school_planner",
+   "detail": "school_planner, ranked 457 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://mrkeltron.github.io",
+   "kind": "added",
+   "network": "https://mrkeltron.github.io/toneage-agent/toneage_agent",
+   "detail": "toneage_agent, ranked 333 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev",
+   "kind": "added",
+   "network": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle",
+   "detail": "mzigo_oracle, ranked 564 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://panzertg.github.io",
+   "kind": "added",
+   "network": "https://panzertg.github.io/release-pulse-desk/release_pulse_desk",
+   "detail": "release_pulse_desk, ranked 334 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://pattern-atlas-omega.vercel.app",
+   "kind": "added",
+   "network": "https://pattern-atlas-omega.vercel.app/pattern_atlas",
+   "detail": "pattern_atlas, ranked 402 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://pide-el-expediente.vercel.app",
+   "kind": "added",
+   "network": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+   "detail": "pide_el_expediente, ranked 458 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://plateletflow-central.vercel.app",
+   "kind": "added",
+   "network": "https://plateletflow-central.vercel.app/plateletflow_central",
+   "detail": "plateletflow_central, ranked 220 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://plateletflow-partner-network.vercel.app",
+   "kind": "added",
+   "network": "https://plateletflow-partner-network.vercel.app/partner_hospital_network",
+   "detail": "partner_hospital_network, ranked 283 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://radar-natalidad-agents.vercel.app",
+   "kind": "added",
+   "network": "https://radar-natalidad-agents.vercel.app/radar_guide",
+   "detail": "radar_guide, ranked 284 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://remix-study-ai-3195.ai.studio",
+   "kind": "check-fixed",
+   "network": "https://remix-study-ai-3195.ai.studio/Study_AI_Tutor_Network",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://signalcheckerhq.org",
+   "kind": "added",
+   "network": "https://signalcheckerhq.org/assistant/signalcheckerhq_assistant",
+   "detail": "signalcheckerhq_assistant, ranked 462 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://statutory-rights-desk.github.io",
+   "kind": "added",
+   "network": "https://statutory-rights-desk.github.io/statutory_rights",
+   "detail": "statutory_rights, ranked 286 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://upidrop-agentic.pages.dev",
+   "kind": "added",
+   "network": "https://upidrop-agentic.pages.dev/upidrop_settlement",
+   "detail": "upidrop_settlement, ranked 362 of 568"
+  },
+  {
+   "date": "2026-12-23",
+   "origin": "https://zheniaterehanew-ui.github.io",
+   "kind": "added",
+   "network": "https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk",
+   "detail": "returnrights_desk, ranked 335 of 568"
+  },
   {
    "date": "2026-12-22",
    "origin": "https://design-drill-one.vercel.app",
