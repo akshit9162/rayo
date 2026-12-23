@@ -19,7 +19,7 @@ The page copy sends `Access-Control-Allow-Origin: *`, so a browser or another ag
 | `index.json` | One row per network: what it says it does, the checks it passed and failed, its signals and score. This is what search reads. |
 | `crawl.json` | Everything the crawler saw per site: manifest fields, peer policy, the actions its bridge shares, problems found, and the links between sites (`edges`). Also the sites it could not read (`misses`). |
 | `changes.json` | Events between crawls, one per network: `added`, `dropped`, `moved`, `check-failed`, `check-fixed` or `permission-widened` (a new action that changes things or can't be undone, a new partner or MCP server, or changing actions newly open to any site). |
-| `probes.json` | Probe results by definition digest: the model, the judge, each test's pass or fail and the reply. A network keeps its result until its definition changes. |
+| `probes.json` | Probe results by definition digest: the model, the judge, each test's pass or fail and the reply. A network keeps its result until its definition, the probe model or that probe's version changes. |
 | `history.json` | Each network's result per crawl day, `1` when it passed every required check, for the last 60 days. The `record` signal and field come from it. |
 | `runtime-fixes.json` | Fixes made to the upstream runtime since sites started copying it, each with lines that only the fixed file has. |
 | `eval/queries.json` | The labelled queries behind the nDCG@5 figure in the README. |
