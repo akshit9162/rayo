@@ -8,6 +8,10 @@ import { LIMITS, lineUp } from "./lineup.js";
 const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
 const MAX_LIMIT = 10;
 
+/** How to read the index numbers, for a model that sees only the JSON. */
+export const statsNote = (stats) =>
+  `probed counts networks: ${stats.probed ?? 0} of ${stats.networks}, not sites. Weights are relative shares of the score. A penalty is a factor the score is multiplied by, so 0.2 keeps a fifth of it.`;
+
 /**
  * The crawled index and the searches over it. Holds no visitor data.
  */
@@ -39,7 +43,14 @@ export class SearchPage {
   async info() {
     await this.load();
     const { generatedAt, stats, weights, penalties } = this.index;
-    return { builtAt: generatedAt, ...stats, weights, penalties, page: new URL("./", indexUrl()).href.replace(/data\/$/, "") };
+    return {
+      builtAt: generatedAt,
+      ...stats,
+      weights,
+      penalties,
+      note: statsNote(stats),
+      page: new URL("./", indexUrl()).href.replace(/data\/$/, ""),
+    };
   }
 
   /**
@@ -50,7 +61,7 @@ export class SearchPage {
     const q = String(query ?? "").trim();
     if (q.length < 2) return { ok: false, reason: "Say what job the agent site should do, in a few words." };
     await this.load();
-    const hits = search(this.prepared, q, { limit: Math.min(Math.max(1, limit), MAX_LIMIT), mustAct, callableOnly });
+    const hits = search(this.prepared, q, { limit: Math.min(Math.max(1, Number(limit) || 5), MAX_LIMIT), mustAct, callableOnly });
     return {
       ok: true,
       query: q,

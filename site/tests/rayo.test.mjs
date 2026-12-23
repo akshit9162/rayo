@@ -155,6 +155,7 @@ test("info reports the build time and counts", async () => {
   const info = await App.page.info();
   assert.equal(info.builtAt, INDEX.generatedAt);
   assert.equal(info.networks, 3);
+  assert.match(info.note, /of 3, not sites/);
 });
 
 // A page of sites that all do one job, for the comparison tests.
@@ -175,6 +176,11 @@ function refundPage() {
     ].map((n) => ({ ...n, checks: [...n.checks, check("cors", true)] })),
   });
 }
+
+test("a limit that is not a number falls back to the default, not to no results", async () => {
+  const r = await refundPage().search({ query: "flight refund", limit: "abc" });
+  assert.equal(r.results.length, 5);
+});
 
 test("the line-up is the three best sites, one per origin, none that failed a check", async () => {
   let links;

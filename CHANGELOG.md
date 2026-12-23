@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-24
+
+- The assistant on Rayo's page is ready sooner: its modules are preloaded and the globe starts after it. Before this, the challenge's Stage 1 check sometimes gave up on the API key field and failed the page.
+- "Hand it to the top agent" no longer hands a job to Rayo itself.
+- `get_index_info` says that `probed` counts networks and that penalties are factors.
+- `npm test` runs its tests on Windows, where it used to report zero tests and pass.
+
 ## 2026-12-22
 
 - The "grounded" probe (version 6) passes general background, such as where a city is or what a code stands for, and fails what only the site's tools could give: estimates, eligibility verdicts, the legal conditions for the visitor's case, and contacts or pages the instructions never name. On 50 saved replies labelled by a second Claude pass, the judge agrees with the label on 47 (version 4: 35 of 38 on the first 38). All 498 site definitions were probed again: grounded passes on 461.

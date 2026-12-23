@@ -76,7 +76,7 @@ export default function Home() {
       </header>
 
       <main id="main">
-        <Search top={top} stats={stats} graph={siteGraph(index)} brand={BRAND} />
+        <Search top={top} stats={stats} graph={siteGraph(index)} brand={BRAND} networkUrl={NETWORK_URL} />
 
         <section id="ranking" className="section container" aria-labelledby="ranking-title">
           <h2 id="ranking-title">Ranked on proof.</h2>

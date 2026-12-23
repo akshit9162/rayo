@@ -141,11 +141,13 @@ export function Search({
   stats,
   graph,
   brand,
+  networkUrl,
 }: {
   top: Row[];
   stats: { networks: number; sites: number; edges: number; built: string };
   graph: GlobeGraph;
   brand: string;
+  networkUrl: string;
 }) {
   const [board, setBoard] = useState<Board>({ kind: "top", rows: top });
   const [query, setQuery] = useState("");
@@ -170,6 +172,14 @@ export function Search({
       // Storage is blocked: the limits still hold for this visit.
     }
   }, [limits]);
+  // The globe's drawing holds up the assistant's startup on a slow device, so it waits,
+  // but not for ever: a stalled request can keep the assistant from ever settling.
+  const [assistantDone, setAssistantDone] = useState(false);
+  useEffect(() => {
+    const giveUp = setTimeout(() => setAssistantDone(true), 10_000);
+    void assistantEngine().then(() => setAssistantDone(true));
+    return () => clearTimeout(giveUp);
+  }, []);
   const [handoff, setHandoff] = useState("");
   const [handed, setHanded] = useState(0);
 
@@ -224,19 +234,21 @@ export function Search({
     setHandoff("");
     const rows = await run(job, mustAct, !handing);
     if (!handing || !rows) return;
-    if (!rows.length) {
+    // Rayo can match a job too, but it cannot hand a job to itself.
+    const others = rows.filter((r) => r.url !== networkUrl);
+    if (!others.length) {
       setHandoff(`No agent site in the index does “${job}” yet.`);
       boardRef.current?.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
       return;
     }
-    setHandoff(await (way === "compare" ? askTop(job) : handOff(rows[0], job)));
+    setHandoff(await (way === "compare" ? askTop(job) : handOff(others[0], job)));
     setHanded((n) => n + 1);
   }
 
   return (
     <>
       <section className="hero" aria-labelledby="hero-title">
-        <Globe graph={graph} />
+        {assistantDone && <Globe graph={graph} />}
         <div className="hero-center container">
           <h1 id="hero-title" className="logo">
             {brand}

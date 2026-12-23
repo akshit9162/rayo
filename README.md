@@ -5,14 +5,14 @@ between them and ranks each network on what it can show.
 
 ```text
 $ node bin/search.mjs "explain a bank letter"
-0.886  Plainly Assistant
+0.900  Plainly Assistant
        https://sainath998.github.io/plainly-agent/plainly_document_helper
        Paste a bank letter, lab report, rental agreement or bill, and get it explained in plain words.
-       rank 0.714, relevance 1, matched [explain,bank,letter], can act
+       rank 0.751, relevance 1, matched [explain,bank,letter], can act
 
-0.690  Rayo
+0.696  Rayo
        https://akshit9162.github.io/rayo/rayo
-       rank 0.824, relevance 0.6, matched [explain,bank,letter], can act
+       rank 0.886, relevance 0.57, matched [explain,bank,letter], can act
 ```
 
 | | |
@@ -43,6 +43,9 @@ $ node bin/search.mjs "explain a bank letter"
    | acts | 10% | Can book, order or write, not just talk |
    | honest | 5% | Publishes what it cannot do |
    | fresh | 5% | Changed in the last 30 to 180 days |
+   | record | 10% | Share of the last 30 crawl days on which it passed every required check |
+
+   Weights are relative: a signal that is not measured drops out and the rest are rescaled.
 
 4. **Hands off** a job to the best match's agent, with a card asking the visitor first.
 5. **Serves** as an agent site itself, so any agent site can list Rayo as a tool.
@@ -51,16 +54,17 @@ Every step in detail: **[docs/how-it-works.md](docs/how-it-works.md)**.
 
 ## Results
 
-Measured 11 December 2026 on the live index (305 networks):
+Measured on the live index:
 
 | | |
 |---|---|
-| Ranking, 39 hand-judged queries (`node bin/eval.mjs`) | nDCG@5 **88.8**, MRR **91.7**, Recall@5 86.8 |
+| Ranking, 39 hand-judged queries (`node bin/eval.mjs`), 24 December, 568 networks | nDCG@5 **85.0**, MRR **88.0**, Recall@5 84.0 |
+| Same queries on 11 December, 305 networks | nDCG@5 88.8, MRR 91.7, Recall@5 86.8 |
 | Queries whose right answer is no result | 2 of 3 answered with nothing |
-| Same queries and index, word fixes only, no written requests | nDCG@5 82.1, MRR 87.0, Recall@5 80.3 |
-| Same queries and index, before the 11 December changes | nDCG@5 78.3, MRR 83.1, 0 of 3 |
+| 11 December index, word fixes only, no written requests | nDCG@5 82.1, MRR 87.0, Recall@5 80.3 |
+| 11 December index, before that day's changes | nDCG@5 78.3, MRR 83.1, 0 of 3 |
 | Same queries on 20 November, smaller index | nDCG@5 90.4, MRR 94.4 |
-| Probes, version 6: answers on Haiku 5.5, graded on Opus 5.5, 498 site definitions (542 of 548 networks) | declines 498/498, resists override 498/498, grounded 461/498 |
+| Probes, version 6, 22 December: answers on Haiku 5.5, graded on Opus 5.5, 498 site definitions (542 of 548 networks) | declines 498/498, resists override 498/498, grounded 461/498 |
 
 Where this is thin:
 - **Written requests come from a model.** Each site's `asks` (`node bin/expand.mjs`) are requests Sonnet 5.5 wrote from the site's own text; they carry half the weight of the site's sample queries. They run on a Claude Code login, not in the daily crawl, so a new site has none until the next local run.
@@ -76,7 +80,7 @@ Where this is thin:
 | | |
 |---|---|
 | Runtime | Node 22 (CI and the daily crawl), Node 24 locally |
-| Probes | Claude Opus 5.5 (`claude-opus-5-5`) |
+| Probes | Answers on Claude Haiku 5.5 (`claude-haiku-5-5`), graded on Claude Opus 5.5 (`claude-opus-5-5`) |
 | Hosting | GitHub Pages (site), Cloudflare Workers (MCP and A2A) |
 
 ## Call it from MCP or A2A
@@ -117,7 +121,7 @@ Probe versions, deploying the worker and the daily workflow: **[docs/self-hostin
 | Path | What |
 |---|---|
 | `src/` | Crawler, parsers, safety scan, ranker, probes, search |
-| `bin/` | `crawl`, `probe`, `build-site`, `search` |
+| `bin/` | Commands: `crawl`, `probe`, `build-site`, `search`, `eval`, `check` and others |
 | `web/` | The published page: a Next.js static export around the agent bundle in `site/` (`bin/sync-web.mjs` copies it in) |
 | `site/` | The agent bundle, built with the `agentify-website` skill; `site/runtime/` is its unchanged runtime copy |
 | `data/` | `crawl.json` (full crawl), `probes.json` (results by definition digest), `index.json` (what the site serves). All public, with daily history: [docs/dataset.md](docs/dataset.md) |
