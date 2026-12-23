@@ -83,7 +83,7 @@ Where this is thin:
 
 The same reads, plus `check_site`, are served by a Cloudflare Worker (`worker/`):
 
-- **MCP** (streamable HTTP, stateless): `https://rayo-agent.boond-shop.workers.dev/mcp`. Tools: `search_agentic_web`, `get_network_report`, `get_index_info`, `check_site`, and `get_report_card` / `verify_report` for [signed report cards](docs/report-cards.md). Requests that carry an `Origin` header are refused, as the MCP spec asks; browsers use the bridge instead.
+- **MCP** (streamable HTTP, stateless): `https://rayo-agent.boond-shop.workers.dev/mcp`. Tools: `search_agentic_web`, `get_network_report`, `get_index_info`, `search_webmcp_tools` (the [WebMCP directory](docs/webmcp-census.md#the-directory)), `check_site`, and `get_report_card` / `verify_report` for [signed report cards](docs/report-cards.md). Requests that carry an `Origin` header are refused, as the MCP spec asks; browsers use the bridge instead.
 - **A2A** (v0.3, JSON-RPC): card at `https://rayo-agent.boond-shop.workers.dev/.well-known/agent-card.json`. Send a job in plain words to search, or `check <site>` to check a site. Each reply has a text part and the full result as a data part.
 
 Deploy with `cd worker && npx wrangler deploy`. It reads the published `data/index.json` and keeps no state. Report cards need the `RAYO_SIGNING_KEY` secret, a private Ed25519 JWK.
