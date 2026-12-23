@@ -20,7 +20,7 @@ $ node bin/search.mjs "explain a bank letter"
 | Site | https://akshit9162.github.io/rayo/ |
 | Network URL | `https://akshit9162.github.io/rayo/rayo`, to call from your own agent site |
 | MCP / A2A | `https://rayo-agent.boond-shop.workers.dev/mcp` · [agent card](https://rayo-agent.boond-shop.workers.dev/.well-known/agent-card.json) |
-| Index | [`data/index.json`](data/index.json), 294 networks, rebuilt daily |
+| Index | [`data/index.json`](data/index.json), rebuilt daily: 568 networks on 524 sites on 23 December 2026 |
 
 ## The problem
 
