@@ -7,9 +7,11 @@ label=site-watch
 [ -s "$file" ] || exit 0
 gh label create "$label" --color 0E8A16 --description "Changes Rayo saw on a watched site" 2>/dev/null || true
 jq -c '.[]' "$file" | while read -r alert; do
-  origin=$(echo "$alert" | jq -r .origin)
-  mentions=$(echo "$alert" | jq -r '.handles | map("@" + .) | join(" ")')
-  lines=$(echo "$alert" | jq -r '.events[] | "- **\(.kind)** \(.network): \(.detail)"')
+  origin=$(printf '%s\n' "$alert" | jq -r .origin)
+  mentions=$(printf '%s\n' "$alert" | jq -r '.handles | map("@" + .) | join(" ")')
+  # network and detail are third-party text: only the watch.json handles may be live mentions.
+  lines=$(printf '%s\n' "$alert" | jq -r 'def safe: gsub("\\\\"; "\\\\") | gsub("&"; "&amp;") | gsub("@"; "@\u200b") | gsub("<"; "&lt;") | gsub("\\["; "\\[") | gsub("[\r\n]+"; " ");
+    .events[] | "- **\(.kind)** \(.network | safe): \(.detail | safe)"')
   body="$mentions Rayo's crawl on $(date -u +%F) saw:
 
 $lines

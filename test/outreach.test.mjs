@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { addedBy, findings, notes, repoOf } from "../src/outreach.mjs";
+import { seedsFromList } from "../src/seeds.mjs";
 
 const check = (id, pass, detail = "x") => ({ id, pass, detail });
 const index = {
@@ -12,9 +13,10 @@ const index = {
   misses: [{ base: "https://dan.github.io/", sources: ["list"], status: 404, error: "HTTP 404" }],
 };
 
-test("repoOf: crawl source first, then github.io addresses", () => {
+test("repoOf: the address first, then a single crawl source", () => {
   assert.equal(repoOf("https://x.example/", ["list", "github:o/r"]), "o/r");
   assert.equal(repoOf("https://ann.github.io/pizza/"), "ann/pizza");
+  assert.equal(repoOf("https://ann.github.io/pizza/", ["github:ann/ann.github.io"]), "ann/ann.github.io");
   assert.equal(repoOf("https://dan.github.io/"), "dan/dan.github.io");
   assert.equal(repoOf("https://x.example/", ["pr:#3"]), null);
 });
@@ -106,4 +108,53 @@ test("a dead address seen only on old PR branches is not reported", () => {
   const miss = { base: "https://old.example/", sources: ["pr:#40", "pr:#41"], status: 402 };
   assert.equal(findings({ networks: [], misses: [miss] }).length, 0);
   assert.equal(findings({ networks: [], misses: [miss] }, { adders: new Map([["https://old.example/", 41]]) }).length, 1);
+});
+
+const fails = (site, sources = [], detail = "x") => ({ site, url: site, name: "N", sources, checks: [check("manifest", false, detail)] });
+const found = (...networks) => findings({ networks, misses: [] });
+
+test("a site in the ledger is not written to again under another target; one target in two spellings gets one note", () => {
+  const f = found(fails("https://shop.example/", ["github:owner/shop"]));
+  assert.equal(notes(f, { date: "d", contacted: [{ to: "pr#7", sites: ["https://shop.example/"] }] }).length, 0);
+  const two = found(fails("https://foo.github.io/bar/"), fails("https://shop2.example/", ["github:Foo/Bar"]));
+  const n = notes(two, { date: "d" });
+  assert.equal(n.length, 1);
+  assert.equal(n[0].sites.length, 2);
+});
+
+test("a github source cannot claim a site whose address names its repo; two claimants name nobody", () => {
+  assert.equal(repoOf("https://ann.github.io/lab/", ["github:stranger/fork"]), "ann/lab");
+  assert.equal(repoOf("https://v.example/", ["github:attacker/x", "github:victim/site"]), null);
+  assert.equal(repoOf("https://v.example/", ["github:victim/site", "github:Victim/Site"]), "Victim/Site");
+});
+
+test("a link does not route a note across owners under co.uk or a shared host", () => {
+  for (const [a, b] of [["alice.co.uk", "bob.co.uk"], ["alice.blogspot.com", "bob.blogspot.com"], ["alice.blogspot.co.uk", "bob.blogspot.co.uk"], ["alice.gitlab.io", "bob.gitlab.io"], ["alice.hf.space", "bob.hf.space"]]) {
+    const f = found(fails(`https://${a}/`, ["github:alice/site"]), fails(`https://${b}/`, [`link:https://${a}/`]));
+    assert.equal(f[1].to, null, b);
+  }
+});
+
+test("third-party text in a note cannot mention, link or add HTML; Rayo's advice reads unchanged", () => {
+  const [bad] = notes(found(fails("https://m.example/", ["github:o/r"], "@octocat ![x](https://evil.example/t.png) <h1> `c` &#64;hubot\\[y](z)\n# head")), { date: "d" });
+  assert.ok(bad.body.includes("@\u200boctocat \\!\\[x\\](https://evil.example/t.png) \\<h1> \\`c\\` \\&#64;hubot\\\\\\[y\\](z) # head."));
+  const advice = { networks: [{ ...fails("https://m.example/", ["github:o/r"]), checks: [check("cors", false, "none"), check("live_for_callers", false, "does not answer"), check("honest", false)] }], misses: [] };
+  const [ok] = notes(findings(advice), { date: "d" });
+  assert.match(ok.body, /with "Access-Control-Allow-Origin: \*" so agents on other sites/);
+  assert.match(ok.body, /sends the "ready" message.*bridge\/action-bridge\.html/);
+  assert.doesNotMatch(ok.body, /\\|\u200b/);
+  const [url] = notes(found(fails("https://m.example/", ["github:o/r"], "see https://cdn.example/gh/a/b@main/x.json")), { date: "d" });
+  assert.match(url.body, /https:\/\/cdn\.example\/gh\/a\/b%40main\/x\.json/);
+});
+
+test("a site URL cannot close Rayo's link, open its own or mention", () => {
+  const [n] = notes(found(fails("https://m.example/@octocat/)[x](https://evil.example)/", ["github:o/r"])), { date: "d" });
+  const line = n.body.split("\n").find((l) => l.startsWith("- https://m.example/"));
+  assert.ok(line.startsWith("- https://m.example/%40octocat/%29%5Bx%5D%28https://evil.example%29/: "));
+  assert.equal(line.match(/\]\(/g).length, 1);
+  assert.match(line, /\[Check it now\]\([^()]*#check\)$/);
+});
+
+test("one unparsable URL in a list line skips only that URL", () => {
+  assert.deepEqual(seedsFromList("| a | https://good.example/ |\n| b | https://%zz/ |").map((s) => s.base), ["https://good.example/"]);
 });
