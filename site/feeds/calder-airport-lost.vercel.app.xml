@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/calder-airport-lost.vercel.app.xml</id>
+  <title>Rayo: changes for https://calder-airport-lost.vercel.app</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/calder-airport-lost.vercel.app.xml"/>
+  <link href="https://calder-airport-lost.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/calder-airport-lost.vercel.app.xml#2026-12-24-added-https://calder-airport-lost.vercel.app/calder_airport_desk</id>
+    <title>Added to Rayo: https://calder-airport-lost.vercel.app</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://calder-airport-lost.vercel.app/calder_airport_desk"/>
+    <summary>calder_airport_desk, ranked 553 of 607</summary>
+  </entry>
+</feed>

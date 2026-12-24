@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/check-before-you-pay.vercel.app.xml</id>
+  <title>Rayo: changes for https://check-before-you-pay.vercel.app</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/check-before-you-pay.vercel.app.xml"/>
+  <link href="https://check-before-you-pay.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/check-before-you-pay.vercel.app.xml#2026-12-24-added-https://check-before-you-pay.vercel.app/before_you_pay</id>
+    <title>Added to Rayo: https://check-before-you-pay.vercel.app</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://check-before-you-pay.vercel.app/before_you_pay"/>
+    <summary>before_you_pay, ranked 348 of 607</summary>
+  </entry>
+</feed>

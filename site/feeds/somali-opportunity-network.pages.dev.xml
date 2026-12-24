@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/somali-opportunity-network.pages.dev.xml</id>
   <title>Rayo: changes for https://somali-opportunity-network.pages.dev</title>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/somali-opportunity-network.pages.dev.xml"/>
   <link href="https://somali-opportunity-network.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/somali-opportunity-network.pages.dev.xml#2026-12-24-permission-widened-https://somali-opportunity-network.pages.dev/somali_opportunity_network</id>
+    <title>Can do more: https://somali-opportunity-network.pages.dev</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://somali-opportunity-network.pages.dev/somali_opportunity_network"/>
+    <summary>new action that changes things: save_opportunity; its changing actions are now open to any site</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/somali-opportunity-network.pages.dev.xml#2026-12-20-added-https://somali-opportunity-network.pages.dev/somali_opportunity_network</id>
     <title>Added to Rayo: https://somali-opportunity-network.pages.dev</title>

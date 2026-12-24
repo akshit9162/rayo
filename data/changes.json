@@ -1,6 +1,349 @@
 {
- "updated": "2026-12-23T10:13:21.993Z",
+ "updated": "2026-12-24T10:29:44.128Z",
  "events": [
+  {
+   "date": "2026-12-24",
+   "origin": "https://agentcontract-orchid-79059d8.pages.dev",
+   "kind": "added",
+   "network": "https://agentcontract-orchid-79059d8.pages.dev/pickup-baseline/store",
+   "detail": "store, ranked 497 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://aiko.guildstreet.site",
+   "kind": "added",
+   "network": "https://aiko.guildstreet.site/aiko_agent",
+   "detail": "aiko_agent, ranked 344 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://arbazk07.github.io",
+   "kind": "added",
+   "network": "https://arbazk07.github.io/scopeshield-agentic-web/scopeshield_desk",
+   "detail": "scopeshield_desk, ranked 347 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://bluecab-lost.vercel.app",
+   "kind": "added",
+   "network": "https://bluecab-lost.vercel.app/bluecab_desk",
+   "detail": "bluecab_desk, ranked 345 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://broomwagon.pages.dev",
+   "kind": "added",
+   "network": "https://broomwagon.pages.dev/broomwagon",
+   "detail": "broomwagon, ranked 171 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://calder-airport-lost.vercel.app",
+   "kind": "added",
+   "network": "https://calder-airport-lost.vercel.app/calder_airport_desk",
+   "detail": "calder_airport_desk, ranked 553 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://calder-metro-lost.vercel.app",
+   "kind": "added",
+   "network": "https://calder-metro-lost.vercel.app/calder_metro_desk",
+   "detail": "calder_metro_desk, ranked 554 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://cbam-rules-oracle.vercel.app",
+   "kind": "added",
+   "network": "https://cbam-rules-oracle.vercel.app/cbam_rules_oracle",
+   "detail": "cbam_rules_oracle, ranked 337 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://cdn.statically.io",
+   "kind": "added",
+   "network": "https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk",
+   "detail": "character_sheet_desk, ranked 535 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://check-before-you-pay.vercel.app",
+   "kind": "added",
+   "network": "https://check-before-you-pay.vercel.app/before_you_pay",
+   "detail": "before_you_pay, ranked 348 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://claimlens-web.github.io",
+   "kind": "permission-widened",
+   "network": "https://claimlens-web.github.io/claimlens",
+   "detail": "now contacts montbaga.github.io"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://fairdrop.zerobots.network",
+   "kind": "added",
+   "network": "https://fairdrop.zerobots.network/fair_drop",
+   "detail": "fair_drop, ranked 601 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://fernhollow-bank-demo.pages.dev",
+   "kind": "added",
+   "network": "https://fernhollow-bank-demo.pages.dev/fernhollow_bank",
+   "detail": "fernhollow_bank, ranked 248 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://first-hour-help.pages.dev",
+   "kind": "added",
+   "network": "https://first-hour-help.pages.dev/first_hour",
+   "detail": "first_hour, ranked 382 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://fjordmetal-mill.vercel.app",
+   "kind": "added",
+   "network": "https://fjordmetal-mill.vercel.app/fjordmetal_mill",
+   "detail": "fjordmetal_mill, ranked 338 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://gek1t.github.io",
+   "kind": "added",
+   "network": "https://gek1t.github.io/creditbridge/creditbridge_workbench",
+   "detail": "creditbridge_workbench, ranked 350 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://hk-cognizant-agenticweb.fly.dev",
+   "kind": "added",
+   "network": "https://hk-cognizant-agenticweb.fly.dev/lh/like_her",
+   "detail": "like_her, ranked 475 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://hk-cognizant-agenticweb.fly.dev",
+   "kind": "added",
+   "network": "https://hk-cognizant-agenticweb.fly.dev/source_checker",
+   "detail": "source_checker, ranked 476 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://jp.guildstreet.site",
+   "kind": "added",
+   "network": "https://jp.guildstreet.site/jp_agent",
+   "detail": "jp_agent, ranked 556 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://kettle-ghat-50.pages.dev",
+   "kind": "added",
+   "network": "https://kettle-ghat-50.pages.dev/kettle_ghat_50",
+   "detail": "kettle_ghat_50, ranked 279 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://lostline.vercel.app",
+   "kind": "added",
+   "network": "https://lostline.vercel.app/lostline",
+   "detail": "lostline, ranked 477 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://mendby.pages.dev",
+   "kind": "added",
+   "network": "https://mendby.pages.dev/mendby",
+   "detail": "mendby, ranked 384 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://mina.guildstreet.site",
+   "kind": "added",
+   "network": "https://mina.guildstreet.site/mina_agent",
+   "detail": "mina_agent, ranked 557 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://mrabhigyan.github.io",
+   "kind": "added",
+   "network": "https://mrabhigyan.github.io/verdict-sla/verdict_sla",
+   "detail": "verdict_sla, ranked 352 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev",
+   "kind": "check-fixed",
+   "network": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle",
+   "detail": "manifest passes again"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev",
+   "kind": "check-fixed",
+   "network": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev",
+   "kind": "check-fixed",
+   "network": "https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle",
+   "detail": "cors passes again"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://news.packetwraith.site",
+   "kind": "added",
+   "network": "https://news.packetwraith.site/agent_news",
+   "detail": "agent_news, ranked 460 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://news.packetwraith.site",
+   "kind": "dropped",
+   "network": "https://news.packetwraith.site/altera_news",
+   "detail": "no longer linked from any crawled site or seed"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://nilgai-coast-113.pages.dev",
+   "kind": "added",
+   "network": "https://nilgai-coast-113.pages.dev/nilgai_coast_113",
+   "detail": "nilgai_coast_113, ranked 546 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://northbridge-registrar.vercel.app",
+   "kind": "added",
+   "network": "https://northbridge-registrar.vercel.app/northbridge_registrar",
+   "detail": "northbridge_registrar, ranked 291 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://oja-corner-demo.theguynextdoor0210.workers.dev",
+   "kind": "added",
+   "network": "https://oja-corner-demo.theguynextdoor0210.workers.dev/oja_corner",
+   "detail": "oja_corner, ranked 481 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://opencbam-studio.vercel.app",
+   "kind": "added",
+   "network": "https://opencbam-studio.vercel.app/opencbam_studio",
+   "detail": "opencbam_studio, ranked 354 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://payrail-oracle.vercel.app",
+   "kind": "added",
+   "network": "https://payrail-oracle.vercel.app/payrail_oracle",
+   "detail": "payrail_oracle, ranked 293 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://pennyreed-demo.pages.dev",
+   "kind": "added",
+   "network": "https://pennyreed-demo.pages.dev/pennyreed",
+   "detail": "pennyreed, ranked 542 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://porden-merchant.vercel.app",
+   "kind": "check-fixed",
+   "network": "https://porden-merchant.vercel.app/merchant",
+   "detail": "safety passes again"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://pythonzjw.github.io",
+   "kind": "added",
+   "network": "https://pythonzjw.github.io/meetup-weave/meetup_weave",
+   "detail": "meetup_weave, ranked 356 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://remix-study-ai-3195.ai.studio",
+   "kind": "dropped",
+   "network": "https://remix-study-ai-3195.ai.studio/Study_AI_Tutor_Network",
+   "detail": "the crawl could not read https://remix-study-ai-3195.ai.studio/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://riverside-stadium-lost.vercel.app",
+   "kind": "added",
+   "network": "https://riverside-stadium-lost.vercel.app/riverside_stadium_desk",
+   "detail": "riverside_stadium_desk, ranked 555 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://sample-larkspur.pages.dev",
+   "kind": "added",
+   "network": "https://sample-larkspur.pages.dev/larkspur_repairs",
+   "detail": "larkspur_repairs, ranked 454 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://sample-tenant-door.pages.dev",
+   "kind": "added",
+   "network": "https://sample-tenant-door.pages.dev/door_times",
+   "detail": "door_times, ranked 480 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://sample-thriftwell.pages.dev",
+   "kind": "added",
+   "network": "https://sample-thriftwell.pages.dev/thriftwell_repairs",
+   "detail": "thriftwell_repairs, ranked 591 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://schultzenator.github.io",
+   "kind": "added",
+   "network": "https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab",
+   "detail": "dispatch_lab, ranked 357 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://shine-your-eye.theguynextdoor0210.workers.dev",
+   "kind": "added",
+   "network": "https://shine-your-eye.theguynextdoor0210.workers.dev/shine_your_eye",
+   "detail": "shine_your_eye, ranked 377 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://somali-opportunity-network.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+   "detail": "new action that changes things: save_opportunity; its changing actions are now open to any site"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://study-ai-3195.ai.studio",
+   "kind": "added",
+   "network": "https://study-ai-3195.ai.studio/Study_AI_Tutor_Network",
+   "detail": "Study_AI_Tutor_Network, ranked 165 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://tomas.guildstreet.site",
+   "kind": "added",
+   "network": "https://tomas.guildstreet.site/tomas_agent",
+   "detail": "tomas_agent, ranked 558 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://wispy-smoke-159a.nachotorres1996.workers.dev",
+   "kind": "added",
+   "network": "https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard",
+   "detail": "queryguard, ranked 503 of 607"
+  },
+  {
+   "date": "2026-12-24",
+   "origin": "https://zerobots.network",
+   "kind": "added",
+   "network": "https://zerobots.network/agentic/zerobots",
+   "detail": "zerobots, ranked 470 of 607"
+  },
   {
    "date": "2026-12-23",
    "origin": "https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app",

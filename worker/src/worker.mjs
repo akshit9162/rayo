@@ -3,6 +3,7 @@
 // page, the bridge, MCP and A2A) gets the same answers. check_site runs the crawl's checks on one site.
 import { SearchPage, statsNote } from "../../site/script.js";
 import { checkSite } from "../../src/check.mjs";
+import { searchTools } from "../../src/webmcp-directory.mjs";
 import { ALG, cardFor, keyId, publicJwk, signCard, sinceCard, verifyCard } from "../../src/card.mjs";
 import { readCapped } from "../../src/fetch.mjs";
 
@@ -32,6 +33,15 @@ const TOOLS = [
     name: "get_index_info",
     description: "When the index was built, how many sites, networks and links it holds, and the ranking weights and penalties.",
     inputSchema: { type: "object", additionalProperties: false, properties: {} },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: "search_webmcp_tools",
+    description: "Search the WebMCP tools that live web pages register for in-browser agents, such as \"search flights\". Returns up to 10 tools, best first, each with the page that registers it, its description, and whether it says it only reads or has real effects. From Rayo's WebMCP census: one page load per site, so tools that appear only after a click are missing.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["query"], properties: {
+      query: { type: "string", minLength: 2, maxLength: 200, description: "The job in a few plain words." },
+      limit: { type: "integer", minimum: 1, maximum: 10 },
+    } },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
@@ -119,6 +129,15 @@ async function page(env) {
   return p;
 }
 
+let directoryCache = null;
+async function webmcpDirectory(env) {
+  if (directoryCache && Date.now() - directoryCache.at < INDEX_TTL_MS) return directoryCache.dir;
+  const r = await fetch(new URL("data/webmcp-directory.json", env.SITE), { cf: { cacheTtl: 600 } });
+  if (!r.ok) throw new Error(`the WebMCP directory answered HTTP ${r.status}`);
+  directoryCache = { at: Date.now(), dir: await r.json() };
+  return directoryCache.dir;
+}
+
 // Public HTTPS GETs only, size-capped; a site's files are parsed, never echoed back.
 async function siteGet(url) {
   try {
@@ -152,6 +171,11 @@ async function sha256(text) {
 
 export async function callTool(env, name, args = {}) {
   if (name === "check_site") return checkSite(String(args.url ?? ""), siteReader(), { sha256 });
+  if (name === "search_webmcp_tools") {
+    const dir = await webmcpDirectory(env);
+    const limit = Math.min(10, Math.max(1, Number(args.limit) || 5));
+    return { builtAt: dir.generatedAt, results: searchTools(dir, String(args.query ?? ""), { limit }) };
+  }
   const p = await page(env);
   if (name === "search_agentic_web") return p.search(args);
   if (name === "get_network_report") return p.report(args);
@@ -195,7 +219,7 @@ async function mcp(request, env) {
       protocolVersion: MCP_VERSIONS.includes(asked) ? asked : MCP_VERSIONS[0],
       capabilities: { tools: { listChanged: false } },
       serverInfo: { name: "rayo", title: "Rayo: search the open agentic web", version: "1.0.0" },
-      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. get_report_card gives a signed card for one network that verify_report can check later. Everything here only reads.",
+      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. search_webmcp_tools finds tools that web pages register for in-browser agents. get_report_card gives a signed card for one network that verify_report can check later. Everything here only reads.",
     }));
   }
   if (method === "ping") return json(rpc(id, {}));
