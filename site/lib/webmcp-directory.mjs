@@ -6,6 +6,20 @@
 import { tokenize } from "./search.mjs";
 import { scanStrings } from "./safety.mjs";
 
+/**
+ * A tool's hints, read from both annotation shapes. The spec replaced the booleans
+ * readOnlyHint, consequentialHint and untrustedContentHint with effectHint ("none",
+ * "modifies", "consequential") and outputTrustHint ("untrusted"); sites use both.
+ */
+export function readHints(annotations) {
+  const a = annotations && typeof annotations === "object" ? annotations : {};
+  return {
+    readOnly: a.effectHint === "none" || a.readOnlyHint === true,
+    consequential: a.effectHint === "consequential" || a.consequentialHint === true,
+    untrusted: a.outputTrustHint === "untrusted" || a.untrustedContentHint === true,
+  };
+}
+
 const MAX_DESCRIPTION = 300;
 // One site registers 394 tools; past this many, a site's tools are a catalogue, not a list.
 const MAX_TOOLS = 40;
@@ -36,8 +50,8 @@ export function directory(census) {
       tools.push({
         name: t.name,
         description: description.slice(0, MAX_DESCRIPTION),
-        readOnly: t.annotations?.readOnlyHint === true,
-        consequential: t.annotations?.consequentialHint === true,
+        readOnly: readHints(t.annotations).readOnly,
+        consequential: readHints(t.annotations).consequential,
       });
       if (tools.length === MAX_TOOLS) break;
     }

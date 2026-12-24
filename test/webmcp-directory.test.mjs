@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { directory, searchTools } from "../src/webmcp-directory.mjs";
+import { directory, readHints, searchTools } from "../src/webmcp-directory.mjs";
 
 const tool = (name, description, annotations = null) => ({ name, description, annotations, inputSchema: {}, outputSchema: null, api: "x", shape: "flat", frame: "top" });
 
@@ -56,4 +56,17 @@ test("webmcp-directory: copies of one tool on several sites come up once", () =>
   const copy = { url: "https://fork.example/", ok: true, tools: [tool("book_room", "Book a hotel room for given dates.")] };
   const dir = directory({ ...census, sites: [...census.sites, copy] });
   assert.deepEqual(searchTools(dir, "book a hotel room").map((h) => h.site), ["https://fork.example/"]);
+});
+
+test("hints are read from effectHint and outputTrustHint as well as the old booleans", () => {
+  assert.deepEqual(readHints({ effectHint: "consequential" }), { readOnly: false, consequential: true, untrusted: false });
+  assert.deepEqual(readHints({ effectHint: "none", outputTrustHint: "untrusted" }), { readOnly: true, consequential: false, untrusted: true });
+  assert.deepEqual(readHints({ effectHint: "modifies" }), { readOnly: false, consequential: false, untrusted: false });
+  assert.deepEqual(readHints({ readOnlyHint: true, untrustedContentHint: true }), { readOnly: true, consequential: false, untrusted: true });
+  assert.deepEqual(readHints(null), { readOnly: false, consequential: false, untrusted: false });
+  const dir = directory({ sites: [{ url: "https://n.example", ok: true, tools: [
+    { name: "pay", description: "Pay an invoice.", annotations: { effectHint: "consequential" } },
+    { name: "list", description: "List invoices.", annotations: { effectHint: "none" } },
+  ] }] });
+  assert.deepEqual(dir.sites[0].tools.map((t) => [t.name, t.readOnly, t.consequential]), [["pay", false, true], ["list", true, false]]);
 });

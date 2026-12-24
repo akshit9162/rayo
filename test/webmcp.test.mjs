@@ -136,3 +136,14 @@ test("webmcp: the summary counts tools in frames and names registered in two fra
   assert.equal(s.sitesWithNameInTwoFrames, 1);
   assert.equal(s.sitesWithDuplicateNames, 1);
 });
+
+test("the census counts effectHint like the old boolean hints", () => {
+  const s = summarize([{ url: "https://e.example", ok: true, tools: [
+    { name: "delete_item", description: "Delete an item", inputSchema: {}, annotations: { effectHint: "consequential" } },
+    { name: "get_items", description: "List items", inputSchema: {}, annotations: { effectHint: "none", outputTrustHint: "untrusted" } },
+  ] }]);
+  assert.equal(s.consequentialHint, 1);
+  assert.equal(s.readOnlyHint, 1);
+  assert.equal(s.untrustedContentHint, 1);
+  assert.equal(s.looksConsequentialWithoutHint, 0);
+});

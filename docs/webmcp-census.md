@@ -19,7 +19,7 @@ The data files stay local, since they name sites beside the checks they fail.
 
 ## The directory
 
-`node bin/webmcp-census.mjs export` turns the census into `data/webmcp-directory.json`, which is public: each site that registered tools, and for each tool its name, description (cut at 300 characters) and whether it says it only reads (`readOnlyHint`) or has real effects (`consequentialHint`). It carries none of the census checks. A name comes once per site, at most 40 tools per site, and a tool whose text the safety scan flags as aimed at agents or rankers is left out.
+`node bin/webmcp-census.mjs export` turns the census into `data/webmcp-directory.json`, which is public: each site that registered tools, and for each tool its name, description (cut at 300 characters) and whether it says it only reads or has real effects. Both annotation shapes count: the current `effectHint` (`"none"`, `"consequential"`) and the older `readOnlyHint` and `consequentialHint` booleans that many sites still send. It carries none of the census checks. A name comes once per site, at most 40 tools per site, and a tool whose text the safety scan flags as aimed at agents or rankers is left out.
 
 ```shell
 node bin/search.mjs --webmcp "search flights"

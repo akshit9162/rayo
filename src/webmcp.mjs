@@ -2,6 +2,8 @@
 // the open questions in webmachinelearning/webmcp. Pure functions here; bin/webmcp-census.mjs
 // drives the browser.
 
+import { readHints } from "./webmcp-directory.mjs";
+
 // Runs before any page script. Stubs every WebMCP registration shape seen in the wild (the spec's
 // window.toolManager, the older navigator.modelContext) and records each call. A page or polyfill
 // that installs its own navigator.modelContext is wrapped, not replaced, so its calls are recorded
@@ -160,7 +162,7 @@ export function check(tool) {
     propCount: props.length,
     stringFields: strings.length,
     stringFieldsWithMaxLength: strings.filter((s) => Number.isFinite(s.maxLength)).length, // #359
-    annotations: a ? { readOnly: a.readOnlyHint === true, untrusted: a.untrustedContentHint === true, consequential: a.consequentialHint === true } : null, // #53
+    annotations: a ? readHints(a) : null, // #53, and effectHint / outputTrustHint
     looksConsequential: ACTS.test(tool.name) && !READS.test(tool.name),
     looksRead: READS.test(tool.name),
     outputSchemaMissing: tool.outputSchema == null,

@@ -217,7 +217,10 @@ if (cmd === "discover") await discover();
 else if (cmd === "scan") await scan();
 else if (cmd === "a11y") await a11y();
 else if (cmd === "export") {
-  const dir = directory(readJson("webmcp.json", { sites: [] }));
+  const census = readJson("webmcp.json");
+  // The census stays local; without it an export would replace the public list with an empty one.
+  if (!census?.sites?.length) { log("data/webmcp.json is missing or empty: run scan first"); process.exit(1); }
+  const dir = directory(census);
   writeJson("webmcp-directory.json", dir);
   log(`${dir.sites.length} sites, ${dir.sites.reduce((n, s) => n + s.tools.length, 0)} tools -> data/webmcp-directory.json`);
 } else { log("usage: node bin/webmcp-census.mjs discover|scan|a11y|export [--max N] [--limit N] [--url U]"); process.exit(2); }
