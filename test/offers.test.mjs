@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { compareOffers, hoursOf, numbersIn, unsupported } from "../src/offers.mjs";
+import { amountOf, compareOffers, hoursOf, numbersIn, unsupported } from "../src/offers.mjs";
 
 test("numbers are read the way people write them", () => {
   assert.deepEqual(numbersIn("€1,200.50 or 45, 60 and 2027-01-31"), [1200.5, 45, 60, 2027, 1, 31]);
@@ -56,4 +56,42 @@ test("prices in different currencies are not ranked", () => {
   const r = compareOffers([site("a", 1, "100 USD", { ...blank, price: "100", currency: "USD" }), site("b", 1, "90 EUR", { ...blank, price: "90", currency: "EUR" })], "cheapest");
   assert.equal(r.best, null);
   assert.match(r.note, /different or unstated currencies/);
+});
+
+test("a month counts only as a date, and never supports a price", () => {
+  assert.deepEqual(unsupported({ ...blank, price: "$5" }, "We may take 3 days."), ["price"]);
+  assert.deepEqual(unsupported({ ...blank, validUntil: "05" }, "We may take 3 days."), ["validUntil"]);
+  assert.deepEqual(unsupported({ ...blank, validUntil: "03, 12" }, "Our marinara, marketing 7: you decide 9."), ["validUntil"]);
+  for (const reply of ["until 31 January 2027", "until Jan 31", "until 31st of Jan.", "from January 2027"]) {
+    assert.deepEqual(unsupported({ ...blank, validUntil: "01" }, reply), [], reply);
+    assert.deepEqual(unsupported({ ...blank, price: "$1" }, reply), ["price"], reply);
+  }
+  assert.deepEqual(unsupported({ ...blank, validUntil: "05" }, "It may vary. Marked 7."), ["validUntil"]);
+});
+
+test("grouped numbers are read whole", () => {
+  assert.deepEqual(numbersIn("₹1,20,000"), [120000]);
+  assert.deepEqual(numbersIn("1.200,50 € or 1.200.000"), [1200.5, 1200000]);
+  assert.deepEqual(numbersIn("1 200, 1\u00a0200,50, 1\u202f200 and 1\u2009200"), [1200, 1200.5, 1200, 1200]);
+  assert.deepEqual(numbersIn("45.50, 3,5 on Jan 31 2027"), [45.5, 3, 5, 31, 2027]);
+  assert.deepEqual(numbersIn("1.200"), [1.2]);
+});
+
+test("the amount is the number beside the currency, or nothing when unclear", () => {
+  assert.equal(amountOf("2 pizzas for $30"), 30);
+  assert.equal(amountOf("Rs. 500 for 2 hours"), 500);
+  assert.equal(amountOf("10-20 USD"), 10);
+  assert.equal(amountOf("1 200 EUR"), 1200);
+  assert.equal(amountOf("30"), 30);
+  assert.equal(amountOf("30 for 2 nights"), null);
+  assert.equal(amountOf("45,50 €"), null);
+  assert.equal(amountOf("1.200 €"), null);
+});
+
+test("currency marks in the price stand in for an unstated currency", () => {
+  const rank = (a, b, currency = "not stated") => compareOffers([site("a", 1, a, { ...blank, price: a, currency }), site("b", 1, b, { ...blank, price: b })], "cheapest");
+  assert.match(rank("$100", "₹900").note, /different or unstated currencies/);
+  assert.match(rank("$100", "900").note, /different or unstated currencies/);
+  assert.equal(rank("100", "90").best.slot, "b");
+  assert.equal(rank("100", "$90", "USD").best.slot, "b");
 });
