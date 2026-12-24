@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/cdn.statically.io.xml</id>
   <title>Rayo: changes for https://cdn.statically.io</title>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/cdn.statically.io.xml"/>
   <link href="https://cdn.statically.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/cdn.statically.io.xml#2026-12-24-added-https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk</id>
+    <title>Added to Rayo: https://cdn.statically.io</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk"/>
+    <summary>character_sheet_desk, ranked 535 of 607</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/cdn.statically.io.xml#2026-12-16-added-https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk</id>
     <title>Added to Rayo: https://cdn.statically.io</title>

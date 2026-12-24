@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/tomas.guildstreet.site.xml</id>
+  <title>Rayo: changes for https://tomas.guildstreet.site</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/tomas.guildstreet.site.xml"/>
+  <link href="https://tomas.guildstreet.site"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/tomas.guildstreet.site.xml#2026-12-24-added-https://tomas.guildstreet.site/tomas_agent</id>
+    <title>Added to Rayo: https://tomas.guildstreet.site</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://tomas.guildstreet.site/tomas_agent"/>
+    <summary>tomas_agent, ranked 558 of 607</summary>
+  </entry>
+</feed>

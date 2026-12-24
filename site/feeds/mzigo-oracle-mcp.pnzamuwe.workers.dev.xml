@@ -2,9 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/mzigo-oracle-mcp.pnzamuwe.workers.dev.xml</id>
   <title>Rayo: changes for https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/mzigo-oracle-mcp.pnzamuwe.workers.dev.xml"/>
   <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/mzigo-oracle-mcp.pnzamuwe.workers.dev.xml#2026-12-24-check-fixed-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
+    <title>Check fixed: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle"/>
+    <summary>manifest passes again</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/mzigo-oracle-mcp.pnzamuwe.workers.dev.xml#2026-12-24-check-fixed-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
+    <title>Check fixed: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle"/>
+    <summary>definition passes again</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/mzigo-oracle-mcp.pnzamuwe.workers.dev.xml#2026-12-24-check-fixed-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
+    <title>Check fixed: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle"/>
+    <summary>cors passes again</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/mzigo-oracle-mcp.pnzamuwe.workers.dev.xml#2026-12-23-added-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
     <title>Added to Rayo: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>

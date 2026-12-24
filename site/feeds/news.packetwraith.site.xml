@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml</id>
   <title>Rayo: changes for https://news.packetwraith.site</title>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml"/>
   <link href="https://news.packetwraith.site"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml#2026-12-24-added-https://news.packetwraith.site/agent_news</id>
+    <title>Added to Rayo: https://news.packetwraith.site</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://news.packetwraith.site/agent_news"/>
+    <summary>agent_news, ranked 460 of 607</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml#2026-12-24-dropped-https://news.packetwraith.site/altera_news</id>
+    <title>Dropped from Rayo: https://news.packetwraith.site</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://news.packetwraith.site/altera_news"/>
+    <summary>no longer linked from any crawled site or seed</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/news.packetwraith.site.xml#2026-12-22-added-https://news.packetwraith.site/altera_news</id>
     <title>Added to Rayo: https://news.packetwraith.site</title>
