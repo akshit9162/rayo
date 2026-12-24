@@ -38,3 +38,10 @@ test("feeds escape text and do not change while a site is quiet", () => {
   assert.match(f, /<updated>2026-12-02T00:00:00Z<\/updated>/);
   assert.equal(feedName("https://a.example:8443"), "a.example-8443.xml");
 });
+
+test("a feed drops characters XML cannot hold and links only to http(s)", () => {
+  const e = { date: "2026-12-02", origin: "https://a.example", kind: "added", network: "javascript:alert(1)", detail: "a\u0001\u000b\ud800b\tc \u{1f355}" };
+  const feed = atomFeed([e], { title: "t", selfUrl: "https://r.example/a.xml", siteUrl: e.origin });
+  assert.match(feed, /<summary>ab\tc \u{1f355}<\/summary>/u);
+  assert.doesNotMatch(feed, /href="javascript:/);
+});

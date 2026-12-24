@@ -109,3 +109,14 @@ test("a network whose agent lists an undefined tool is refused, as the runtime r
   const broken = parseNetwork({ ...net, tools: net.tools.slice(0, 1) }, "front");
   assert.match(broken.problems[0], /refuses to run it: agents list website_read,/);
 });
+
+test("manifest: a name that leaves the site's folder is skipped, and at most 100 networks are read", () => {
+  const net = (name) => ({ name, front_man: "f", hocon: "n.json" });
+  const bad = ["https://victim.example/n", "//victim.example/n", "../n", "/n", "rag:v2", "javascript:alert(1)", "http://[", ".", 5, { toString: 1 }];
+  const m = parseManifest({ llm_router: {}, networks: [...bad, "<network_name>"].map(net) }, BASE);
+  assert.deepEqual(m.networks.map((n) => n.name), ["<network_name>"]);
+  assert.equal(m.problems.length, bad.length);
+  const many = parseManifest({ llm_router: {}, networks: Array.from({ length: 101 }, (_, i) => net(`n${i}`)) }, BASE);
+  assert.equal(many.networks.length, 100);
+  assert.match(many.problems[0], /lists 101 networks/);
+});

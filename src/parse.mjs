@@ -1,6 +1,9 @@
 // Pure parsers for the public files of an agent site. No network access here.
 
 const EFFECTS = new Set(["read", "write", "irreversible"]);
+// The most any real site lists is 13; each one costs a fetch with retries.
+const MAX_NETWORKS = 100;
+const MAX_EXPANDED = 200_000;
 
 /** The site base for a peer-network URL: everything up to the last path segment. */
 export function splitNetworkUrl(url) {
@@ -37,11 +40,20 @@ export function parseManifest(json, base) {
   const problems = [];
   if (!json || typeof json !== "object") return { networks: [], problems: ["manifest is not a JSON object"] };
   const networks = [];
-  for (const n of Array.isArray(json.networks) ? json.networks : []) {
-    if (!n?.name) problems.push("a network has no name");
-    if (!n?.front_man) problems.push(`network ${n?.name ?? "?"} has no front_man`);
-    if (!n?.hocon) problems.push(`network ${n?.name ?? "?"} has no hocon`);
-    if (!n?.name) continue;
+  const listed = Array.isArray(json.networks) ? json.networks : [];
+  if (listed.length > MAX_NETWORKS) problems.push(`manifest lists ${listed.length} networks; only the first ${MAX_NETWORKS} are read`);
+  for (const n of listed.slice(0, MAX_NETWORKS)) {
+    const name = str(n?.name);
+    if (!name) problems.push("a network has no name");
+    if (!n?.front_man) problems.push(`network ${name || "?"} has no front_man`);
+    if (!n?.hocon) problems.push(`network ${name || "?"} has no hocon`);
+    if (!name) continue;
+    // The name becomes the network's identity, so it must not reach another folder, origin or scheme.
+    const url = safeUrl(name, base);
+    if (!url?.startsWith(base) || url === base) {
+      problems.push(`network ${name} is not a name under the site's own folder; skipped`);
+      continue;
+    }
     let hoconUrl = null;
     try {
       hoconUrl = n.hocon ? new URL(n.hocon, base).href : null;
@@ -49,8 +61,8 @@ export function parseManifest(json, base) {
       problems.push(`network ${n.name} has an invalid hocon URL`);
     }
     networks.push({
-      name: n.name,
-      url: new URL(n.name, base).href,
+      name,
+      url,
       frontMan: n.front_man ?? null,
       hoconUrl,
       description: str(n.description),
@@ -94,7 +106,13 @@ export function frontInstructions(json, frontMan) {
   const agent = (Array.isArray(json?.tools) ? json.tools : []).find((t) => t?.name === frontMan);
   const text = str(agent?.instructions);
   const repl = json?.commondefs?.replacement_strings ?? {};
-  return text.replace(/\{([A-Za-z0-9_]+)\}/g, (m, k) => (typeof repl[k] === "string" ? repl[k] : m));
+  // A long value repeated many times would otherwise pass the longest string JavaScript can hold.
+  let left = MAX_EXPANDED;
+  return text.replace(/\{([A-Za-z0-9_]+)\}/g, (m, k) => {
+    const value = (typeof repl[k] === "string" ? repl[k] : m).slice(0, left);
+    left -= value.length;
+    return value;
+  }).slice(0, MAX_EXPANDED);
 }
 
 /** Every string in a JSON value, for scanning. */

@@ -7,6 +7,9 @@ import { createHash } from "node:crypto";
 import { splitNetworkUrl, normalizeBase, isCrawlable } from "./parse.mjs";
 import { visit } from "./visit.mjs";
 
+// Unrelated owners share these hosts by path, so one origin there does not mean one publisher.
+const SHARED_HOSTS = new Set(["cdn.jsdelivr.net", "raw.githubusercontent.com"]);
+
 const sha256 = (text) => createHash("sha256").update(text ?? "", "utf8").digest("hex");
 
 /** Retry when the host did not answer or failed on its side: up to `attempts` tries with backoff. */
@@ -63,7 +66,9 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, 
   for (let depth = 0; depth < maxLevels && level.size && sites.length < maxSites; depth++) {
     const bases = [...level.keys()].sort();
     for (const b of bases) seen.set(b, level.get(b));
-    const results = await mapLimit(bases, concurrency, (b) => visit(b, get, { sha256: async (t) => sha256(t) }));
+    // Status 200: whatever a site published broke the read, so it is not transient and nothing is carried over.
+    const results = await mapLimit(bases, concurrency, (b) => visit(b, get, { sha256: async (t) => sha256(t) })
+      .catch((e) => ({ miss: { status: 200, error: `unreadable: ${String(e?.message).slice(0, 120)}` } })));
     const next = new Map();
     for (const [i, base] of bases.entries()) {
       const sources = [...seen.get(base)].sort();
@@ -89,7 +94,7 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, 
       }
       // Hosts with rewrites serve one manifest under several paths; the first base in sorted order wins.
       const digests = (s) => s.networks.map((n) => `${n.name}:${n.digest}`).sort().join(",");
-      const twin = sites.find((s) => s.base === r.site.base || (s.origin === r.site.origin
+      const twin = sites.find((s) => s.base === r.site.base || (s.origin === r.site.origin && !SHARED_HOSTS.has(new URL(s.origin).hostname)
         && (s.manifestDigest === r.site.manifestDigest || (r.site.networks.length && digests(s) === digests(r.site)))));
       if (twin) {
         twin.sources = [...new Set([...twin.sources, ...sources])].sort();
