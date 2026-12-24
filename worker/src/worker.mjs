@@ -134,13 +134,24 @@ async function siteGet(url) {
   }
 }
 
+// A Worker has 128 MB, and one small manifest can name 100 definitions of 2 MB each.
+function siteReader(max = 10_000_000) {
+  let read = 0;
+  return async (url) => {
+    if (read > max) return { ok: false, status: 0, finalUrl: url, error: "the site is too large" };
+    const r = await siteGet(url);
+    read += r.text?.length ?? 0;
+    return r;
+  };
+}
+
 async function sha256(text) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text ?? ""));
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 export async function callTool(env, name, args = {}) {
-  if (name === "check_site") return checkSite(String(args.url ?? ""), siteGet, { sha256 });
+  if (name === "check_site") return checkSite(String(args.url ?? ""), siteReader(), { sha256 });
   const p = await page(env);
   if (name === "search_agentic_web") return p.search(args);
   if (name === "get_network_report") return p.report(args);
@@ -235,7 +246,8 @@ async function a2aReply(env, message) {
   const checkUrl = data?.checkSite ?? text.match(/^check\s+((?:https?:\/\/)?[a-z0-9-]+(?:\.[a-z0-9-]+)+\S*)/i)?.[1];
   const [name, args] = checkUrl
     ? ["check_site", { url: checkUrl }]
-    : ["search_agentic_web", { query: data?.query ?? text, limit: data?.limit ?? 5 }];
+    // A chat message may be longer than the tool's query limit; its start is searched.
+    : ["search_agentic_web", { query: data?.query ?? text.slice(0, 200), limit: data?.limit ?? 5 }];
   const reason = invalid(name, args);
   const out = reason ? { ok: false, reason } : await callTool(env, name, args);
   let summary;

@@ -115,11 +115,17 @@ test("arguments outside the tool's inputSchema are refused before it runs", asyn
     assert.equal(result.isError, true, name);
     assert.match(result.structuredContent.reason, /must|required|unknown/);
   }
-  for (const part of [{ kind: "text", text: long }, { kind: "text", text: `check e.example/${long}` }, { kind: "data", data: { checkSite: { toString: 1 } } }]) {
+  for (const part of [{ kind: "data", data: { query: long } }, { kind: "text", text: `check e.example/${long}` }, { kind: "data", data: { checkSite: { toString: 1 } } }]) {
     const r = await (await call("/a2a", { jsonrpc: "2.0", id: 1, method: "message/send", params: { message: { parts: [part] } } })).json();
     assert.match(r.result.parts[0].text, /must be/);
   }
   assert.equal((await tool("search_agentic_web", { query: "a", mustAct: null })).ok, false);
+});
+
+test("a chat message longer than the query limit is still searched", async () => {
+  const text = `order pizza ${"please ".repeat(60)}`;
+  const r = await (await call("/a2a", { jsonrpc: "2.0", id: 1, method: "message/send", params: { message: { parts: [{ kind: "text", text }] } } })).json();
+  assert.match(r.result.parts[0].text, /^1\. /);
 });
 
 test("a request body over 1 MB is not read to the end", async () => {
