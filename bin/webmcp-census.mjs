@@ -4,6 +4,8 @@
 //   node bin/webmcp-census.mjs scan [--limit N] [--url U]   load each seed, record its tools -> data/webmcp.json
 //   node bin/webmcp-census.mjs a11y [--limit N] [--url U]   reload sites with tools, record their accessibility
 //     tree, lang and declarative-form labels -> data/webmcp-a11y.json (see src/webmcp-a11y.mjs)
+//   node bin/webmcp-census.mjs export   data/webmcp.json -> data/webmcp-directory.json, the public list of
+//     each site's tools, with none of the census checks (see src/webmcp-directory.mjs)
 // One page load per site, with a 25 s budget. Tools registered only after a click or on another
 // route are not seen; the report says so.
 
@@ -14,6 +16,7 @@ import { join } from "node:path";
 import { RECORDER, DECLARATIVE, normalize, summarize, frameKind } from "../src/webmcp.mjs";
 import { readJson, writeJson } from "../src/store.mjs";
 import { DECLARATIVE_A11Y, measure, summarizeA11y } from "../src/webmcp-a11y.mjs";
+import { directory } from "../src/webmcp-directory.mjs";
 
 const args = process.argv.slice(2);
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
@@ -213,4 +216,8 @@ const cmd = args[0];
 if (cmd === "discover") await discover();
 else if (cmd === "scan") await scan();
 else if (cmd === "a11y") await a11y();
-else { log("usage: node bin/webmcp-census.mjs discover|scan|a11y [--max N] [--limit N] [--url U]"); process.exit(2); }
+else if (cmd === "export") {
+  const dir = directory(readJson("webmcp.json", { sites: [] }));
+  writeJson("webmcp-directory.json", dir);
+  log(`${dir.sites.length} sites, ${dir.sites.reduce((n, s) => n + s.tools.length, 0)} tools -> data/webmcp-directory.json`);
+} else { log("usage: node bin/webmcp-census.mjs discover|scan|a11y|export [--max N] [--limit N] [--url U]"); process.exit(2); }

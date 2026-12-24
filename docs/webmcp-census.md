@@ -17,6 +17,16 @@ Limits: one page load per site, so tools registered after a click or on another 
 
 The data files stay local, since they name sites beside the checks they fail.
 
+## The directory
+
+`node bin/webmcp-census.mjs export` turns the census into `data/webmcp-directory.json`, which is public: each site that registered tools, and for each tool its name, description (cut at 300 characters) and whether it says it only reads (`readOnlyHint`) or has real effects (`consequentialHint`). It carries none of the census checks. A name comes once per site, at most 40 tools per site, and a tool whose text the safety scan flags as aimed at agents or rankers is left out.
+
+```shell
+node bin/search.mjs --webmcp "search flights"
+```
+
+Search matches words as the network search does, but a tool's text is a line or two, so a tool must cover 60% of the query's meaning (its words weighted by rarity, against 37% for networks) and score at least half the best match. Copies of one demo come up once. Both cutoffs were set by reading the results of a dozen queries, not on judged ones.
+
 ## First run, 2026-12-22
 
 More than 1,100 repos matched; with the awesome-webmcp sites, 728 URLs were live; 717 loaded; 303 registered at least one tool. 2,892 tools in all, median 5 per site. One site registers 394, so the figures count sites unless they say tools.
