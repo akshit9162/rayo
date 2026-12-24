@@ -191,11 +191,22 @@ test("a site that breaks the reader is a miss, and the other sites are still cra
 });
 
 test("a copy on a shared host does not replace the original", async () => {
-  for (const host of ["cdn.jsdelivr.net", "raw.githubusercontent.com"]) {
+  for (const host of ["cdn.jsdelivr.net", "raw.githubusercontent.com", "storage.googleapis.com"]) {
     const bases = [`https://${host}/attacker/copy/`, `https://${host}/victim/site/`];
     const r = await crawl({ seeds: seedsFor(...bases), fetcher: fakeGet({ ...oneNet(bases[0]), ...oneNet(bases[1]) }) });
     assert.deepEqual(r.sites.map((s) => s.base), bases);
   }
+});
+
+test("one site cannot fill the index file or queue thousands of sites", async () => {
+  const good = "https://good.example/", big = "https://big.example/", wide = "https://wide.example/";
+  const files = { ...oneNet(good), ...oneNet(big), ...oneNet(wide) };
+  files[`${big}agent-manifest.json`].networks[0].name = "n".repeat(250_000);
+  files[`${wide}agent-manifest.json`].allowed_peers = Array.from({ length: 1000 }, (_, i) => `https://h${i}.example/`);
+  const r = await crawl({ seeds: seedsFor(good, big, wide), fetcher: fakeGet(files), retry: { attempts: 1 } });
+  assert.deepEqual(r.sites.map((s) => s.base), [good, wide]);
+  assert.match(r.misses.find((m) => m.base === big).error, /too much/);
+  assert.equal(r.misses.length, 101);
 });
 
 test("a site that uses up its time budget is not fetched from again", async () => {

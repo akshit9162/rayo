@@ -8,7 +8,18 @@ import { splitNetworkUrl, normalizeBase, isCrawlable } from "./parse.mjs";
 import { visit } from "./visit.mjs";
 
 // Unrelated owners share these hosts by path, so one origin there does not mean one publisher.
-const SHARED_HOSTS = new Set(["cdn.jsdelivr.net", "raw.githubusercontent.com"]);
+const SHARED_HOSTS = new Set(["cdn.jsdelivr.net", "unpkg.com", "raw.githubusercontent.com", "raw.githack.com", "rawcdn.githack.com", "cdn.statically.io", "storage.googleapis.com", "s3.amazonaws.com"]);
+
+// Far above any real site (the largest record is 16 KB, the most links 22), so no one site can fill the index file or the crawl.
+const MAX_SITE_READ = 20_000_000;
+const MAX_RECORD = 200_000;
+const MAX_NEW_BASES = 100;
+
+/** Characters one site adds to crawl.json. Edges are summed first: each repeats its network's URL. */
+function recordSize({ site, edges }) {
+  const links = edges.reduce((n, e) => n + e.from.length + e.to.length, 0);
+  return links > MAX_RECORD ? links : links + JSON.stringify(site).length;
+}
 
 const sha256 = (text) => createHash("sha256").update(text ?? "", "utf8").digest("hex");
 
@@ -47,7 +58,14 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, 
   // Without a budget, 100 definitions that time out hold one worker for over an hour.
   const budgeted = () => {
     const end = Date.now() + siteBudgetMs;
-    return async (url) => (Date.now() < end ? get(url) : { ok: false, status: 0, finalUrl: url, error: "the site took too long" });
+    let read = 0;
+    return async (url) => {
+      const error = Date.now() >= end ? "the site took too long" : read > MAX_SITE_READ ? "the site is too large" : null;
+      if (error) return { ok: false, status: 0, finalUrl: url, error };
+      const r = await get(url);
+      read += r.text?.length ?? 0;
+      return r;
+    };
   };
   const prevNetworks = new Map((previous?.sites ?? []).flatMap((s) => s.networks.map((n) => [n.url, n])));
   const prevEdges = previous?.edges ?? [];
@@ -73,6 +91,7 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, 
     for (const b of bases) seen.set(b, level.get(b));
     // Status 200: whatever a site published broke the read, so it is not transient and nothing is carried over.
     const results = await mapLimit(bases, concurrency, (b) => visit(b, budgeted(), { sha256: async (t) => sha256(t) })
+      .then((r) => (r.site && recordSize(r) > MAX_RECORD ? { miss: { status: 200, error: "the site publishes too much to index" } } : r))
       .catch((e) => ({ miss: { status: 200, error: `unreadable: ${String(e?.message).slice(0, 120)}` } })));
     const next = new Map();
     for (const [i, base] of bases.entries()) {
@@ -108,13 +127,14 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, 
       if (sites.length >= maxSites) break;
       carryOver(r.site, prevNetworks);
       for (const n of r.site.networks.filter((x) => x.stale)) {
-        r.edges.push(...prevEdges.filter((e) => e.kind === "tool" && e.from === n.url));
+        r.edges = r.edges.concat(prevEdges.filter((e) => e.kind === "tool" && e.from === n.url));
       }
       sites.push({ ...r.site, sources });
       log(`site ${r.site.base} (${sources[0]})`);
+      const before = next.size;
       for (const e of r.edges) {
         edges.push(e);
-        add(next, e.kind === "tool" ? splitNetworkUrl(e.to).base : e.to, `${e.kind === "tool" ? "link" : "peer"}:${e.from}`);
+        if (next.size - before < MAX_NEW_BASES) add(next, e.kind === "tool" ? splitNetworkUrl(e.to).base : e.to, `${e.kind === "tool" ? "link" : "peer"}:${e.from}`);
       }
     }
     level = next;
