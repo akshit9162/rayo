@@ -2,7 +2,7 @@
 // Runs in Node (the crawl) and in the browser (the check page), so it imports nothing from Node;
 // the caller passes the fetcher and an async sha256.
 
-import { normalizeBase, isCrawlable, parseManifest, parseNetwork, parseLinks, parseBridgeActions, relativeImports, frontInstructions, allStrings } from "./parse.mjs";
+import { normalizeBase, isCrawlable, parseManifest, parseNetwork, parseLinks, parseBridgeActions, relativeImports, maskSource, frontInstructions, allStrings } from "./parse.mjs";
 import { scanStrings } from "./safety.mjs";
 import { verifyTrustRecord } from "./trust.mjs";
 
@@ -66,7 +66,9 @@ export async function visit(base, get, { sha256 }) {
     if (isCrawlable(origin) && !mcpOrigins.has(originOf(origin)[0])) edges.push({ from: realBase, to: normalizeBase(origin), kind: "peer" });
   }
   if (manifest.actions.bridge) {
-    const [bridge, answers] = await Promise.all([readBridge(manifest.actions.bridge, get), bridgeAnswers(manifest.actions.bridge, get)]);
+    const page = get(manifest.actions.bridge);
+    const once = (url) => (url === manifest.actions.bridge ? page : get(url));
+    const [bridge, answers] = await Promise.all([readBridge(manifest.actions.bridge, once), bridgeAnswers(manifest.actions.bridge, once)]);
     site.bridge = { ...bridge, answers };
   } else if (manifest.actions.agentTools.length) {
     site.bridge.answers = false; // It lists actions but names no bridge to reach them through.
@@ -76,23 +78,53 @@ export async function visit(base, get, { sha256 }) {
 
 /** Read the bridge's shared actions from its module source (never executed). */
 export async function readBridge(bridgePageUrl, get) {
-  const bm = await get(new URL("agent-manifest.json", bridgePageUrl).href);
-  const modRef = bm.ok && bm.json?.actions?.module;
-  if (!modRef) return { actions: [], publicCallers: false };
-  const mod = await get(new URL(modRef, bm.finalUrl).href);
-  if (!mod.ok || !mod.text) return { actions: [], publicCallers: false };
+  const unknown = { actions: [], publicCallers: false, unread: true };
+  const manifestUrl = resolve("agent-manifest.json", bridgePageUrl);
+  const bm = manifestUrl && (await get(manifestUrl));
+  if (!bm?.ok || !bm.json) return unknown;
+  const modRef = bm.json.actions?.module;
+  if (!modRef) {
+    const page = await get(bridgePageUrl);
+    const inline = parseBridgeActions([(page.ok && page.text) || ""]);
+    return inline.unread || inline.actions.some((a) => a.effect !== "read") ? unknown : { actions: [], publicCallers: false };
+  }
+  const modUrl = resolve(modRef, bm.finalUrl);
+  const mod = modUrl && (await get(modUrl));
+  if (!mod?.ok || !mod.text) return unknown;
   const sources = [mod.text];
-  for (const imp of relativeImports(mod.text, mod.finalUrl).slice(0, 6)) {
+  // Re-exports, full URLs, import() and minified imports are not followed.
+  const code = maskSource(mod.text);
+  const imports = new Set();
+  let unread = /(?<![\w$.#])import\s*\(/.test(code);
+  for (const m of code.matchAll(MODULE_REF)) {
+    const end = m.index + m[0].length - 1;
+    const ref = mod.text.slice(end - m[3].length, end); // The mask hides what a string says.
+    if (/^import\s/.test(m[1]) && /^\.{1,2}\//.test(ref)) imports.add(resolve(ref, mod.finalUrl));
+    else unread = true;
+  }
+  unread ||= imports.size > 6;
+  for (const imp of [...imports].slice(0, 6)) {
     const r = await get(imp);
     if (r.ok && r.text) sources.push(r.text);
+    else unread = true;
   }
-  return parseBridgeActions(sources);
+  return { ...parseBridgeActions(sources), ...(unread && { unread }) };
+}
+
+function resolve(ref, base) {
+  try {
+    return new URL(ref, base).href;
+  } catch {
+    return null;
+  }
 }
 
 // The message name the runtime waits for after it opens a partner's bridge page.
 const BRIDGE_PROTOCOL = "nsdeploy-actions-v1";
+// An import or export-from statement in masked source; elsewhere the word "from" before a quote is only text.
+const MODULE_REF = /(?:^[ \t]*|[;}]\s*)((?:import|export)\b\s?)(?:(?:(?!\b(?:import|export)\b)[^;=()])*?\bfrom)??\s*(["'])([^"']*)\2/gm;
 // Module references relativeImports() does not follow: packages, full URLs, re-exports, import().
-const UNFOLLOWED = /\b(?:import|from)\s*\(?\s*["'`](?!\.{1,2}\/)|\bexport\b[^;"'`]*\bfrom\s*["'`]|\bimport\s*\(/;
+const UNFOLLOWED = /\b(?:import|from)\s{0,300}(?:\(\s{0,300})?["'`](?!\.{1,2}\/)|\bexport\b(?:(?!\bexport\b)[^;"'`]){0,2000}\bfrom\s{0,300}["'`]|\bimport\s{0,300}\(/;
 
 /**
  * Does the bridge page speak the runtime's protocol? Read from its source, never executed.
@@ -103,12 +135,13 @@ export async function bridgeAnswers(pageUrl, get) {
   const page = await get(pageUrl);
   if (!page.ok || !page.text) return null;
   if (page.text.includes(BRIDGE_PROTOCOL)) return true;
-  let next = [...page.text.matchAll(/<script\b[^>]*\bsrc\s*=\s*["']([^"']+)["']/gi)].map((m) => new URL(m[1], page.finalUrl).href);
-  next.push(...relativeImports(page.text, page.finalUrl));
+  const scripts = [...page.text.matchAll(/<script\b(?:(?!<script\b)[^>]){0,2000}\bsrc\s{0,300}=\s{0,300}["']([^"']+)["']/gi)].map((m) => resolve(m[1], page.finalUrl));
+  // concat, not push(...): a hostile page can name more scripts than a call takes arguments.
+  let next = scripts.filter(Boolean).concat(relativeImports(page.text, page.finalUrl));
   const seen = new Set();
-  let unread = UNFOLLOWED.test(page.text);
+  let unread = scripts.includes(null) || UNFOLLOWED.test(page.text);
   for (let depth = 0; depth < 3 && next.length; depth++) {
-    const found = [];
+    let found = [];
     for (const url of next) {
       if (seen.has(url)) continue;
       if (seen.size >= 12) { unread = true; break; }
@@ -117,7 +150,7 @@ export async function bridgeAnswers(pageUrl, get) {
       if (!r.ok || !r.text) { unread = true; continue; }
       if (r.text.includes(BRIDGE_PROTOCOL)) return true;
       unread ||= UNFOLLOWED.test(r.text);
-      found.push(...relativeImports(r.text, r.finalUrl));
+      found = found.concat(relativeImports(r.text, r.finalUrl));
     }
     next = found;
   }

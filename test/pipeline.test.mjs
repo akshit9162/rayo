@@ -167,3 +167,61 @@ test("the index carries each network's track record, and a record of failures lo
   assert.match(after.record.text, /^passed 1 of the last 4 crawl days, passing since 2026-11-20/);
   assert.ok(after.score < before.score);
 });
+
+const fakeGet = (files) => async (url) => (url in files
+  ? { ok: true, status: 200, finalUrl: url, json: files[url], text: JSON.stringify(files[url]) }
+  : { ok: false, status: 404, finalUrl: url });
+const oneNet = (base) => ({
+  [`${base}agent-manifest.json`]: { llm_router: {}, networks: [{ name: "n", front_man: "f", hocon: "n.json" }] },
+  [`${base}n.json`]: { tools: [{ name: "f" }] },
+});
+const seedsFor = (...bases) => bases.map((base) => ({ base, source: "list" }));
+
+test("a site that breaks the reader is a miss, and the other sites are still crawled", async () => {
+  const good = "https://good.example/", evil = "https://evil.example/";
+  const files = { ...oneNet(good), ...oneNet(evil) };
+  files[`${evil}agent-manifest.json`].actions = { bridge: "b.html" };
+  files[`${evil}b.html`] = {};
+  files[`${evil}agent-manifest.json`].networks[0].front_man = { toString: 1 };
+  const previous = { sites: [{ base: evil, networks: [], sources: [] }], edges: [] };
+  const r = await crawl({ seeds: seedsFor(good, evil), fetcher: fakeGet(files), previous });
+  assert.deepEqual(r.sites.map((s) => s.base), [good]);
+  assert.deepEqual(r.misses.map((m) => [m.base, m.status]), [[evil, 200]]);
+  assert.match(r.misses[0].error, /^unreadable: /);
+});
+
+test("a copy on a shared host does not replace the original", async () => {
+  for (const host of ["cdn.jsdelivr.net", "raw.githubusercontent.com", "storage.googleapis.com"]) {
+    const bases = [`https://${host}/attacker/copy/`, `https://${host}/victim/site/`];
+    const r = await crawl({ seeds: seedsFor(...bases), fetcher: fakeGet({ ...oneNet(bases[0]), ...oneNet(bases[1]) }) });
+    assert.deepEqual(r.sites.map((s) => s.base), bases);
+  }
+});
+
+test("one site cannot fill the index file or queue thousands of sites", async () => {
+  const good = "https://good.example/", big = "https://big.example/", wide = "https://wide.example/";
+  const files = { ...oneNet(good), ...oneNet(big), ...oneNet(wide) };
+  files[`${big}agent-manifest.json`].networks[0].name = "n".repeat(250_000);
+  files[`${wide}agent-manifest.json`].allowed_peers = Array.from({ length: 1000 }, (_, i) => `https://h${i}.example/`);
+  const r = await crawl({ seeds: seedsFor(good, big, wide), fetcher: fakeGet(files), retry: { attempts: 1 } });
+  assert.deepEqual(r.sites.map((s) => s.base), [good, wide]);
+  assert.match(r.misses.find((m) => m.base === big).error, /too much/);
+  assert.equal(r.misses.length, 101);
+});
+
+test("a site that uses up its time budget is not fetched from again", async () => {
+  const base = "https://slow.example/";
+  const asked = [];
+  const manifest = { networks: [{ name: "n", front_man: "a", hocon: "n.json" }] };
+  const { sites } = await crawl({
+    seeds: [{ base, source: "a" }],
+    siteBudgetMs: 20,
+    fetcher: async (url) => {
+      asked.push(url);
+      await new Promise((r) => setTimeout(r, 40));
+      return { ok: true, status: 200, finalUrl: url, json: manifest, text: JSON.stringify(manifest) };
+    },
+  });
+  assert.deepEqual(asked, [base + "agent-manifest.json"]);
+  assert.match(sites[0].networks[0].problems.join(), /the site took too long/);
+});

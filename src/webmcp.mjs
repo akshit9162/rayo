@@ -105,7 +105,7 @@ function fromImperative(t, api, options) {
   return {
     api, shape: nlp ? "spec" : "flat",
     name: typeof t.name === "string" ? t.name : "",
-    title: src.title ?? null,
+    title: typeof src.title === "string" ? src.title : null,
     description: typeof src.description === "string" ? src.description : null,
     inputSchema: src.inputSchema ?? null,
     outputSchema: src.outputSchema ?? null,

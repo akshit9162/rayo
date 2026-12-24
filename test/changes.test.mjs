@@ -1,5 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { cpSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { atomFeed, diffIndex, feedName, mergeChanges } from "../src/changes.mjs";
 
 const pass = (ids, fail = []) => ["manifest", "definition", "cors", "integrity", "safety"].map((id) => ({ id, pass: !fail.includes(id), detail: fail.includes(id) ? `${id} broke` : "ok" })).filter((c) => ids || c);
@@ -37,4 +42,26 @@ test("feeds escape text and do not change while a site is quiet", () => {
   assert.match(f, /cors: &lt;none&gt; &amp; more/);
   assert.match(f, /<updated>2026-12-02T00:00:00Z<\/updated>/);
   assert.equal(feedName("https://a.example:8443"), "a.example-8443.xml");
+});
+
+test("a feed drops characters XML cannot hold and links only to http(s)", () => {
+  const e = { date: "2026-12-02", origin: "https://a.example", kind: "added", network: "javascript:alert(1)", detail: "a\u0001\u000b\ud800b\tc \u{1f355}" };
+  const feed = atomFeed([e], { title: "t", selfUrl: "https://r.example/a.xml", siteUrl: e.origin });
+  assert.match(feed, /<summary>ab\tc \u{1f355}<\/summary>/u);
+  assert.doesNotMatch(feed, /href="javascript:/);
+});
+
+test("a host too long for a feed file name gets no feed of its own, and the others are still written", () => {
+  const dir = mkdtempSync(join(tmpdir(), "rayo-changes-"));
+  try {
+    for (const d of ["bin/changes.mjs", "src"]) cpSync(fileURLToPath(new URL(`../${d}`, import.meta.url)), join(dir, d), { recursive: true });
+    mkdirSync(join(dir, "data"));
+    const long = `https://${["a".repeat(63), "b".repeat(63), "c".repeat(63), "d".repeat(57), "com"].join(".")}`;
+    writeFileSync(join(dir, "previous.json"), JSON.stringify(idx("2026-12-01", [])));
+    writeFileSync(join(dir, "data/index.json"), JSON.stringify(idx("2026-12-02", [net(`${long}/x`, "x"), net("https://z.example/y", "y")])));
+    execFileSync(process.execPath, [join(dir, "bin/changes.mjs"), "--previous", join(dir, "previous.json")], { stdio: "pipe" });
+    assert.deepEqual(readdirSync(join(dir, "site/feeds")).sort(), ["all.xml", "z.example.xml"]);
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
 });

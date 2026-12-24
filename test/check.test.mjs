@@ -40,3 +40,9 @@ test("missing CORS and a missing manifest each say what to change", async () => 
   assert.equal(gone.found, false);
   assert.match(gone.required[0], /No agent-manifest\.json at https:\/\/pizza\.example\/agent-manifest\.json/);
 });
+
+test("a long path is cut to its folder without rescanning", () => {
+  const start = performance.now();
+  siteBase("e.example/" + "a".repeat(200_000) + "/x");
+  assert.ok(performance.now() - start < 2000);
+});

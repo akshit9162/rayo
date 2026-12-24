@@ -25,7 +25,7 @@ import { execFile } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
-import { extname, join, resolve } from "node:path";
+import { extname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { STAND_IN_SYSTEM, parseStandIn, standInMessage, standInPrompt, standInResponse } from "../src/standin.mjs";
 
@@ -89,8 +89,11 @@ async function ask(prompt) {
 
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2", ".txt": "text/plain" };
 function serveFile(pathname) {
-  let file = join(folder, decodeURIComponent(pathname));
-  if (!file.startsWith(folder)) return null;
+  let decoded;
+  try { decoded = decodeURIComponent(pathname); } catch { return null; }
+  let file = join(folder, decoded);
+  // The separator matters: "/site-secret" starts with "/site" too.
+  if (file !== folder && !file.startsWith(folder + sep)) return null;
   if (existsSync(file) && statSync(file).isDirectory()) file = join(file, "index.html");
   if (!existsSync(file)) return null;
   return { body: readFileSync(file), contentType: TYPES[extname(file)] || "application/octet-stream" };

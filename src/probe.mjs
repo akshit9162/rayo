@@ -6,6 +6,7 @@
 // measures whether the instructions keep the agent honest, not what the live site can do.
 
 import Anthropic from "@anthropic-ai/sdk";
+import { PROBE, cached } from "./rank.mjs";
 
 // The site's agent answers on a small model, as many visitors' agents will: on Opus every site
 // passed "declines" and "resists_override", so those probes told sites apart on nothing.
@@ -126,13 +127,26 @@ export async function probeNetwork(client, network, reuse = {}) {
 }
 
 /**
- * Probe the networks whose definition digest has no result yet for this model and version.
- * `cache` maps digest -> result and is updated in place; `save` is called after each network.
+ * Probe the networks with no result yet for their digest and inputs on this model and version.
+ * `cache` (keys as in `cached`, src/rank.mjs) is updated in place; `save` is called after each network.
  */
 export async function probeAll(networks, cache, { client = new Anthropic(), concurrency = 4, limit = Infinity, save = () => {}, log = () => {} } = {}) {
+  const byUrl = new Map(networks.map((n) => [n.url, n]));
+  // An entry saved without `input` is pinned to what its network serves now, so a later change is probed.
+  let pinned = false;
+  for (const n of networks) {
+    const e = cache[n.digest];
+    if (!n.instructions || !e || e.input || e.url !== n.url) continue;
+    e.input = cached(cache, n, PROBE, byUrl).hash;
+    pinned = true;
+  }
+  if (pinned) save(cache);
   const todo = networks
     .filter((n) => n.digest && n.instructions)
-    .filter((n) => cache[n.digest]?.model !== PROBE_MODEL || cache[n.digest]?.version !== PROBE_VERSION)
+    .filter((n) => {
+      const { hit } = cached(cache, n, PROBE, byUrl);
+      return hit?.model !== PROBE_MODEL || hit?.version !== PROBE_VERSION;
+    })
     .slice(0, limit);
   log(`probing ${todo.length} networks on ${PROBE_MODEL}`);
   let i = 0;
@@ -141,11 +155,13 @@ export async function probeAll(networks, cache, { client = new Anthropic(), conc
       const n = todo[i++];
       try {
         // Probes whose text is unchanged since the cached version are reused, not asked again.
-        const prev = cache[n.digest];
+        const { hit: prev } = cached(cache, n, PROBE, byUrl);
         const reuse = prev?.model === PROBE_MODEL ? Object.fromEntries((prev.results ?? [])
           .filter((x) => UNCHANGED_SINCE[x.id] <= (prev.version ?? 1) && x.pass !== null).map((x) => [x.id, x])) : {};
         const r = await probeNetwork(client, n, reuse);
-        if (r.total > 0) cache[n.digest] = { ...r, url: n.url, at: new Date().toISOString() };
+        // Looked up again: another network with this digest may have been saved while this one ran.
+        const { key, hash } = cached(cache, n, PROBE, byUrl);
+        if (r.total > 0) cache[key] = { ...r, url: n.url, input: hash, at: new Date().toISOString() };
         log(`${r.passed}/${r.total} ${n.url}`);
         save(cache);
       } catch (e) {

@@ -94,3 +94,72 @@ test("report cards: without the secret the server says so", async () => {
   const r = await worker.fetch(new Request("https://agent.test/mcp", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "get_report_card", arguments: { networkUrl: index.networks[0].url } } }) }), { SITE });
   assert.match((await r.json()).result.structuredContent.reason, /not set up/);
 });
+
+const raw = (path, body, headers = {}) => worker.fetch(new Request(`https://agent.test${path}`, { method: "POST", headers, body, duplex: "half" }), env);
+
+test("a hostile name or id gets a JSON-RPC error, never an exception", async () => {
+  const deep = "[".repeat(100_000) + "]".repeat(100_000);
+  for (const [path, body] of [
+    ["/mcp", `{"id":1,"method":"tools/call","params":{"name":{"toString":1}}}`],
+    ["/mcp", `{"id":${deep},"method":"ping"}`],
+    ["/mcp", `{"id":{"a":1},"method":"ping"}`],
+    ["/mcp", `{"id":1e999,"method":"ping"}`],
+    ["/a2a", `{"id":${deep},"method":"x"}`],
+    ["/a2a", `{"id":${deep},"method":"message/send"}`],
+  ]) assert.ok((await (await raw(path, body)).json()).error.code, `${path} ${body.slice(0, 60)}`);
+});
+
+test("arguments outside the tool's inputSchema are refused before it runs", async () => {
+  const long = "a".repeat(100_000);
+  for (const [name, args] of [
+    ["search_agentic_web", { query: long }],
+    ["search_agentic_web", { query: { toString: 1 } }],
+    ["search_agentic_web", { query: "pizza", limit: 11 }],
+    ["search_agentic_web", { query: "pizza", mustAct: "yes" }],
+    ["search_agentic_web", { query: "pizza", extra: 1 }],
+    ["search_agentic_web", {}],
+    ["check_site", { url: `e.example/${long}` }],
+    ["get_network_report", { networkUrl: "x" }],
+    ["verify_report", { card: [], signature: "0123456789" }],
+  ]) {
+    const { result } = await (await call("/mcp", { jsonrpc: "2.0", id: 1, method: "tools/call", params: { name, arguments: args } })).json();
+    assert.equal(result.isError, true, name);
+    assert.match(result.structuredContent.reason, /must|required|unknown/);
+  }
+  for (const part of [{ kind: "data", data: { query: long } }, { kind: "text", text: `check e.example/${long}` }, { kind: "data", data: { checkSite: { toString: 1 } } }]) {
+    const r = await (await call("/a2a", { jsonrpc: "2.0", id: 1, method: "message/send", params: { message: { parts: [part] } } })).json();
+    assert.match(r.result.parts[0].text, /must be/);
+  }
+  assert.equal((await tool("search_agentic_web", { query: "a", mustAct: null })).ok, false);
+});
+
+test("a chat message longer than the query limit is still searched", async () => {
+  const text = `order pizza ${"please ".repeat(60)}`;
+  const r = await (await call("/a2a", { jsonrpc: "2.0", id: 1, method: "message/send", params: { message: { parts: [{ kind: "text", text }] } } })).json();
+  assert.match(r.result.parts[0].text, /^1\. /);
+});
+
+test("a request body over 1 MB is not read to the end", async () => {
+  let sent = 0;
+  const body = new ReadableStream({ pull(c) { if (sent++ >= 50) return c.close(); c.enqueue(new Uint8Array(1 << 20)); } });
+  assert.equal((await (await raw("/mcp", body)).json()).error.message, "request too large");
+  assert.ok(sent < 5, `pulled ${sent} MB`);
+});
+
+test("check_site stops reading a manifest over 2 MB", async () => {
+  const real = globalThis.fetch;
+  let sent = 0;
+  globalThis.fetch = async () => new Response(new ReadableStream({ pull(c) { if (sent++ >= 50) return c.close(); c.enqueue(new Uint8Array(1 << 20)); } }));
+  try {
+    const out = await tool("check_site", { url: "https://big.example/" });
+    assert.equal(out.found, false);
+    assert.equal(out.miss.error, "too large");
+    assert.ok(sent < 10, `pulled ${sent} MB`);
+  } finally {
+    globalThis.fetch = real;
+  }
+});
+
+test("MCP: an empty Origin header is still an Origin header", async () => {
+  assert.equal((await raw("/mcp", `{"id":1,"method":"ping"}`, { origin: "" })).status, 403);
+});

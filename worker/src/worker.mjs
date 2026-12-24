@@ -5,6 +5,7 @@ import { SearchPage, statsNote } from "../../site/script.js";
 import { checkSite } from "../../src/check.mjs";
 import { searchTools } from "../../src/webmcp-directory.mjs";
 import { ALG, cardFor, keyId, publicJwk, signCard, sinceCard, verifyCard } from "../../src/card.mjs";
+import { readCapped } from "../../src/fetch.mjs";
 
 const MCP_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const MAX_BODY = 1_000_000;
@@ -66,6 +67,28 @@ const TOOLS = [
   },
 ];
 
+const isObject = (v) => typeof v === "object" && v !== null && !Array.isArray(v);
+const TYPES = { object: isObject, string: (v) => typeof v === "string", integer: Number.isInteger, boolean: (v) => typeof v === "boolean" };
+
+// Why args do not fit the tool's inputSchema, or null. A null optional argument counts as left out.
+function invalid(name, args) {
+  const { properties, required = [] } = TOOLS.find((t) => t.name === name).inputSchema;
+  if (!isObject(args)) return "arguments must be an object";
+  const missing = required.find((key) => args[key] == null);
+  if (missing) return `${missing} is required`;
+  for (const [key, v] of Object.entries(args)) {
+    if (!Object.hasOwn(properties, key)) return `unknown argument ${key.slice(0, 60)}`;
+    if (v == null) continue;
+    const { type, minLength, maxLength, minimum, maximum } = properties[key];
+    if (!TYPES[type](v)) return `${key} must be of type ${type}`;
+    if (type === "string" && v.length > maxLength) return `${key} must be at most ${maxLength} characters`;
+    // A too-short query is left to search, which answers with its own reason.
+    if (type === "string" && key !== "query" && v.length < minLength) return `${key} must be at least ${minLength} characters`;
+    if (type === "integer" && (v < minimum || v > maximum)) return `${key} must be from ${minimum} to ${maximum}`;
+  }
+  return null;
+}
+
 // The signing key is a Worker secret holding a private Ed25519 JWK. Without it, cards are not issued.
 function signingKey(env) {
   try {
@@ -120,7 +143,8 @@ async function siteGet(url) {
   try {
     if (!url.startsWith("https://")) return { ok: false, status: 0, finalUrl: url, error: "only https URLs are read" };
     const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(10_000), headers: { "user-agent": "RayoCheck/1 (+https://akshit9162.github.io/rayo/)" } });
-    const text = (await r.text()).slice(0, 2_000_000);
+    const text = await readCapped(r, 2_000_000);
+    if (text === null) return { ok: false, status: r.status, finalUrl: r.url, error: "too large" };
     let json = null;
     try { json = JSON.parse(text); } catch {}
     return { ok: r.ok, status: r.status, finalUrl: r.url, cors: r.headers.get("access-control-allow-origin"), json, text, lastModified: r.headers.get("last-modified") };
@@ -129,13 +153,24 @@ async function siteGet(url) {
   }
 }
 
+// A Worker has 128 MB, and one small manifest can name 100 definitions of 2 MB each.
+function siteReader(max = 10_000_000) {
+  let read = 0;
+  return async (url) => {
+    if (read > max) return { ok: false, status: 0, finalUrl: url, error: "the site is too large" };
+    const r = await siteGet(url);
+    read += r.text?.length ?? 0;
+    return r;
+  };
+}
+
 async function sha256(text) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text ?? ""));
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 export async function callTool(env, name, args = {}) {
-  if (name === "check_site") return checkSite(String(args.url ?? ""), siteGet, { sha256 });
+  if (name === "check_site") return checkSite(String(args.url ?? ""), siteReader(), { sha256 });
   if (name === "search_webmcp_tools") {
     const dir = await webmcpDirectory(env);
     const limit = Math.min(10, Math.max(1, Number(args.limit) || 5));
@@ -154,11 +189,16 @@ const rpc = (id, result) => ({ jsonrpc: "2.0", id, result });
 const rpcError = (id, code, message) => ({ jsonrpc: "2.0", id: id ?? null, error: { code, message } });
 const json = (body, status = 200, headers = {}) => new Response(body === null ? null : JSON.stringify(body), { status, headers: { "content-type": "application/json", ...headers } });
 
+// An id of any other type is never echoed: a deeply nested one overflows JSON.stringify.
+const badId = (id) => id !== undefined && id !== null && typeof id !== "string" && !Number.isFinite(id);
+
 async function readJson(request) {
-  const text = await request.text();
-  if (text.length > MAX_BODY) return { error: rpcError(null, -32600, "request too large") };
   try {
-    return { body: JSON.parse(text) };
+    const text = await readCapped(request, MAX_BODY);
+    if (text === null) return { error: rpcError(null, -32600, "request too large") };
+    const body = JSON.parse(text);
+    if (badId(body?.id)) return { error: rpcError(null, -32600, "id must be a string or a number") };
+    return { body };
   } catch {
     return { error: rpcError(null, -32700, "parse error") };
   }
@@ -166,7 +206,7 @@ async function readJson(request) {
 
 async function mcp(request, env) {
   // MCP over HTTP must refuse foreign Origins (DNS rebinding); MCP clients send none.
-  if (request.headers.get("origin")) return json(rpcError(null, -32600, "browser requests are not accepted; use the agent site's bridge"), 403);
+  if (request.headers.has("origin")) return json(rpcError(null, -32600, "browser requests are not accepted; use the agent site's bridge"), 403);
   if (request.method !== "POST") return json(rpcError(null, -32600, "POST JSON-RPC to this URL"), 405, { allow: "POST" });
   const { body, error } = await readJson(request);
   if (error) return json(error, 400);
@@ -185,9 +225,13 @@ async function mcp(request, env) {
   if (method === "ping") return json(rpc(id, {}));
   if (method === "tools/list") return json(rpc(id, { tools: TOOLS }));
   if (method === "tools/call") {
-    if (!TOOLS.some((t) => t.name === params?.name)) return json(rpcError(id, -32602, `unknown tool ${String(params?.name).slice(0, 60)}`));
+    const name = params?.name;
+    if (typeof name !== "string") return json(rpcError(id, -32602, "params.name must be a string"));
+    if (!TOOLS.some((t) => t.name === name)) return json(rpcError(id, -32602, `unknown tool ${name.slice(0, 60)}`));
     try {
-      const out = await callTool(env, params.name, params.arguments ?? {});
+      const args = params.arguments ?? {};
+      const reason = invalid(name, args);
+      const out = reason ? { ok: false, reason } : await callTool(env, name, args);
       const failed = out && out.ok === false;
       return json(rpc(id, { content: [{ type: "text", text: JSON.stringify(out) }], structuredContent: out, isError: failed }));
     } catch (e) {
@@ -224,15 +268,20 @@ async function a2aReply(env, message) {
   const data = parts.find((p) => p.kind === "data")?.data;
   // "check example.com" checks a site; "check a rental contract" is a search, so the word after "check" must look like a domain.
   const checkUrl = data?.checkSite ?? text.match(/^check\s+((?:https?:\/\/)?[a-z0-9-]+(?:\.[a-z0-9-]+)+\S*)/i)?.[1];
+  const [name, args] = checkUrl
+    ? ["check_site", { url: checkUrl }]
+    // A chat message may be longer than the tool's query limit; its start is searched.
+    : ["search_agentic_web", { query: data?.query ?? text.slice(0, 200), limit: data?.limit ?? 5 }];
+  const reason = invalid(name, args);
+  const out = reason ? { ok: false, reason } : await callTool(env, name, args);
   let summary;
-  let out;
-  if (checkUrl) {
-    out = await callTool(env, "check_site", { url: checkUrl });
+  if (reason) {
+    summary = reason;
+  } else if (checkUrl) {
     summary = out.found
       ? `${out.base}: ${out.required.length ? `must fix ${out.required.length}: ${out.required.join(" ")}` : "every required check passes."}${out.improve.length ? ` Would rank higher: ${out.improve.join(" ")}` : ""}`
       : `${out.base}: ${out.required.join(" ")}`;
   } else {
-    out = await callTool(env, "search_agentic_web", { query: data?.query ?? text, limit: data?.limit ?? 5 });
     summary = !out.ok ? out.reason
       : out.results.length ? out.results.map((r, i) => `${i + 1}. ${r.name} (${r.score}): ${r.networkUrl}`).join("\n")
         : "No agent site in the index matches that job.";
@@ -241,7 +290,7 @@ async function a2aReply(env, message) {
     kind: "message",
     role: "agent",
     messageId: crypto.randomUUID(),
-    ...(message?.contextId && { contextId: message.contextId }),
+    ...(typeof message?.contextId === "string" && { contextId: message.contextId }),
     parts: [{ kind: "text", text: summary }, { kind: "data", data: out }],
   };
 }

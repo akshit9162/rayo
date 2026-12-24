@@ -42,3 +42,15 @@ test("the daily diff reports a permission-widened event", () => {
   const next = { generatedAt: "2026-12-17T00:00:00Z", networks: [net({ reads: [], writes: [], irreversible: ["cancel_booking"], partners: [], mcp: [], callers: "any site" })], misses: [] };
   assert.deepEqual(diffIndex(prev, next), [{ date: "2026-12-17", origin: "https://a.example", kind: "permission-widened", network: "https://a.example/desk", detail: "new cannot-undo action: cancel_booking" }]);
 });
+
+test("unread actions are unknown: said in words, and what is readable again is not called new", () => {
+  const unread = { base: "https://a.example/", bridge: { actions: [], publicCallers: false, unread: true } };
+  const p = permissionsOf(unread, { url: "https://a.example/desk" }, []);
+  assert.equal(p.unknown, true);
+  assert.equal(describePermissions(p), "Its shared actions could not all be read. Contacts no other site. Gets only the request text, no chat history or private data.");
+  const known = { ...p, unknown: undefined, callers: "any site" };
+  assert.deepEqual(widened(p, { ...known, reads: ["list"] }), []);
+  assert.deepEqual(widened(p, { ...known, writes: ["book"], irreversible: ["pay"] }), ["its shared actions can be read again: cannot-undo actions pay; actions that change things book"]);
+  assert.deepEqual(widened({ ...p, writes: ["book"] }, { ...known, writes: ["book"] }), [], "it was already on record");
+  assert.deepEqual(widened(p, { ...p, writes: ["book"] }), [], "still unread");
+});

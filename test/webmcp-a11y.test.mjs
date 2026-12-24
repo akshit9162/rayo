@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { controls, words, matchTool, commonWords, measure, summarizeA11y } from "../src/webmcp-a11y.mjs";
+import { normalize } from "../src/webmcp.mjs";
 
 const ax = (role, name, extra = {}) => ({ role: { value: role }, name: { value: name }, ...extra });
 
@@ -44,4 +45,11 @@ test("webmcp-a11y: measure counts hidden forms, agent-only fields and script mis
   const total = summarizeA11y([row]);
   assert.equal(total.hiddenForms, 1);
   assert.equal(total.sites, 1);
+});
+
+test("webmcp-a11y: a tool whose title is not a string does not stop the measure", () => {
+  const tools = normalize([{ api: "navigator.modelContext.registerTool", args: [{ name: "add_todo", title: { toString: 1 }, description: "Add" }] }]);
+  const row = measure({ url: "https://a.example/", lang: "en", ax: [ax("button", "Add todo")], tools, forms: [] });
+  assert.equal(tools[0].title, null);
+  assert.equal(row.imperativeMatched, 1);
 });
