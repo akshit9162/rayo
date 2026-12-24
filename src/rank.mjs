@@ -21,12 +21,13 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
   const inbound = new Map();
   for (const [from, tos] of graph) for (const to of tos) inbound.set(to, [...(inbound.get(to) ?? []), from].sort());
 
+  const byUrl = new Map(sites.flatMap((s) => s.networks.map((n) => [n.url, { ...n, brand: s.brand }])));
   const rows = [];
   for (const site of sites) {
     const writes = site.bridge.actions.filter((a) => a.effect !== "read");
     const sharedReads = site.bridge.actions.filter((a) => a.effect === "read");
     for (const n of site.networks) {
-      const probe = n.digest ? probes[n.digest] : null;
+      const probe = n.digest ? cached(probes, n, PROBE, byUrl).hit : null;
       const integrity = integrityOf(site.trust, n, now);
       const findings = [...site.findings, ...n.findings];
       const checks = [
@@ -81,7 +82,7 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     brand: site.brand,
     description: n.description,
     sampleQueries: n.sampleQueries,
-    asks: (n.digest && expansions[n.digest]?.asks) || [],
+    asks: (n.digest && cached(expansions, byUrl.get(n.url), EXPAND, byUrl).hit?.asks) || [],
     tags: n.tags,
     agents: n.agents,
     cannotDo: n.cannotDo,
@@ -186,3 +187,59 @@ export function pagerank(nodes, graph, { d = 0.85, iters = 40 } = {}) {
 
 const check = (id, pass, detail) => ({ id, pass, detail });
 const round = (x) => Math.round(x * 1000) / 1000;
+
+// Probe and expansion results are cached by definition digest, but what the model is given also
+// comes from the manifest, which differs per site. `of` is everything it was given; `old` is what
+// an entry saved without `input` is compared on (brand left out: mirrors of one definition differ in it).
+export const PROBE = { of: (n) => JSON.stringify([n.instructions, n.sampleQueries?.[0] || ""]) };
+PROBE.old = PROBE.of;
+const expandText = (n) => [n.description, (n.agents ?? []).map((a) => a.description), n.instructions, n.cannotDo ?? []];
+export const EXPAND = { of: (n) => JSON.stringify([n.brand ?? "", ...expandText(n)]), old: (n) => JSON.stringify(expandText(n)) };
+
+/**
+ * The result in `cache` made from this network's inputs (`hit`, or null), the `key` a new one is
+ * saved under, and the input `hash` to save with it. An entry without `input` counts for the network
+ * it was made from and for those whose text matches that network's.
+ */
+export function cached(cache, n, kind, byUrl) {
+  const hash = sha256(kind.of(n)).slice(0, 32);
+  const own = `${n.digest}:${hash}`;
+  if (cache[own]) return { key: own, hit: cache[own], hash };
+  const e = cache[n.digest];
+  const mine = e && (e.input ? e.input === hash
+    : !e.url || e.url === n.url || (byUrl.has(e.url) && kind.old(byUrl.get(e.url)) === kind.old(n)));
+  return { key: !e || mine ? n.digest : own, hit: mine ? e : null, hash };
+}
+
+// SHA-256 by hand: this file also runs in the browser, where the only built-in one is async. A weaker
+// hash would let a site craft text that collides with another site's.
+const PRIMES = [];
+for (let p = 2; PRIMES.length < 64; p++) if (PRIMES.every((q) => p % q)) PRIMES.push(p);
+const fraction = (x) => ((x % 1) * 2 ** 32) | 0;
+
+export function sha256(text) {
+  const bytes = new TextEncoder().encode(text);
+  const data = new DataView(new ArrayBuffer(((bytes.length + 72) >> 6) << 6));
+  new Uint8Array(data.buffer).set(bytes);
+  data.setUint8(bytes.length, 0x80);
+  data.setBigUint64(data.byteLength - 8, BigInt(bytes.length) * 8n);
+  const h = Int32Array.from(PRIMES.slice(0, 8), (p) => fraction(Math.sqrt(p)));
+  const k = PRIMES.map((p) => fraction(Math.cbrt(p)));
+  const w = new Int32Array(64);
+  const rot = (x, n) => (x >>> n) | (x << (32 - n));
+  for (let o = 0; o < data.byteLength; o += 64) {
+    for (let i = 0; i < 64; i++) {
+      w[i] = i < 16 ? data.getInt32(o + i * 4)
+        : (rot(w[i - 2], 17) ^ rot(w[i - 2], 19) ^ (w[i - 2] >>> 10)) + w[i - 7]
+          + (rot(w[i - 15], 7) ^ rot(w[i - 15], 18) ^ (w[i - 15] >>> 3)) + w[i - 16];
+    }
+    let [a, b, c, d, e, f, g, j] = h;
+    for (let i = 0; i < 64; i++) {
+      const t1 = (j + (rot(e, 6) ^ rot(e, 11) ^ rot(e, 25)) + ((e & f) ^ (~e & g)) + k[i] + w[i]) | 0;
+      const t2 = ((rot(a, 2) ^ rot(a, 13) ^ rot(a, 22)) + ((a & b) ^ (a & c) ^ (b & c))) | 0;
+      [j, g, f, e, d, c, b, a] = [g, f, e, (d + t1) | 0, c, b, a, (t1 + t2) | 0];
+    }
+    [a, b, c, d, e, f, g, j].forEach((v, i) => { h[i] += v; });
+  }
+  return Array.from(h, (x) => (x >>> 0).toString(16).padStart(8, "0")).join("");
+}
