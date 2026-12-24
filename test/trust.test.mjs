@@ -43,3 +43,31 @@ test("trust: a record that fails verification counts as tampered even when the d
   assert.match(integrityOf({ ...base, signature: { state: "valid", detail: "signature verified" } }, n, now).detail, /signature verified/);
   assert.equal(integrityOf({ ...base, signature: { state: "invalid", detail: "x" } }, n, now).state, "tampered");
 });
+
+test("trust: a revoked key is invalid even when key_id is left out", async () => {
+  const r = await signed("https://shop.example/a");
+  const { key_id, ...noKeyId } = r;
+  const revoked = { ...noKeyId, revoked_key_ids: [await hex(canonicalize(r.key))] };
+  assert.equal((await verifyTrustRecord(revoked, "https://shop.example/a/")).state, "invalid");
+});
+
+test("trust: non-string subject or alg gives a state, never an exception", async () => {
+  const r = await signed("https://shop.example/a");
+  const weird = { toString: 1 };
+  assert.equal((await verifyTrustRecord({ ...r, subject: weird }, "https://shop.example/a/")).state, "invalid");
+  assert.equal((await verifyTrustRecord({ ...r, signature: { alg: weird, value: r.signature.value } }, "https://shop.example/a/")).state, "unsupported");
+});
+
+test("integrity: a network named like an Object.prototype key has no declared digest", () => {
+  const now = new Date("2026-12-11");
+  assert.equal(integrityOf({ digests: {} }, { name: "constructor" }, now).state, "none");
+  assert.equal(integrityOf({ digests: { constructor: 5 } }, { name: "constructor" }, now).state, "none");
+});
+
+test("integrity: an expiry date that cannot be read is expired, not good", () => {
+  const now = new Date("2026-12-11");
+  const r = integrityOf({ digests: { shop: "ab".repeat(32) }, expiresAt: "expired" }, { name: "shop", digest: "ab".repeat(32) }, now);
+  assert.equal(r.state, "expired");
+  assert.equal(r.pass, false);
+  assert.match(r.detail, /cannot be read/);
+});

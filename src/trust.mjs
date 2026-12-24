@@ -45,17 +45,20 @@ const bare = (url) => {
 export async function verifyTrustRecord(record, siteBase) {
   if (!record || typeof record !== "object") return { state: "unsigned", detail: "no trust record" };
   if (!record.signature) return { state: "unsigned", detail: "the trust record is not signed" };
+  const text = (v) => (typeof v === "string" ? v : "unknown");
   if (record.signature.alg !== "ES256" || record.key?.kty !== "EC" || record.key?.crv !== "P-256") {
-    return { state: "unsupported", detail: `signature algorithm ${record.signature.alg ?? "unknown"} is not checked` };
+    return { state: "unsupported", detail: `signature algorithm ${text(record.signature.alg)} is not checked` };
   }
   if (bare(record.subject) !== bare(siteBase)) {
-    return { state: "invalid", detail: `the record was signed for ${record.subject}, not this site` };
+    return { state: "invalid", detail: `the record was signed for ${text(record.subject)}, not this site` };
   }
   const { crv, kty, x, y } = record.key;
-  if (record.key_id && record.key_id !== (await sha256Hex(canonicalize({ crv, kty, x, y })))) {
+  const fingerprint = await sha256Hex(canonicalize({ crv, kty, x, y }));
+  if (record.key_id && record.key_id !== fingerprint) {
     return { state: "invalid", detail: "key_id does not match the key" };
   }
-  if (Array.isArray(record.revoked_key_ids) && record.revoked_key_ids.includes(record.key_id)) {
+  // Checked by fingerprint too: a revocation list that names the key but not its key_id must still block it.
+  if (Array.isArray(record.revoked_key_ids) && (record.revoked_key_ids.includes(fingerprint) || record.revoked_key_ids.includes(record.key_id))) {
     return { state: "invalid", detail: "the signing key is listed as revoked" };
   }
   try {

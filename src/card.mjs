@@ -7,6 +7,8 @@ export const ALG = "Ed25519";
 
 /** JSON with object keys sorted at every level, so a card always signs to the same bytes. */
 export function canonical(value) {
+  // JSON.stringify writes Infinity as null, so a card with 1e999 would verify after an edit.
+  if (typeof value === "number" && !Number.isFinite(value)) throw new TypeError("card numbers must be finite");
   if (Array.isArray(value)) return `[${value.map(canonical).join(",")}]`;
   if (value && typeof value === "object") {
     return `{${Object.keys(value).sort().filter((k) => value[k] !== undefined).map((k) => `${JSON.stringify(k)}:${canonical(value[k])}`).join(",")}}`;

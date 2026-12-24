@@ -123,12 +123,17 @@ export function weighted(signals) {
 
 /** Compare a publisher's declared digest and expiry with what the site serves now. */
 export function integrityOf(trust, n, now) {
-  const declared = trust?.digests?.[n.name];
+  const own = trust?.digests && Object.hasOwn(trust.digests, n.name) ? trust.digests[n.name] : undefined;
+  const declared = typeof own === "string" ? own : "";
   if (!declared) return { state: "none", pass: null, detail: "no declared digest" };
   const sig = trust.signature;
   if (sig?.state === "invalid") return { state: "tampered", pass: false, detail: `trust record fails verification: ${sig.detail}` };
   if (n.digest && declared !== n.digest) return { state: "tampered", pass: false, detail: `declared sha256 ${declared.slice(0, 12)}… but the served definition is ${n.digest.slice(0, 12)}…` };
-  if (trust.expiresAt && new Date(trust.expiresAt) < now) return { state: "expired", pass: false, detail: `digest matches but the claim expired ${trust.expiresAt.slice(0, 10)}` };
+  if (trust.expiresAt) {
+    const expires = Date.parse(trust.expiresAt);
+    if (Number.isNaN(expires)) return { state: "expired", pass: false, detail: "digest matches but the claim's expiry date cannot be read" };
+    if (expires < now) return { state: "expired", pass: false, detail: `digest matches but the claim expired ${trust.expiresAt.slice(0, 10)}` };
+  }
   const signed = sig?.state === "valid" ? "signature verified" : sig?.detail ?? "signature not checked";
   return { state: "ok", pass: true, detail: `served definition matches the declared sha256 (${trust.profile || "trust"}; ${signed})` };
 }
