@@ -11,6 +11,8 @@ const enc = new TextEncoder();
 
 /** JSON with sorted keys and no whitespace, as the signer wrote it. */
 export function canonicalize(value) {
+  // JSON.stringify writes Infinity as null, so a record edited from null to 1e999 would still verify.
+  if (typeof value === "number" && !Number.isFinite(value)) throw new TypeError("record numbers must be finite");
   if (value === null || typeof value !== "object") return JSON.stringify(value);
   if (Array.isArray(value)) return `[${value.map(canonicalize).join(",")}]`;
   const keys = Object.keys(value).filter((k) => value[k] !== undefined).sort();
@@ -53,15 +55,16 @@ export async function verifyTrustRecord(record, siteBase) {
     return { state: "invalid", detail: `the record was signed for ${text(record.subject)}, not this site` };
   }
   const { crv, kty, x, y } = record.key;
-  const fingerprint = await sha256Hex(canonicalize({ crv, kty, x, y }));
-  if (record.key_id && record.key_id !== fingerprint) {
-    return { state: "invalid", detail: "key_id does not match the key" };
-  }
-  // Checked by fingerprint too: a revocation list that names the key but not its key_id must still block it.
-  if (Array.isArray(record.revoked_key_ids) && (record.revoked_key_ids.includes(fingerprint) || record.revoked_key_ids.includes(record.key_id))) {
-    return { state: "invalid", detail: "the signing key is listed as revoked" };
-  }
+  const lower = (v) => (typeof v === "string" ? v.toLowerCase() : v);
   try {
+    const fingerprint = await sha256Hex(canonicalize({ crv, kty, x, y }));
+    if (record.key_id && lower(record.key_id) !== fingerprint) {
+      return { state: "invalid", detail: "key_id does not match the key" };
+    }
+    // Checked by fingerprint, so a revocation list still blocks a record that leaves out its key_id.
+    if ([record.revoked_key_ids].flat().map(lower).includes(fingerprint)) {
+      return { state: "invalid", detail: "the signing key is listed as revoked" };
+    }
     const key = await crypto.subtle.importKey("jwk", { crv, kty, x, y }, ALG, false, ["verify"]);
     const { signature, ...rest } = record;
     const ok = await crypto.subtle.verify(SIGN, key, fromB64url(signature.value), enc.encode(canonicalize(rest)));

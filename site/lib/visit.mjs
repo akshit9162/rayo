@@ -2,7 +2,7 @@
 // Runs in Node (the crawl) and in the browser (the check page), so it imports nothing from Node;
 // the caller passes the fetcher and an async sha256.
 
-import { normalizeBase, isCrawlable, parseManifest, parseNetwork, parseLinks, parseBridgeActions, relativeImports, frontInstructions, allStrings } from "./parse.mjs";
+import { normalizeBase, isCrawlable, parseManifest, parseNetwork, parseLinks, parseBridgeActions, relativeImports, maskSource, frontInstructions, allStrings } from "./parse.mjs";
 import { scanStrings } from "./safety.mjs";
 import { verifyTrustRecord } from "./trust.mjs";
 
@@ -66,7 +66,9 @@ export async function visit(base, get, { sha256 }) {
     if (isCrawlable(origin) && !mcpOrigins.has(originOf(origin)[0])) edges.push({ from: realBase, to: normalizeBase(origin), kind: "peer" });
   }
   if (manifest.actions.bridge) {
-    const [bridge, answers] = await Promise.all([readBridge(manifest.actions.bridge, get), bridgeAnswers(manifest.actions.bridge, get)]);
+    const page = get(manifest.actions.bridge);
+    const once = (url) => (url === manifest.actions.bridge ? page : get(url));
+    const [bridge, answers] = await Promise.all([readBridge(manifest.actions.bridge, once), bridgeAnswers(manifest.actions.bridge, once)]);
     site.bridge = { ...bridge, answers };
   } else if (manifest.actions.agentTools.length) {
     site.bridge.answers = false; // It lists actions but names no bridge to reach them through.
@@ -81,15 +83,26 @@ export async function readBridge(bridgePageUrl, get) {
   const bm = manifestUrl && (await get(manifestUrl));
   if (!bm?.ok || !bm.json) return unknown;
   const modRef = bm.json.actions?.module;
-  if (!modRef) return { actions: [], publicCallers: false };
+  if (!modRef) {
+    const page = await get(bridgePageUrl);
+    const inline = parseBridgeActions([(page.ok && page.text) || ""]);
+    return inline.unread || inline.actions.some((a) => a.effect !== "read") ? unknown : { actions: [], publicCallers: false };
+  }
   const modUrl = resolve(modRef, bm.finalUrl);
   const mod = modUrl && (await get(modUrl));
   if (!mod?.ok || !mod.text) return unknown;
   const sources = [mod.text];
-  const imports = new Set(relativeImports(mod.text, mod.finalUrl));
   // Re-exports, full URLs, import() and minified imports are not followed.
-  let unread = imports.size > 6 || UNFOLLOWED.test(mod.text)
-    || [...mod.text.matchAll(/\b(?:import|from)\s{0,300}["'`](\.{1,2}\/[^"'`]+)/g)].some((m) => !imports.has(resolve(m[1], mod.finalUrl)));
+  const code = maskSource(mod.text);
+  const imports = new Set();
+  let unread = /(?<![\w$.#])import\s*\(/.test(code);
+  for (const m of code.matchAll(MODULE_REF)) {
+    const end = m.index + m[0].length - 1;
+    const ref = mod.text.slice(end - m[3].length, end); // The mask hides what a string says.
+    if (/^import\s/.test(m[1]) && /^\.{1,2}\//.test(ref)) imports.add(resolve(ref, mod.finalUrl));
+    else unread = true;
+  }
+  unread ||= imports.size > 6;
   for (const imp of [...imports].slice(0, 6)) {
     const r = await get(imp);
     if (r.ok && r.text) sources.push(r.text);
@@ -108,6 +121,8 @@ function resolve(ref, base) {
 
 // The message name the runtime waits for after it opens a partner's bridge page.
 const BRIDGE_PROTOCOL = "nsdeploy-actions-v1";
+// An import or export-from statement in masked source; elsewhere the word "from" before a quote is only text.
+const MODULE_REF = /(?:^[ \t]*|[;}]\s*)((?:import|export)\b\s?)(?:(?:(?!\b(?:import|export)\b)[^;=()])*?\bfrom)??\s*(["'])([^"']*)\2/gm;
 // Module references relativeImports() does not follow: packages, full URLs, re-exports, import().
 const UNFOLLOWED = /\b(?:import|from)\s{0,300}(?:\(\s{0,300})?["'`](?!\.{1,2}\/)|\bexport\b(?:(?!\bexport\b)[^;"'`]){0,2000}\bfrom\s{0,300}["'`]|\bimport\s{0,300}\(/;
 

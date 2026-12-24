@@ -98,7 +98,9 @@ export function parseTrust(trust) {
   for (const n of Array.isArray(trust.claims?.networks) ? trust.claims.networks : []) {
     if (n?.name && typeof n.sha256 === "string") digests[n.name] = n.sha256.toLowerCase();
   }
-  return { profile: str(trust.profile), expiresAt: str(trust.expires_at) || null, digests };
+  // An expiry that is there but is not text must not read as "never expires".
+  const expiresAt = trust.expires_at == null ? null : str(trust.expires_at) || "unreadable";
+  return { profile: str(trust.profile), expiresAt, digests };
 }
 
 /** The front agent's instructions with {placeholders} filled from commondefs.replacement_strings. */
@@ -183,29 +185,96 @@ export function parseLinks(json, networkName) {
  * `sources` is the bridge module plus any modules it imports.
  */
 export function parseBridgeActions(sources) {
+  // This text is hostile and up to 2 MB: no pattern here may have two neighbouring runs that match the same characters.
   const text = sources.join("\n");
   const actions = new Map();
   const credited = new Set();
-  // Every repeat below is bounded: this text is hostile and up to 2 MB.
-  // Another quoted name before the effect means the first one named something else, such as a schema's strategy.
-  const re = /name:\s{0,300}["'`]([A-Za-z0-9_]+)["'`](?:(?!\bname:\s{0,300}["'`])[\s\S]){0,1200}?effect:\s{0,300}["'`]([a-z]{1,300})["'`]/g;
-  for (const m of text.matchAll(re)) {
-    if (!EFFECTS.has(m[2])) continue;
-    if (!actions.has(m[1])) actions.set(m[1], { name: m[1], effect: m[2] });
-    if (actions.get(m[1]).effect === m[2]) credited.add(m.index + m[0].length);
+  // Names still waiting for their effect. Another quoted name before the effect means the earlier
+  // ones named something else, such as a schema's strategy.
+  let open = [];
+  for (const m of text.matchAll(/name:\s{0,300}["'`](?:([A-Za-z0-9_]+)["'`])?|effect:\s{0,300}["'`]([a-z]{1,300})["'`]/g)) {
+    const end = m.index + m[0].length;
+    if (!m[2]) {
+      if (!/\w/.test(text[m.index - 1] ?? "")) open = [];
+      if (m[1]) open.push({ name: m[1], end });
+      continue;
+    }
+    const name = open.find((o) => m.index - o.end <= 1200)?.name;
+    open = [];
+    if (!name || !EFFECTS.has(m[2])) continue;
+    if (!actions.has(name)) actions.set(name, { name, effect: m[2] });
+    if (actions.get(name).effect === m[2]) credited.add(end);
   }
   // A changing effect written in a way the pattern above does not credit: what the site shares is unknown.
   const unread = [...text.matchAll(/(?<![\w$])effect["'`]?\s{0,300}:\s{0,300}["'`](?:write|irreversible)["'`]/g)]
-    .some((m) => !credited.has(m.index + m[0].length));
+    .some((m) => !credited.has(m.index + m[0].length)) || hasOddEffect(maskSource(text), credited);
   // Count ["*"] written inline or through a constant, e.g. const EVERY_SITE = ["*"] or static EVERY_SITE = ["*"].
   const everySite = new Set([...text.matchAll(/(?<![\w$])([A-Za-z_$][\w$]{0,300})\s{0,300}=\s{0,300}\[\s{0,300}["']\*["']\s{0,300}\]/g)].map((m) => m[1]));
   // A dotted reference such as BridgeActions.EVERY_SITE (the upstream template) names its last part.
   const callers = [...text.matchAll(/callerOrigins:\s{0,300}([A-Za-z_$][\w$.]*|\[\s{0,300}["']\*["'])/g)].map((m) => m[1].split(".").pop());
-  // A choice such as callerOrigins: isPublicRead ? ["*"] : [ownOrigin] opens the actions it picks.
-  const choices = [...text.matchAll(/callerOrigins:\s{0,300}[^,;{}\[\]]{0,300}\?\s{0,300}([^:;{}]{1,300}):\s{0,300}([^,;{}]{1,300})/g)].flatMap((m) => [m[1].trim(), m[2].trim()]);
   const opensAll = (v) => /^\[\s{0,300}["']\*["']\s{0,300}\]/.test(v) || everySite.has(v.split(".").pop());
-  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.has(c)) || choices.some(opensAll);
+  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.has(c)) || callerChoices(text).some(opensAll);
   return { actions: [...actions.values()], publicCallers, ...(unread && { unread }) };
+}
+
+/** Both sides of each choice such as callerOrigins: isPublicRead ? ["*"] : [ownOrigin], which opens the actions it picks. */
+function callerChoices(text) {
+  const key = "callerOrigins:";
+  const out = [];
+  let at = text.indexOf(key);
+  while (at !== -1) {
+    at += key.length;
+    const rest = text.slice(at, at + 600);
+    const stop = rest.search(/[;{}]/);
+    const test = rest.match(/^[^,;{}[\]]*/)[0];
+    // From the last "?" back, so optional chaining after the choice (other?.x) is passed over.
+    for (let q = test.lastIndexOf("?"); q !== -1; q = q ? test.lastIndexOf("?", q - 1) : -1) {
+      const colon = rest.indexOf(":", q + 1);
+      if (colon <= q + 1 || (stop !== -1 && colon > stop)) continue;
+      const other = rest.slice(colon + 1).match(/^[^,;{}]*/)[0];
+      if (!other) continue;
+      out.push(rest.slice(q + 1, colon).trim(), other.trim());
+      at += colon + 1 + other.length;
+      break;
+    }
+    at = text.indexOf(key, at);
+  }
+  return out;
+}
+
+// Comments, strings, templates, escapes and regex literals. Closing marks are optional so a match
+// never fails and rescans. A regex literal is one only where a value can start; elsewhere "/" divides.
+const TOKENS = /\/\/[^\n]*|\/\*[\s\S]*?(?:\*\/|$)|"(?:\\[\s\S]|[^"\\\n])*"?|'(?:\\[\s\S]|[^'\\\n])*'?|`(?:\\[\s\S]|[^`\\])*`?|\\[\s\S]|(?<=(?:[(,=:[!&|?;]|\breturn)\s{0,5})\/(?:\\.|[^/\\\n])+\/?/g;
+
+/** The source at the same length, with comments blanked and the text of strings hidden, except single words. */
+export function maskSource(text) {
+  return text.replace(TOKENS, (m) => {
+    const quoted = /["'`]/.test(m[0]) && m.length > 1 && m.endsWith(m[0]);
+    if (!quoted) return " ".repeat(m.length);
+    return /^\w*$/.test(m.slice(1, -1)) ? m : m[0] + "_".repeat(m.length - 2) + m[0];
+  });
+}
+
+/** Is an effect set by something other than one plain word, such as LIVE ? "write" : "read", or in a class field? */
+function hasOddEffect(code, credited) {
+  for (const m of code.matchAll(/(?<![\w$])(?:(["'`])effect\1(\s*\])?|effect)\s*([:=])(?![=>])\s*/g)) {
+    const start = m.index + m[0].length;
+    const field = m[3] === "=";
+    const value = code.slice(start, start + 300).match(field ? /^[^,;{}\n]*/ : /^[^,;{}]*/)[0].trimEnd();
+    const before = code.slice(Math.max(0, m.index - 100), m.index);
+    const prev = before.trimEnd();
+    if (field && !m[2] && !prev.endsWith(".")) {
+      // const effect = "write" and the default in ({ effect = "write" }) set a variable, not an action's field.
+      const statement = /(?:[;{}]|\bstatic)$/.test(prev) || (before.slice(prev.length).includes("\n") && !/[,([=]$/.test(prev));
+      if (!statement || /^\s*(?:,|\}\s*[=),:])/.test(code.slice(start + value.length, start + value.length + 100))) continue;
+    }
+    if (!field && /(?:\bcase|\?)$/.test(prev)) continue;
+    const word = value.match(/^(["'`])(\w*)\1$/);
+    if (word ? /^(?:write|irreversible)$/.test(word[2]) && !credited.has(start + value.length)
+      : field ? /(["'`])(?:write|irreversible)\1/.test(value)
+      : !value.startsWith("[") && /["'`]/.test(value)) return true;
+  }
+  return false;
 }
 
 /** Relative module imports in a JS source, resolved against its URL. */
