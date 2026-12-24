@@ -25,7 +25,8 @@ writeFileSync(historyUrl, JSON.stringify({ updated: next.generatedAt, events: hi
 const feeds = new URL("site/feeds/", root);
 rmSync(feeds, { recursive: true, force: true });
 mkdirSync(feeds, { recursive: true });
-const byOrigin = Map.groupBy(history, (e) => e.origin);
+// A longer file name cannot be written on common file systems; those events are still in all.xml.
+const byOrigin = Map.groupBy(history.filter((e) => feedName(e.origin).length <= 255), (e) => e.origin);
 for (const [origin, evs] of byOrigin) {
   const name = feedName(origin);
   writeFileSync(new URL(name, feeds), atomFeed(evs, { title: `Rayo: changes for ${origin}`, selfUrl: `${SITE}feeds/${name}`, siteUrl: origin }));
