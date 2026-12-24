@@ -56,21 +56,27 @@ export function describePermissions(p) {
  * @returns {string[]} one phrase per new power, empty when nothing widened
  */
 export function widened(before, after) {
-  if (!before || !after || before.unknown) return [];
+  if (!before || !after) return [];
   const added = (key) => {
     const had = new Set(before[key]);
     return after[key].filter((x) => !had.has(x));
   };
   const out = [];
   const irr = added("irreversible");
-  if (irr.length) out.push(`new cannot-undo action${irr.length > 1 ? "s" : ""}: ${irr.join(", ")}`);
   // An action that went from read to write is new to the writes list.
   const writes = added("writes");
-  if (writes.length) out.push(`new action${writes.length > 1 ? "s that change" : " that changes"} things: ${writes.join(", ")}`);
+  if (before.unknown) {
+    // Nobody can say when these appeared, only that they were not on record.
+    const seen = [irr.length && `cannot-undo actions ${irr.join(", ")}`, writes.length && `actions that change things ${writes.join(", ")}`].filter(Boolean);
+    if (seen.length && !after.unknown) out.push(`its shared actions can be read again: ${seen.join("; ")}`);
+  } else {
+    if (irr.length) out.push(`new cannot-undo action${irr.length > 1 ? "s" : ""}: ${irr.join(", ")}`);
+    if (writes.length) out.push(`new action${writes.length > 1 ? "s that change" : " that changes"} things: ${writes.join(", ")}`);
+  }
   const partners = added("partners");
   if (partners.length) out.push(`now contacts ${partners.map(hostOf).join(", ")}`);
   const mcp = added("mcp");
   if (mcp.length) out.push(`now uses MCP server${mcp.length > 1 ? "s" : ""} ${mcp.join(", ")}`);
-  if (before.callers !== "any site" && after.callers === "any site" && (after.writes.length || after.irreversible.length)) out.push("its changing actions are now open to any site");
+  if (!before.unknown && before.callers !== "any site" && after.callers === "any site" && (after.writes.length || after.irreversible.length)) out.push("its changing actions are now open to any site");
   return out;
 }

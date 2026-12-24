@@ -131,6 +131,28 @@ test("hostile text of 200 KB is read in under 2 s", () => {
   assert.ok(performance.now() - start < 2000);
 });
 
+test("a choice of callers padded with spaces or question marks is read in linear time", () => {
+  const pad = " ".repeat(300);
+  const start = performance.now();
+  for (const unit of [`callerOrigins:${pad}?${pad}${"a".repeat(300)}`, `callerOrigins:${pad}${"?".repeat(300)}\n;`, 'xname:"a"', "callerOrigins:?:", "effect:", "(/", '"\\']) {
+    parseBridgeActions([unit.repeat(Math.ceil(200_000 / unit.length))]);
+  }
+  assert.ok(performance.now() - start < 2000);
+  assert.equal(parseBridgeActions(['const ANY = ["*"];\n{ name: "s", effect: "read", callerOrigins: open ? ANY : other?.sites }']).publicCallers, true);
+});
+
+test("an effect that is not one plain word marks the bridge unread; variables and schemas do not", () => {
+  const action = (e) => `export const a = [{ name: "book", description: "d", ${e}, callerOrigins: ["*"] }];`;
+  for (const source of [...['effect: LIVE ? "write" : "read"', 'effect: LIVE\n ? "write"\n : "read"', 'effect: /* c */ "write"', '["effect"]: "write"', 'effect: ("write")'].map(action),
+    'class A { name = "book"; effect = "write"; }', 'class A {\n  name = "book"\n  effect = "write"\n}', 'a.effect = "write";', 'a["effect"] = "irreversible";']) {
+    assert.equal(parseBridgeActions([source]).unread, true, source);
+  }
+  for (const source of [...["effect: WRITE", "effect: action.effect", 'effect: "read"', 'effect: { type: "string", enum: ["read", "write"] }', '// effect: LIVE ? "write" : "read"\n effect: "read"'].map(action),
+    'const effect = form.x === "read" ? "read" : "write";', 'const { name, effect = "write", callerOrigins = [] } = d;', 'function f({ effect = "write" }) {}', 'const say = "sets effect: either \'read\' or \'write\'";']) {
+    assert.equal(parseBridgeActions([source]).unread, undefined, source);
+  }
+});
+
 test("a changing effect the parser cannot credit marks the bridge unread", () => {
   for (const source of ['{"name": "pay", "effect": "irreversible"}', '{ effect: "write", name: "pay" }', `{ name: "pay", description: "${"x".repeat(1300)}", effect: "write" }`, '{ name: "pay", effect: "read" }, { name: "pay", effect: "write" }']) {
     assert.equal(parseBridgeActions([source]).unread, true, source.slice(0, 60));

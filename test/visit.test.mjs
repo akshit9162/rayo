@@ -31,6 +31,28 @@ test("readBridge: a bridge that cannot all be read is unread", async () => {
   assert.deepEqual(await read({ [B + "agent-manifest.json"]: "{}" }), { actions: [], publicCallers: false });
 });
 
+test("readBridge: only a module reference it cannot follow makes a bridge unread, not the word from", async () => {
+  const unread = async (text) => (await readBridge(B + "a.html", at({ ...names("m.js"), [B + "m.js"]: text, [B + "x.js"]: "//" }))).unread;
+  for (const text of ['const msg = "Ships from " + city;', 'const l = Array.from("abc");', `const d = "Flights from 'Delhi' only";`, '// Prices come from "our menu".', '// Reads the menu from "menu.json" once.',
+    '// import notes\nfetch("./menu.json");', '/* import a from "./gone.js" */', 'const s = "call import(x) first";', 's.replace(/["\'`]/g, " from ");\nconst t = "x";', '/* c */ import a from "./x.js";', 'import {\n  a, // the "a" part\n  b,\n} from "./x.js";']) {
+    assert.equal(await unread(text), undefined, text);
+  }
+  for (const text of ['import{a}from"./x.js"', 'export*from"./x.js"', 'export { a } from "./x.js";', 'import a from "https://b.example/x.js";', 'import "https://b.example/x.js";', 'import a from "pkg";', 'let a;import{b}from"./x.js"', 'const m = await import("./x.js");', "import(`./x.js`)", 'import /* c */ ("./x.js")']) {
+    assert.equal(await unread(text), true, text);
+  }
+});
+
+test("a bridge that names no module but acts from its own page is unread, with the page fetched once", async () => {
+  const page = (effect) => `<script>/*nsdeploy-actions-v1*/ x = [{ name: "pay", effect: "${effect}" }]</script>`;
+  const files = (effect) => ({ "https://a.example/agent-manifest.json": JSON.stringify({ networks: [], actions: { bridge: "b/a.html" } }), [B + "agent-manifest.json"]: "{}", [B + "a.html"]: page(effect) });
+  const fetched = [];
+  const get = (f) => async (url) => (fetched.push(url), at(f)(url));
+  const { site } = await visit("https://a.example/", get(files("irreversible")), { sha256: async () => "x" });
+  assert.deepEqual([site.bridge.unread, site.bridge.answers], [true, true]);
+  assert.equal(fetched.filter((u) => u === B + "a.html").length, 1);
+  assert.equal((await visit("https://a.example/", get(files("read")), { sha256: async () => "x" })).site.bridge.unread, undefined);
+});
+
 test("bridgeAnswers: a script with a bad URL is an unreadable script, not a failed site", async () => {
   assert.equal(await bridgeAnswers(B + "a.html", at({ [B + "a.html"]: '<script src="http://["></script>' })), null);
 });
