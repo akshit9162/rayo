@@ -213,6 +213,9 @@ test("visitor limits hold in code: the page's limits stay, a request can only ad
   // A network Rayo has no permissions for never passes a limit.
   delete page.index.networks.find((n) => n.url === "https://four.example/f").permissions;
   assert.match(await picked({ limits: ["no_onward_calls", "read_only"] }), /^4 sites could do this job, but none within the visitor's limits/);
+  // Nor does one whose actions could not all be read.
+  page.index.networks.find((n) => n.url === "https://three.example/e").permissions = { ...none, unknown: true };
+  assert.match(await picked({ limits: ["read_only"] }), /none within the visitor.s limits/);
 });
 
 test("a job no site does lines up nobody and clears the slots of the job before", async () => {

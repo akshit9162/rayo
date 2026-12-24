@@ -13,7 +13,7 @@ const MIN_OF_BEST = 2 / 3;
 
 /**
  * Limits a visitor can put on the sites Rayo asks, each a test of a network's permissions.
- * A network with no permissions recorded fails every limit, so a limit never lets through
+ * A network with no permissions recorded, or with unknown ones, fails every limit, so a limit never lets through
  * a site Rayo knows nothing about.
  */
 export const LIMITS = {
@@ -21,7 +21,7 @@ export const LIMITS = {
   no_irreversible: { label: "No actions that can't be undone", ok: (p) => !p.irreversible.length },
   no_onward_calls: { label: "Only sites that contact no other site", ok: (p) => !p.partners.length && !p.mcp.length },
 };
-const allowed = (n, limits) => limits.every((id) => n.permissions && LIMITS[id]?.ok(n.permissions));
+const allowed = (n, limits) => limits.every((id) => n.permissions && !n.permissions.unknown && LIMITS[id]?.ok(n.permissions));
 
 /**
  * The best site for each comparison slot, at most one per origin, since the visitor allows

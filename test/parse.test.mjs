@@ -120,3 +120,20 @@ test("manifest: a name that leaves the site's folder is skipped, and at most 100
   assert.equal(many.networks.length, 100);
   assert.match(many.problems[0], /lists 101 networks/);
 });
+
+test("hostile text of 200 KB is read in under 2 s", () => {
+  const start = performance.now();
+  for (const unit of ["a", " ", "import ", "callerOrigins:?", 'name:"a" ', "x=[ ", "{", "\n"]) {
+    const text = unit.repeat(Math.ceil(200_000 / unit.length));
+    parseBridgeActions([text]);
+    relativeImports(text, "https://a.example/b.js");
+  }
+  assert.ok(performance.now() - start < 2000);
+});
+
+test("a changing effect the parser cannot credit marks the bridge unread", () => {
+  for (const source of ['{"name": "pay", "effect": "irreversible"}', '{ effect: "write", name: "pay" }', `{ name: "pay", description: "${"x".repeat(1300)}", effect: "write" }`, '{ name: "pay", effect: "read" }, { name: "pay", effect: "write" }']) {
+    assert.equal(parseBridgeActions([source]).unread, true, source.slice(0, 60));
+  }
+  assert.equal(parseBridgeActions(['{ name: "pay", effect: "write" }, { name: "pay", effect: "write" }, { effect: "read", name: "x" }']).unread, undefined);
+});

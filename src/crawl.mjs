@@ -42,8 +42,13 @@ function carryOver(site, previous) {
  * seeds: [{ base, source }]. fetcher(url) -> { ok, status, finalUrl, cors, json, text, error }.
  * Returns { sites, edges, misses }. A site is counted only when its manifest parses.
  */
-export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, concurrency = 6, maxLevels = 6, retry = {}, log = () => {} }) {
+export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, concurrency = 6, maxLevels = 6, retry = {}, siteBudgetMs = 5 * 60_000, log = () => {} }) {
   const get = withRetry(fetcher, retry);
+  // Without a budget, 100 definitions that time out hold one worker for over an hour.
+  const budgeted = () => {
+    const end = Date.now() + siteBudgetMs;
+    return async (url) => (Date.now() < end ? get(url) : { ok: false, status: 0, finalUrl: url, error: "the site took too long" });
+  };
   const prevNetworks = new Map((previous?.sites ?? []).flatMap((s) => s.networks.map((n) => [n.url, n])));
   const prevEdges = previous?.edges ?? [];
   const prevSites = new Map((previous?.sites ?? []).map((s) => [normalizeBase(s.base), s]));
@@ -67,7 +72,7 @@ export async function crawl({ seeds, fetcher, previous = null, maxSites = 2000, 
     const bases = [...level.keys()].sort();
     for (const b of bases) seen.set(b, level.get(b));
     // Status 200: whatever a site published broke the read, so it is not transient and nothing is carried over.
-    const results = await mapLimit(bases, concurrency, (b) => visit(b, get, { sha256: async (t) => sha256(t) })
+    const results = await mapLimit(bases, concurrency, (b) => visit(b, budgeted(), { sha256: async (t) => sha256(t) })
       .catch((e) => ({ miss: { status: 200, error: `unreadable: ${String(e?.message).slice(0, 120)}` } })));
     const next = new Map();
     for (const [i, base] of bases.entries()) {

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { visit } from "../src/visit.mjs";
+import { visit, readBridge, bridgeAnswers } from "../src/visit.mjs";
 
 test("visit: an allowed peer that only hosts the site's MCP endpoint is not crawled as a site", async () => {
   const manifest = {
@@ -12,4 +12,25 @@ test("visit: an allowed peer that only hosts the site's MCP endpoint is not craw
   const get = async (url) => ({ ok: true, status: 200, json: manifest, text: JSON.stringify(manifest), finalUrl: url });
   const { edges } = await visit("https://knot.example/verified/", get, { sha256: async () => "x" });
   assert.deepEqual(edges.filter((e) => e.kind === "peer").map((e) => e.to), ["https://partner.example/"]);
+});
+
+const at = (files) => async (url) => (url in files ? { ok: true, status: 200, finalUrl: url, text: files[url], json: url.endsWith(".json") ? JSON.parse(files[url]) : undefined } : { ok: false, status: 404, finalUrl: url });
+const B = "https://a.example/b/";
+const names = (module) => ({ [B + "agent-manifest.json"]: JSON.stringify({ actions: { module } }) });
+
+test("readBridge: a bridge that cannot all be read is unread", async () => {
+  const read = (files) => readBridge(B + "a.html", at(files));
+  const module = (text) => ({ ...names("m.js"), [B + "m.js"]: text });
+  const many = Array.from({ length: 7 }, (_, i) => `import "./${i}.js";`).join("\n");
+  const all = Object.fromEntries(Array.from({ length: 7 }, (_, i) => [B + i + ".js", "//"]));
+  for (const files of [{}, names("m.js"), names("http://["), module('import "./gone.js";'), module('export * from "./x.js";'), module('import{a}from"./x.js";'), { ...module(many), ...all }]) {
+    assert.equal((await read(files)).unread, true, JSON.stringify(files).slice(0, 100));
+  }
+  assert.equal((await read(module('import "./0.js";'))).unread, true);
+  assert.equal((await read({ ...module('import "./0.js";'), ...all })).unread, undefined);
+  assert.deepEqual(await read({ [B + "agent-manifest.json"]: "{}" }), { actions: [], publicCallers: false });
+});
+
+test("bridgeAnswers: a script with a bad URL is an unreadable script, not a failed site", async () => {
+  assert.equal(await bridgeAnswers(B + "a.html", at({ [B + "a.html"]: '<script src="http://["></script>' })), null);
 });

@@ -197,3 +197,20 @@ test("a copy on a shared host does not replace the original", async () => {
     assert.deepEqual(r.sites.map((s) => s.base), bases);
   }
 });
+
+test("a site that uses up its time budget is not fetched from again", async () => {
+  const base = "https://slow.example/";
+  const asked = [];
+  const manifest = { networks: [{ name: "n", front_man: "a", hocon: "n.json" }] };
+  const { sites } = await crawl({
+    seeds: [{ base, source: "a" }],
+    siteBudgetMs: 20,
+    fetcher: async (url) => {
+      asked.push(url);
+      await new Promise((r) => setTimeout(r, 40));
+      return { ok: true, status: 200, finalUrl: url, json: manifest, text: JSON.stringify(manifest) };
+    },
+  });
+  assert.deepEqual(asked, [base + "agent-manifest.json"]);
+  assert.match(sites[0].networks[0].problems.join(), /the site took too long/);
+});

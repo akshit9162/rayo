@@ -184,29 +184,35 @@ export function parseLinks(json, networkName) {
  */
 export function parseBridgeActions(sources) {
   const text = sources.join("\n");
-  const actions = [];
+  const actions = new Map();
+  const credited = new Set();
+  // Every repeat below is bounded: this text is hostile and up to 2 MB.
   // Another quoted name before the effect means the first one named something else, such as a schema's strategy.
-  const re = /name:\s*["'`]([A-Za-z0-9_]+)["'`](?:(?!\bname:\s*["'`])[\s\S]){0,1200}?effect:\s*["'`]([a-z]+)["'`]/g;
+  const re = /name:\s{0,300}["'`]([A-Za-z0-9_]+)["'`](?:(?!\bname:\s{0,300}["'`])[\s\S]){0,1200}?effect:\s{0,300}["'`]([a-z]{1,300})["'`]/g;
   for (const m of text.matchAll(re)) {
     if (!EFFECTS.has(m[2])) continue;
-    if (actions.some((a) => a.name === m[1])) continue;
-    actions.push({ name: m[1], effect: m[2] });
+    if (!actions.has(m[1])) actions.set(m[1], { name: m[1], effect: m[2] });
+    if (actions.get(m[1]).effect === m[2]) credited.add(m.index + m[0].length);
   }
+  // A changing effect written in a way the pattern above does not credit: what the site shares is unknown.
+  const unread = [...text.matchAll(/(?<![\w$])effect["'`]?\s{0,300}:\s{0,300}["'`](?:write|irreversible)["'`]/g)]
+    .some((m) => !credited.has(m.index + m[0].length));
   // Count ["*"] written inline or through a constant, e.g. const EVERY_SITE = ["*"] or static EVERY_SITE = ["*"].
-  const everySite = [...text.matchAll(/([A-Za-z_$][\w$]*)\s*=\s*\[\s*["']\*["']\s*\]/g)].map((m) => m[1]);
+  const everySite = new Set([...text.matchAll(/(?<![\w$])([A-Za-z_$][\w$]{0,300})\s{0,300}=\s{0,300}\[\s{0,300}["']\*["']\s{0,300}\]/g)].map((m) => m[1]));
   // A dotted reference such as BridgeActions.EVERY_SITE (the upstream template) names its last part.
-  const callers = [...text.matchAll(/callerOrigins:\s*([A-Za-z_$][\w$.]*|\[\s*["']\*["'])/g)].map((m) => m[1].split(".").pop());
+  const callers = [...text.matchAll(/callerOrigins:\s{0,300}([A-Za-z_$][\w$.]*|\[\s{0,300}["']\*["'])/g)].map((m) => m[1].split(".").pop());
   // A choice such as callerOrigins: isPublicRead ? ["*"] : [ownOrigin] opens the actions it picks.
-  const choices = [...text.matchAll(/callerOrigins:\s*[^,;{}\[\]]*\?\s*([^:;{}]+):\s*([^,;{}]+)/g)].flatMap((m) => [m[1].trim(), m[2].trim()]);
-  const opensAll = (v) => /^\[\s*["']\*["']\s*\]/.test(v) || everySite.includes(v.split(".").pop());
-  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.includes(c)) || choices.some(opensAll);
-  return { actions, publicCallers };
+  const choices = [...text.matchAll(/callerOrigins:\s{0,300}[^,;{}\[\]]{0,300}\?\s{0,300}([^:;{}]{1,300}):\s{0,300}([^,;{}]{1,300})/g)].flatMap((m) => [m[1].trim(), m[2].trim()]);
+  const opensAll = (v) => /^\[\s{0,300}["']\*["']\s{0,300}\]/.test(v) || everySite.has(v.split(".").pop());
+  const publicCallers = callers.some((c) => c.startsWith("[") || everySite.has(c)) || choices.some(opensAll);
+  return { actions: [...actions.values()], publicCallers, ...(unread && { unread }) };
 }
 
 /** Relative module imports in a JS source, resolved against its URL. */
 export function relativeImports(source, url) {
   const out = [];
-  for (const m of source.matchAll(/import\s[^"'`]*?["'`](\.{1,2}\/[^"'`]+)["'`]/g)) out.push(new URL(m[1], url).href);
+  // The path is optional so a match never fails and rescans: one pass over any input.
+  for (const m of source.matchAll(/import\s[^"'`]*(?:["'`](\.{1,2}\/[^"'`]+)["'`])?/g)) if (m[1]) out.push(new URL(m[1], url).href);
   return out;
 }
 

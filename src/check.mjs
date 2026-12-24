@@ -34,7 +34,7 @@ export function siteBase(input) {
   u.search = "";
   u.hash = "";
   if (/\/agent-manifest\.json$/i.test(u.pathname)) u.pathname = u.pathname.replace(/agent-manifest\.json$/i, "");
-  else if (!u.pathname.endsWith("/")) u.pathname = u.pathname.replace(/[^/]*$/, "");
+  else if (!u.pathname.endsWith("/")) u.pathname = u.pathname.slice(0, u.pathname.lastIndexOf("/") + 1);
   return normalizeBase(u.href);
 }
 
