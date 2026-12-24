@@ -76,18 +76,32 @@ if (!send) {
 }
 
 let sent = 0;
+let failed = 0;
 for (const n of plan) {
-  if (sent >= send) break;
+  if (sent + failed >= send) break;
   const entry = { to: n.to, date, sites: n.sites };
-  if (n.to.startsWith("pr#")) {
-    entry.comment = gh("pr", "comment", n.to.slice(3), "-R", UPSTREAM, "--body", n.body);
-  } else {
-    entry.issue = gh("issue", "create", "-R", n.to, "--title", n.title, "--body", n.body);
+  let refused = false;
+  try {
+    if (n.to.startsWith("pr#")) {
+      entry.comment = gh("pr", "comment", n.to.slice(3), "-R", UPSTREAM, "--body", n.body);
+    } else {
+      entry.issue = gh("issue", "create", "-R", n.to, "--title", n.title, "--body", n.body);
+    }
+    sent++;
+    console.log(entry.issue ?? entry.comment);
+  } catch (error) {
+    failed++;
+    process.exitCode = 1;
+    const why = String(error.stderr || error.message).trim();
+    console.warn(`::warning::could not write to ${n.to}: ${why.split("\n")[0]}`);
+    // Without a clear refusal the note may have been posted, so the target counts as written to.
+    refused = /HTTP 4\d\d/.test(why);
+    entry.failed = true;
   }
-  ledger.contacted.push(entry);
-  writeFileSync(LEDGER, `${JSON.stringify(ledger, null, 1)}\n`);
-  sent++;
-  console.log(entry.issue ?? entry.comment);
+  if (!refused) {
+    ledger.contacted.push(entry);
+    writeFileSync(LEDGER, `${JSON.stringify(ledger, null, 1)}\n`);
+  }
   execFileSync("sleep", ["20"]);
 }
-console.log(`sent ${sent}; ${plan.length - ledger.contacted.filter((c) => c.date === date).length} still to write to`);
+console.log(`sent ${sent}, failed ${failed}; ${plan.length - ledger.contacted.filter((c) => c.date === date).length} still to write to`);

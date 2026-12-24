@@ -99,11 +99,28 @@ const neutral = (text) => text
   .replace(/\\|`|\[|\]|!(?=\[)|&(?=#?\w+;)/g, "\\$&")
   .replace(/</g, "\\<")
   // Inside a URL's path, %40 keeps the link working; elsewhere a zero-width space stops the mention.
-  .replace(/(?<=https?:\/\/[^\s"'<]*\/[^\s"'<]*)@/g, "%40")
-  .replace(/@/g, "@\u200b");
+  // URLs are matched whole, once: a lookbehind before each "@" is quadratic.
+  .replace(/https?:\/\/[^\s"'<]*|@/g, (m) => {
+    const path = m.indexOf("/", m.indexOf("//") + 2);
+    if (m === "@" || path < 0) return m.replaceAll("@", "@\u200b");
+    return m.slice(0, path).replaceAll("@", "@\u200b") + m.slice(path).replaceAll("@", "%40");
+  });
 // A site's path can hold ()[] (breaks out of a link) and /@name/ (mentions).
 const pct = (url) => url.replace(/[()[\]@&]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`);
-const list = (xs) => xs.map((x) => `- ${neutral(unquote(x))}`).join("\n");
+// GitHub refuses a body over 65,536 characters, and fixes quote third-party text of any length.
+const LIMIT = 60_000;
+const cut = (text) => (text.length > 600 ? `${text.slice(0, 600)}…` : text);
+function list(xs) {
+  const lines = [];
+  let size = 0;
+  for (const x of xs) {
+    const line = `- ${neutral(cut(unquote(x)))}`;
+    if ((size += line.length + 1) > 20_000) break;
+    lines.push(line);
+  }
+  if (lines.length < xs.length) lines.push(`- and ${xs.length - lines.length} more`);
+  return lines.join("\n");
+}
 
 /** Findings grouped per target, minus targets and sites already written to -> [{ to, title, body, sites }].
  * to is "owner/repo" (open an issue) or "pr#N" (comment on that agentic-web PR). */
@@ -115,28 +132,35 @@ export function notes(found, { contacted = [], date }) {
     const { to } = sites[0];
     const onPr = to.startsWith("pr#");
     const broken = sites.some((s) => s.required.length);
-    // Sites in one repo usually share their fixes: list them together, with the fixes once.
-    const groups = Map.groupBy(sites, (s) => JSON.stringify([s.required, s.improve]));
-    const sections = [...groups.values()].map((group) => {
-      const where = group.map((s) => `- ${pct(s.site)}: ${s.rank ? `ranks ${s.rank} of ${s.of} today` : "Rayo could not read it today, so it is not in the index"}. [Check it now](${PAGE}?check=${pct(encodeURIComponent(s.site))}#check)`);
-      const { required, improve } = group[0];
-      return [
-        where.join("\n"),
-        required.length && `**Must fix**\n${list(required)}`,
-        improve.length && `**Would rank higher**\n${list(improve)}`,
-      ].filter(Boolean).join("\n\n");
-    });
+    const render = (shown) => {
+      // Sites in one repo usually share their fixes: list them together, with the fixes once.
+      const groups = Map.groupBy(sites.slice(0, shown), (s) => JSON.stringify([s.required, s.improve]));
+      const sections = [...groups.values()].map((group) => {
+        const where = group.map((s) => `- ${pct(s.site)}: ${s.rank ? `ranks ${s.rank} of ${s.of} today` : "Rayo could not read it today, so it is not in the index"}. [Check it now](${PAGE}?check=${pct(encodeURIComponent(s.site))}#check)`);
+        const { required, improve } = group[0];
+        return [
+          where.join("\n"),
+          required.length && `**Must fix**\n${list(required)}`,
+          improve.length && `**Would rank higher**\n${list(improve)}`,
+        ].filter(Boolean).join("\n\n");
+      });
+      const more = sites.length - shown;
+      return `Hi, I run [Rayo](${PAGE}), a search engine for the open agentic web. Every day it crawls the sites listed in cognizant-ai-labs/agentic-web, plus the sites they link to, and ranks each agent network by what other agents can do with it. ${onPr ? `This PR added ${sites.length > 1 ? "the sites" : "the site"} below to the agentic web list, so I'm writing here. ` : ""}On ${date} Rayo found:
+
+${sections.join("\n\n---\n\n")}${more ? `\n\n${more} more ${more > 1 ? "sites are" : "site is"} not listed here, to keep this note short.` : ""}
+
+The fixes come from the checks the crawl runs every day. "Check it now" runs them on your site in your browser. If you'd like a mention when Rayo sees your site change, add \`{ "site": "<your site>", "github": "<your handle>" }\` to [data/watch.json](https://github.com/akshit9162/rayo/blob/main/data/watch.json).
+
+Not useful? ${onPr ? "Ignore this; Rayo will not comment here again." : "Close this issue and Rayo will not open another one here."}`;
+    };
+    let shown = Math.min(sites.length, 200);
+    let body = render(shown);
+    while (body.length >= LIMIT && shown > 1) body = render(--shown);
     return {
       to,
       sites: sites.map((s) => s.site),
       title: broken ? "Rayo can't use your agent site yet" : "Ways your agent site can rank higher on Rayo",
-      body: `Hi, I run [Rayo](${PAGE}), a search engine for the open agentic web. Every day it crawls the sites listed in cognizant-ai-labs/agentic-web, plus the sites they link to, and ranks each agent network by what other agents can do with it. ${onPr ? `This PR added ${sites.length > 1 ? "the sites" : "the site"} below to the agentic web list, so I'm writing here. ` : ""}On ${date} Rayo found:
-
-${sections.join("\n\n---\n\n")}
-
-The fixes come from the checks the crawl runs every day. "Check it now" runs them on your site in your browser. If you'd like a mention when Rayo sees your site change, add \`{ "site": "<your site>", "github": "<your handle>" }\` to [data/watch.json](https://github.com/akshit9162/rayo/blob/main/data/watch.json).
-
-Not useful? ${onPr ? "Ignore this; Rayo will not comment here again." : "Close this issue and Rayo will not open another one here."}`,
+      body: body.slice(0, LIMIT - 1),
     };
   });
 }

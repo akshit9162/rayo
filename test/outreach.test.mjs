@@ -158,3 +158,15 @@ test("a site URL cannot close Rayo's link, open its own or mention", () => {
 test("one unparsable URL in a list line skips only that URL", () => {
   assert.deepEqual(seedsFromList("| a | https://good.example/ |\n| b | https://%zz/ |").map((s) => s.base), ["https://good.example/"]);
 });
+
+test("a note stays under GitHub's body limit", () => {
+  const [long] = notes(found(fails("https://m.example/", ["github:o/r"], "@".repeat(100_000))), { date: "d" });
+  assert.ok(long.body.length < 3000);
+  assert.match(long.body, /…/);
+  const many = Array.from({ length: 500 }, (_, i) => fails(`https://s${i}.example/`, ["github:o/r"], `${"y".repeat(300)}${i}`));
+  const [n] = notes(found(...many), { date: "d" });
+  assert.ok(n.body.length < 60_000);
+  assert.match(n.body, /\d+ more sites are not listed here/);
+  assert.equal(n.sites.length, 500);
+  assert.match(n.body, /Close this issue/);
+});
