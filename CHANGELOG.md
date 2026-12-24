@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25
+
+- Rayo no longer gets credit in its own index for two actions it does not share with other sites (`line_up_sites` and `compare_offers`). Its rank drops with the next crawl.
+
 ## 2026-12-24
 
 - The assistant on Rayo's page is ready sooner: its modules are preloaded and the globe starts after it. Before this, the challenge's Stage 1 check sometimes gave up on the API key field and failed the page.

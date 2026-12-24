@@ -22,6 +22,7 @@ const { App, SearchPage } = await import("../script.js");
 const { SLOTS } = await import("../lineup.js");
 const { registerActions, SiteActions } = await import("../site-actions.js");
 const { AssistantMount } = await import("../site.js");
+const { readBridge } = await import("../lib/visit.mjs");
 
 // A fixed index, so the tests do not depend on today's crawl.
 const check = (id, pass, detail = id) => ({ id, pass, detail });
@@ -321,6 +322,20 @@ test("compare_offers checks each offer against what that site said and picks by 
 
 test("the line-up is for this page only: the bridge does not share it", async () => {
   assert.ok(!(await bridgeDefinitions()).some((d) => d.name === "line_up_sites"));
+});
+
+test("the crawl credits Rayo with exactly the actions its bridge shares", async () => {
+  const root = new URL("../", import.meta.url);
+  const get = async (url) => {
+    const text = await readFile(new URL(url.slice(`${BASE}/`.length), root), "utf8");
+    let json = null;
+    try { json = JSON.parse(text); } catch {}
+    return { ok: true, status: 200, finalUrl: url, text, json };
+  };
+  const read = await readBridge(`${BASE}/bridge/action-bridge.html`, get);
+  const shared = (await bridgeDefinitions()).map(({ name, effect }) => ({ name, effect }));
+  assert.deepEqual(read.actions, shared);
+  assert.ok(!read.unread);
 });
 
 test("a fresh SearchPage, as the bridge uses, starts empty and loads on demand", () => {
