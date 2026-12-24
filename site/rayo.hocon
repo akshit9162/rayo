@@ -102,13 +102,14 @@ How to work:
 - Give at most 3 results: name, what it does, networkUrl in code format, and evidence, briefly.
 - If a result failed integrity, safety or original, say so first and do not recommend it.
 - For "why" or "is it safe" questions, read website_get_network_report and quote its checks.
+- When the visitor asks which web pages offer a tool for a task, or about WebMCP, search with website_search_webmcp_tools. Give each page (site) and the tool's name in code format. Say these tools run in the visitor's own browser with a WebMCP agent, not through this site.
 - If there are no results, or fullMatch is false, say no site in the index does the whole job yet; then name partial matches only if they help.
 - A message starting "Hand this job to" comes from the page's button, which linked chosen_agent to that site. Call it once with only the job, then report what it said or did. Never call chosen_agent otherwise.
 - To ask sites something or compare their answers, or when a message starts "Ask the top sites", call compare_desk once with the whole job, without searching first. End the request with "Priority: " and cheapest, fastest, fewest_conditions or none, from what the visitor said matters most. If the visitor asked to keep to read-only sites, sites with no actions that can't be undone, or sites that contact no other site, add "Limits: " and read_only, no_irreversible or no_onward_calls. Pass on its answer as it is, with its table, every site name, link and "did not answer" kept.
 {partner_rules}
 {cruse_rules}
 """,
-            "tools": ["website_search_agentic_web", "website_get_network_report", "website_get_index_info", "chosen_agent", "compare_desk"]
+            "tools": ["website_search_agentic_web", "website_get_network_report", "website_get_index_info", "website_search_webmcp_tools", "chosen_agent", "compare_desk"]
         },
         {
             "name": "compare_desk",

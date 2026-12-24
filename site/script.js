@@ -3,9 +3,11 @@
 // agents (bridge/bridge-actions.js) all call SearchPage, so they share one set of rules.
 import { prepare, search } from "./lib/search.mjs";
 import { LIMITS, lineUp } from "./lineup.js";
+import { searchTools } from "./lib/webmcp-directory.mjs";
 
 // Resolved on first use: in a Cloudflare Worker (worker/) import.meta.url is not a URL, and the worker passes its index in.
 const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
+const directoryUrl = () => new URL("./data/webmcp-directory.json", import.meta.url).href;
 const MAX_LIMIT = 10;
 
 /** How to read the index numbers, for a model that sees only the JSON. */
@@ -20,6 +22,29 @@ export class SearchPage {
     this.index = null;
     this.prepared = null;
     this.loading = null;
+    this.directory = null;
+  }
+
+  /** Use a WebMCP directory already in memory (tests). */
+  useDirectory(directory) {
+    this.directory = Promise.resolve(directory);
+    return this;
+  }
+
+  /**
+   * Search the WebMCP tools that live pages register, from Rayo's WebMCP census.
+   * Refuses an empty query without searching.
+   */
+  async webmcpTools({ query, limit = 5 }) {
+    const q = String(query ?? "").trim();
+    if (q.length < 2) return { ok: false, reason: "Say what the tool should do, in a few words." };
+    this.directory ??= fetch(directoryUrl()).then(async (r) => {
+      if (!r.ok) throw new Error(`The WebMCP directory answered ${r.status}.`);
+      return r.json();
+    });
+    const dir = await this.directory;
+    const results = searchTools(dir, q, { limit: Math.min(Math.max(1, Number(limit) || 5), MAX_LIMIT) });
+    return { ok: true, query: q, builtAt: dir.generatedAt, results };
   }
 
   /** Use an index already in memory (tests, and the bridge after its own fetch). */

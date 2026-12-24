@@ -6,7 +6,7 @@ import { SearchPage } from "../script.js";
 import { SiteActions } from "../site-actions.js";
 
 /**
- * Shares Rayo's three reads with any calling site, on a fresh SearchPage that fetches
+ * Shares Rayo's four reads with any calling site, on a fresh SearchPage that fetches
  * data/index.json, as a fresh page would.
  */
 class BridgeActions {

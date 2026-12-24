@@ -109,7 +109,7 @@ test("agentTools are page actions and shared bridge actions with no TODO left", 
 
 test("the bridge shares every read with any site, and no writes", async () => {
   const defs = await bridgeDefinitions();
-  assert.deepEqual(defs.map((d) => d.name).sort(), ["get_index_info", "get_network_report", "search_agentic_web"]);
+  assert.deepEqual(defs.map((d) => d.name).sort(), ["get_index_info", "get_network_report", "search_agentic_web", "search_webmcp_tools"]);
   for (const d of defs) {
     assert.equal(d.effect, "read");
     assert.equal(d.availability, "bridge");
@@ -149,6 +149,21 @@ test("report refuses an unknown URL and returns checks for a known one", async (
   const r = await App.page.report({ networkUrl: "https://clone.example/plainly" });
   assert.equal(r.ok, true);
   assert.equal(r.checks.find((c) => c.id === "integrity").pass, false);
+});
+
+test("WebMCP tool search refuses an empty query and finds a page's tool by what it does", async () => {
+  const page = new SearchPage().useDirectory({
+    generatedAt: "2026-12-23T06:45:57.531Z",
+    sites: [
+      { url: "https://shop.example/", tools: [{ name: "add_to_cart", description: "Add a product to the shopping cart." }] },
+      { url: "https://news.example/", tools: [{ name: "search_stories", description: "Search news stories by topic." }] },
+    ],
+  });
+  assert.equal((await page.webmcpTools({ query: " " })).ok, false);
+  const r = await page.webmcpTools({ query: "add to cart" });
+  assert.equal(r.ok, true);
+  assert.equal(r.builtAt, "2026-12-23T06:45:57.531Z");
+  assert.deepEqual(r.results.map((h) => [h.site, h.name]), [["https://shop.example/", "add_to_cart"]]);
 });
 
 test("info reports the build time and counts", async () => {

@@ -94,7 +94,7 @@ export class SiteActions {
   }
 
   /**
-   * The three shared reads. The bridge registers the same definitions, so the network's
+   * The four shared reads. The bridge registers the same definitions, so the network's
    * instructions fit both.
    *
    * :param page: A SearchPage.
@@ -132,6 +132,21 @@ export class SiteActions {
           },
         },
         execute: (args) => page.report(args),
+      },
+      {
+        name: "search_webmcp_tools",
+        description: "Search the WebMCP tools that live web pages register for in-browser agents, such as \"add to cart\" or \"search flights\". Returns up to 10 tools, best first, each with the page that registers it (site), its name, its description and the words it matched. These are page tools, not agent networks: a visitor uses them in a browser with a WebMCP agent, and this site cannot call them. From Rayo's WebMCP census, one page load per site. Changes nothing.",
+        effect: "read",
+        inputSchema: {
+          type: "object",
+          additionalProperties: false,
+          required: ["query"],
+          properties: {
+            query: { type: "string", minLength: 2, maxLength: 200, description: "What the tool should do, in a few plain words." },
+            limit: { type: "integer", minimum: 1, maximum: 10, description: "How many results. Default 5." },
+          },
+        },
+        execute: (args) => page.webmcpTools(args),
       },
       {
         name: "get_index_info",
