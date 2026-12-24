@@ -84,7 +84,7 @@ test("the amount is the number beside the currency, or nothing when unclear", ()
   assert.equal(amountOf("1 200 EUR"), 1200);
   assert.equal(amountOf("30"), 30);
   assert.equal(amountOf("30 for 2 nights"), null);
-  assert.equal(amountOf("45,50 €"), null);
+  assert.equal(amountOf("45,50 €"), 45.5);
   assert.equal(amountOf("1.200 €"), null);
 });
 
@@ -94,4 +94,47 @@ test("currency marks in the price stand in for an unstated currency", () => {
   assert.match(rank("$100", "900").note, /different or unstated currencies/);
   assert.equal(rank("100", "90").best.slot, "b");
   assert.equal(rank("100", "$90", "USD").best.slot, "b");
+});
+
+test("a letter prefix on a dollar sign is its own currency", () => {
+  const rank = (a, b, currency = "not stated") => compareOffers([site("a", 1, a, { ...blank, price: a, currency }), site("b", 1, b, { ...blank, price: b })], "cheapest");
+  for (const [a, b] of [["A$10", "US$8"], ["HK$50", "US$40"], ["R$30", "$20"], ["C$100", "90 USD"], ["MX$100", "$90"]]) assert.equal(rank(a, b).best, null, a);
+  assert.equal(rank("A$10", "9 AUD").best.slot, "b");
+  assert.equal(rank("A$10", "US$8", "$").best, null);
+  assert.equal(amountOf("A$30"), 30);
+  for (const p of ["$1.5k", "$2 million", "€ 1'200"]) assert.equal(amountOf(p), null, p);
+});
+
+test("a spaced group also supports its separate numbers, and is not a price before a unit", () => {
+  for (const [price, reply] of [["$10", "Plans: $10 100GB data"], ["₹499", "₹499 100 Mbps plan"], ["500 ml", "2 500 ml bottles"]]) assert.deepEqual(unsupported({ ...blank, price }, reply), [], reply);
+  assert.deepEqual(unsupported({ ...blank, included: "2 x 500 ml bottles" }, "You get 2 500 ml bottles."), []);
+  assert.deepEqual(unsupported({ ...blank, included: "4 burgers, 125 g each" }, "Pack of 4 125 g burgers"), []);
+  assert.deepEqual(unsupported({ ...blank, price: "$5" }, "$10 100GB"), ["price"]);
+  assert.deepEqual(unsupported({ ...blank, price: "1200" }, "1 and 200"), ["price"]);
+  assert.deepEqual(unsupported({ ...blank, price: "$0" }, "$1 000"), ["price"]);
+  for (const price of ["$10 100GB", "₹499 100 Mbps", "2 500 ml"]) assert.equal(amountOf(price), null, price);
+  for (const price of ["$1 200", "$1 200 per night", "1 200 EUR", "$1 200 - 1 500"]) assert.equal(amountOf(price), 1200, price);
+});
+
+test("a month supports a date, never a duration", () => {
+  assert.deepEqual(unsupported({ ...blank, timing: "3 days" }, "Order by 5 March."), ["timing"]);
+  assert.deepEqual(unsupported({ ...blank, timing: "5 March" }, "Ready on 5 March."), []);
+  assert.deepEqual(unsupported({ ...blank, timing: "2027-03-05" }, "Ready on 5 March 2027."), []);
+});
+
+test("unlisted currency codes are not ranked against each other", () => {
+  const r = compareOffers([site("a", 1, "100 THB", { ...blank, price: "100 THB" }), site("b", 1, "90 PLN", { ...blank, price: "90 PLN" })], "cheapest");
+  assert.equal(r.best, null);
+});
+
+test("free is zero in any currency, and only when the site said so", () => {
+  const rank = (reply) => compareOffers([site("a", 1, reply, { ...blank, price: "free" }), site("b", 1, "$40", { ...blank, price: "$40" })], "cheapest");
+  assert.equal(rank("It is free.").best.slot, "a");
+  assert.equal(rank("Feel free to ask; it is not free.").best.slot, "b");
+  assert.equal(amountOf("free shipping over $40"), 40);
+});
+
+test("a negated 'instant' does not beat a stated time", () => {
+  assert.equal(hoursOf("not instant, about 3 weeks"), 504);
+  assert.equal(hoursOf("not instant"), null);
 });
