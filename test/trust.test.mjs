@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { canonicalize, verifyTrustRecord } from "../src/trust.mjs";
+import { parseTrust } from "../src/parse.mjs";
 import { integrityOf } from "../src/rank.mjs";
 
 const b64url = (buf) => Buffer.from(buf).toString("base64url");
@@ -56,6 +57,30 @@ test("trust: non-string subject or alg gives a state, never an exception", async
   const weird = { toString: 1 };
   assert.equal((await verifyTrustRecord({ ...r, subject: weird }, "https://shop.example/a/")).state, "invalid");
   assert.equal((await verifyTrustRecord({ ...r, signature: { alg: weird, value: r.signature.value } }, "https://shop.example/a/")).state, "unsupported");
+});
+
+test("trust: a revocation counts as plain text or in capitals, and so does key_id", async () => {
+  const site = "https://shop.example/a/";
+  const r = await signed("https://shop.example/a");
+  assert.equal((await verifyTrustRecord(await signed("https://shop.example/a", { revoked_key_ids: "another key" }), site)).state, "valid");
+  for (const revoked_key_ids of [r.key_id, r.key_id.toUpperCase(), [r.key_id.toUpperCase()]]) {
+    assert.match((await verifyTrustRecord({ ...r, revoked_key_ids }, site)).detail, /revoked/);
+  }
+  assert.doesNotMatch((await verifyTrustRecord({ ...r, key_id: r.key_id.toUpperCase() }, site)).detail, /key_id/);
+});
+
+test("trust: a number JSON cannot hold fails verification, wherever it sits", async () => {
+  const r = await signed("https://shop.example/a", { limit: null });
+  assert.equal((await verifyTrustRecord(r, "https://shop.example/a/")).state, "valid");
+  assert.equal((await verifyTrustRecord({ ...r, limit: Infinity }, "https://shop.example/a/")).state, "invalid");
+  assert.equal((await verifyTrustRecord({ ...r, key: { ...r.key, x: Infinity } }, "https://shop.example/a/")).state, "invalid");
+  assert.throws(() => canonicalize([NaN]), TypeError);
+});
+
+test("integrity: an expiry date that is not text is expired; only a missing one never expires", () => {
+  const state = (expires_at) => integrityOf(parseTrust({ expires_at, claims: { networks: [{ name: "n", sha256: "ab" }] } }), { name: "n", digest: "ab" }, new Date("2026-12-11")).state;
+  for (const v of [1577836800, 0, false, ["2020-01-01"], { date: "2020-01-01" }, ""]) assert.equal(state(v), "expired", JSON.stringify(v));
+  for (const v of [undefined, null, "2027-01-01"]) assert.equal(state(v), "ok", String(v));
 });
 
 test("integrity: a network named like an Object.prototype key has no declared digest", () => {
