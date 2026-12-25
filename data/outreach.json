@@ -1743,6 +1743,90 @@
     "https://nilgai-coast-113.pages.dev/"
    ],
    "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/369#issuecomment-8029950818"
+  },
+  {
+   "to": "shehan121/rove",
+   "date": "2026-12-25",
+   "sites": [
+    "https://shehan121.github.io/rove/"
+   ],
+   "issue": "https://github.com/Shehan121/rove/issues/71"
+  },
+  {
+   "to": "Manu577228/FloodVeya",
+   "date": "2026-12-25",
+   "sites": [
+    "https://raw.githubusercontent.com/Manu577228/FloodVeya/b0db13cb6ab016dc19369425adb2c8458ce32fbf/agentic-web/peer/"
+   ],
+   "issue": "https://github.com/Manu577228/FloodVeya/issues/86"
+  },
+  {
+   "to": "chenzhiwei951/chenzhiwei951.github.io",
+   "date": "2026-12-25",
+   "sites": [
+    "https://chenzhiwei951.github.io/"
+   ],
+   "issue": "https://github.com/chenzhiwei951/chenzhiwei951.github.io/issues/1"
+  },
+  {
+   "to": "zhangir777/pegboard",
+   "date": "2026-12-25",
+   "sites": [
+    "https://zhangirakhmetov.me/pegboard/"
+   ],
+   "issue": "https://github.com/zhangir777/pegboard/issues/1"
+  },
+  {
+   "to": "pr#380",
+   "date": "2026-12-25",
+   "sites": [
+    "https://open-docent.open-docent.workers.dev/",
+    "https://open-docent-cma.open-docent.workers.dev/",
+    "https://open-docent-met.open-docent.workers.dev/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/380#issuecomment-8063882447"
+  },
+  {
+   "to": "pr#390",
+   "date": "2026-12-25",
+   "sites": [
+    "https://benchmark-lens-app.vercel.app/agents/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/390#issuecomment-8063889292"
+  },
+  {
+   "to": "xclusivkhodes/temaclear",
+   "date": "2026-12-25",
+   "sites": [
+    "https://xclusivkhodes.github.io/temaclear/",
+    "https://xclusivkhodes.github.io/temaclear/peers/freight-quote/"
+   ],
+   "issue": "https://github.com/Xclusivkhodes/temaclear/issues/1"
+  },
+  {
+   "to": "pr#379",
+   "date": "2026-12-25",
+   "sites": [
+    "https://samedaydesk-agentic-conformance-network-production.up.railway.app/"
+   ],
+   "comment": "https://github.com/cognizant-ai-labs/agentic-web/pull/379#issuecomment-8063902841"
+  },
+  {
+   "to": "kentsmallt/agenttrust-web",
+   "date": "2026-12-25",
+   "sites": [
+    "https://kentsmallt.github.io/agenttrust-web/"
+   ],
+   "issue": "https://github.com/kentsmallt/agenttrust-web/issues/1"
+  },
+  {
+   "to": "yachouya/honest-catalog",
+   "date": "2026-12-25",
+   "sites": [
+    "https://yachouya.github.io/honest-catalog/",
+    "https://yachouya.github.io/honest-catalog/peer/"
+   ],
+   "issue": "https://github.com/Yachouya/honest-catalog/issues/1"
   }
  ]
 }
