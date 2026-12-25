@@ -8,7 +8,7 @@
 // subscriptions. Servers whose registry entry requires a header (an API key) are skipped.
 
 import { readJson, writeJson } from "../src/store.mjs";
-import { advertised, eventType, eventsDirectory, rpcReply, EVENTS_EXTENSION } from "../src/mcp-events.mjs";
+import { advertised, eventType, eventsDirectory, pushProbeTarget, rpcReply, unsupportedAnswer, EVENTS_EXTENSION } from "../src/mcp-events.mjs";
 
 const args = process.argv.slice(2);
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
@@ -62,6 +62,7 @@ async function call(url, method, params, { version, session } = {}) {
       accept: "application/json, text/event-stream",
       "mcp-protocol-version": version,
       "mcp-method": method,
+      ...(typeof params?.name === "string" && { "mcp-name": params.name }),
       ...(session && { "mcp-session-id": session }),
     },
     body: JSON.stringify({ jsonrpc: "2.0", id, method, params }),
@@ -101,6 +102,16 @@ async function probe({ name, url }) {
       cursor = l.msg.result.nextCursor;
       if (!cursor) break;
     }
+    // How the server refuses a delivery mode a type does not offer (SEP-3415: -32026).
+    const target = pushProbeTarget(events);
+    if (target) {
+      try {
+        const s = await call(url, "events/stream", { name: target, arguments: {}, ...(version === "2026-07-28" && { _meta: meta(version) }) }, { version, session });
+        rec.pushRefusal = unsupportedAnswer(s.msg);
+      } catch {
+        rec.pushRefusal = "no-answer";
+      }
+    }
     return { ...rec, status: "ok", events };
   } catch (e) {
     return { ...rec, status: "unreachable", error: String(e.cause?.code ?? e.name ?? e.message).slice(0, 80) };
@@ -123,8 +134,9 @@ async function scan() {
   }));
   results.sort((a, b) => a.url.localeCompare(b.url));
   const counts = results.reduce((m, r) => ({ ...m, [r.status]: (m[r.status] ?? 0) + 1 }), {});
-  writeJson("mcp-events.json", { at: new Date().toISOString(), counts, servers: results });
-  log(JSON.stringify(counts));
+  const pushRefusals = results.reduce((m, r) => (r.pushRefusal ? { ...m, [r.pushRefusal]: (m[r.pushRefusal] ?? 0) + 1 } : m), {});
+  writeJson("mcp-events.json", { at: new Date().toISOString(), counts, pushRefusals, servers: results });
+  log(JSON.stringify({ ...counts, pushRefusals }));
 }
 
 function exportDirectory() {

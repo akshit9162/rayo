@@ -31,6 +31,24 @@ export function eventType(e) {
   };
 }
 
+/** The first event type that does not offer push: asking for push on it shows how the server refuses a mode. */
+export function pushProbeTarget(events) {
+  return (events ?? []).find((e) => Array.isArray(e.delivery) && !e.delivery.includes("push"))?.name ?? null;
+}
+
+/**
+ * How a server answered events/stream for a type that does not offer push. SEP-3415 asks for -32026
+ * (Unsupported); -32601 (Method not found) is for a server without the extension, which this one
+ * just showed it has by answering events/list.
+ */
+export function unsupportedAnswer(msg) {
+  if (!msg) return "no-answer";
+  if (msg.result) return "accepted";
+  if (msg.error?.code === -32026) return "unsupported";
+  if (msg.error?.code === -32601) return "method-not-found";
+  return "other-error";
+}
+
 /** The public directory: servers whose events/list answered, sorted, with no probe detail. */
 export function eventsDirectory(census) {
   const servers = (census.servers ?? [])

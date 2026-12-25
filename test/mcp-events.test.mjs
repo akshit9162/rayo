@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { advertised, eventType, eventsDirectory, rpcReply, searchEvents, EVENTS_EXTENSION } from "../src/mcp-events.mjs";
+import { advertised, eventType, eventsDirectory, rpcReply, searchEvents, pushProbeTarget, unsupportedAnswer, EVENTS_EXTENSION } from "../src/mcp-events.mjs";
 
 test("Events is advertised as an extension, as the design sketch's top-level key, or not at all", () => {
   assert.equal(advertised({ extensions: { [EVENTS_EXTENSION]: {} } }), "extension");
@@ -59,4 +59,14 @@ test("a reply is read from plain JSON or from the SSE event that answers our id"
   const sse = 'event: message\ndata: {"jsonrpc":"2.0","method":"notifications/message"}\n\nevent: message\ndata: {"jsonrpc":"2.0","id":7,\ndata: "result":{"ok":true}}\n\n';
   assert.deepEqual(rpcReply(sse, "text/event-stream; charset=utf-8", 7), { jsonrpc: "2.0", id: 7, result: { ok: true } });
   assert.equal(rpcReply("<html>", "text/html", 1), null);
+});
+
+test("the push check picks a type that does not offer push, and reads the answer as SEP-3415 asks", () => {
+  assert.equal(pushProbeTarget([{ name: "a", delivery: ["push", "poll"] }, { name: "b", delivery: ["poll"] }]), "b");
+  assert.equal(pushProbeTarget([{ name: "a", delivery: ["push"] }]), null);
+  assert.equal(unsupportedAnswer({ error: { code: -32026, message: "Unsupported" } }), "unsupported");
+  assert.equal(unsupportedAnswer({ error: { code: -32601, message: "Method not found" } }), "method-not-found");
+  assert.equal(unsupportedAnswer({ error: { code: -32602, message: "Invalid params" } }), "other-error");
+  assert.equal(unsupportedAnswer({ result: {} }), "accepted");
+  assert.equal(unsupportedAnswer(null), "no-answer");
 });

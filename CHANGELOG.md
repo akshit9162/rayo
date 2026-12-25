@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+- The MCP Events census now asks each server for push on a type that does not offer it and records how it refuses (`pushRefusal`). SEP-3415 asks for `-32026` Unsupported. In a probe of the 46 servers that answered `events/list`, 24 of the 37 that answered returned `-32601` Method not found instead and 9 returned `-32026`. The scan also sends `Mcp-Name` on requests that name an event type. See [the census notes](docs/mcp-events-census.md#refusing-a-delivery-mode).
 - Fix: the WebMCP census reads `exposedToOrigins`, the name the spec gave `registerTool()`'s exposure option on 23 December (webmcp#439). It read only the old `exposedTo`, so a site using the current name counted as exposing its tools to no other origin. The old name still counts.
 - The WebMCP census summary now counts tools still using the boolean hints (`readOnlyHint` and the rest) apart from tools using the enum hints that replaced them in webmcp#407 (`effectHint`, `outputTrustHint`, `audienceHint`). The 23 December crawl had 1,854 of 2,958 tools on the boolean hints and none on the enums, which had not merged yet.
 
