@@ -8,7 +8,7 @@ It works on any page built with the `agentify-website` chat widget, not only Ray
 
 - `claude` on your PATH, signed in.
 - Playwright: `npm i --no-save playwright` in this repo, or `--playwright <dir>` for a folder that has it.
-- Chrome is optional. Without `--chrome`, Playwright's own Chromium is used (`npx playwright install chromium`).
+- Chrome is optional. Without `--chrome` or `CHROME_PATH`, Playwright's own Chromium is used (`npx playwright install chromium`).
 
 ## Examples
 
@@ -32,6 +32,8 @@ Decline the card for one partner and allow the rest:
 ```sh
 node bin/stand-in.mjs https://your-site.example/ --message "Compare refund rules" --decline "Agent Atlas"
 ```
+
+Consent cards are allowed unless their text contains `--decline`. The confirm dialog a site opens before an irreversible action (a booking, a cancellation) counts as a card too. `--consent decline` declines every one of them, for runs nobody is watching, such as one an event started ([examples/events](../examples/events/README.md)). A declined dialog is closed with Escape, so it works whatever the site calls its buttons.
 
 The run prints each consent card, the chat's final text and any page errors. It exits 0 when the turn finished, 1 when it timed out or the page made no model call within a minute. `--out` saves every model call with the functions offered, the results of the last calls, the functions called and any the stand-in invented, which are dropped.
 

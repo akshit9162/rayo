@@ -11,8 +11,9 @@
 //   --click <sel>         click an element first (repeatable); with no --message this starts the turn
 //   --model <id>          the stand-in model (default claude-haiku-5-5)
 //   --decline <text>      decline consent cards that contain this text; others are allowed
+//   --consent decline     decline every consent card, for runs nobody is watching (an event woke them)
 //   --origin <https URL>  origin to serve a local folder at (default https://stand-in.example)
-//   --chrome <path>       a Chrome binary (default: Playwright's own Chromium)
+//   --chrome <path>       a Chrome binary (default: $CHROME_PATH, then Playwright's own Chromium)
 //   --playwright <dir>    a folder whose node_modules has playwright (default: this repo, then $PLAYWRIGHT_DIR)
 //   --shot <file.png>     save a screenshot of the page at the end
 //   --out <file.json>     save the run: model calls, consent cards, final chat text, page errors
@@ -42,6 +43,7 @@ for (let i = 0; i < args.length; i++) {
   else opts[key] = value;
 }
 const target = positional[0];
+if (opts.consent && opts.consent !== "decline" && opts.consent !== "allow") { console.error("--consent is allow or decline"); process.exit(2); }
 if (!target || (!opts.message && !opts.click.length)) {
   console.error('Usage: node bin/stand-in.mjs <site URL or folder> --message "..." [--fill sel=value] [--click sel] [--model id] [--decline text] [--shot file.png] [--out file.json]');
   process.exit(2);
@@ -100,7 +102,8 @@ function serveFile(pathname) {
 }
 
 const { chromium } = loadPlaywright();
-const browser = await chromium.launch(opts.chrome ? { executablePath: opts.chrome } : {});
+const chrome = opts.chrome ?? process.env.CHROME_PATH;
+const browser = await chromium.launch(chrome ? { executablePath: chrome } : {});
 const page = await browser.newPage({ viewport: { width: 1280, height: 1000 } });
 const errors = [];
 page.on("pageerror", (e) => errors.push(e.message));
@@ -169,9 +172,22 @@ while (Date.now() - started < timeoutMs) {
   if (await allow.count() && await allow.isVisible()) {
     const card = allow.locator("xpath=ancestor::*[contains(concat(' ', normalize-space(@class), ' '), ' ns-consent ')][1]");
     const text = (await card.innerText()).replace(/\s+/g, " ").trim();
-    const decline = opts.decline && text.includes(opts.decline);
+    const decline = opts.consent === "decline" || (opts.decline && text.includes(opts.decline));
     cards.push({ text: text.slice(0, 300), decision: decline ? "decline" : "allow" });
     await card.locator(`button[data-d=${decline ? "decline" : "allow"}]`).click();
+    quiet = 0;
+    continue;
+  }
+  // An irreversible action on the site itself asks in a modal dialog: the runtime's
+  // "Review actions" or the site's own ("Book this stay?"). Escape cancels any modal dialog,
+  // so a decline needs no button names; an allow clicks the dialog's first button.
+  const dialog = page.locator("dialog[open]").first();
+  if (await dialog.count()) {
+    const text = (await dialog.innerText()).replace(/\s+/g, " ").trim();
+    const decline = opts.consent === "decline" || (opts.decline && text.includes(opts.decline));
+    cards.push({ text: text.slice(0, 300), decision: decline ? "decline" : "allow" });
+    if (decline) await page.keyboard.press("Escape");
+    else await dialog.getByRole("button").first().click();
     quiet = 0;
     continue;
   }

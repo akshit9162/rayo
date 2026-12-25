@@ -1,0 +1,15 @@
+{
+  "id": "guest-question",
+  "source": {
+    "type": "mcp-events",
+    "command": "node examples/events/guest-inbox-server.js",
+    "event": "guest.question",
+    "mode": "push"
+  },
+  "limit": { "perHour": 10 },
+  "until": "1d",
+  "do": {
+    "type": "command",
+    "run": "node examples/events/answer-guest.mjs ${RAYO_SITE}"
+  }
+}
