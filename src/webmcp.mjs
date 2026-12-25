@@ -12,7 +12,7 @@ export const RECORDER = String.raw`(() => {
   if (window.__webmcpCensus) return;
   const log = { calls: [] };
   Object.defineProperty(window, "__webmcpCensus", { value: log });
-  const FIELDS = ["name", "title", "description", "inputSchema", "outputSchema", "annotations", "naturalLanguageProperties", "exposedTo", "tools"];
+  const FIELDS = ["name", "title", "description", "inputSchema", "outputSchema", "annotations", "naturalLanguageProperties", "exposedToOrigins", "exposedTo", "tools"];
   const copy = (v, depth = 0) => {
     if (typeof v === "function") return "[function]";
     if (v === null || typeof v !== "object") return v;
@@ -112,7 +112,8 @@ function fromImperative(t, api, options) {
     inputSchema: src.inputSchema ?? null,
     outputSchema: src.outputSchema ?? null,
     annotations: src.annotations ?? null,
-    exposedTo: options?.exposedTo ?? null,
+    // webmcp#439 renamed exposedTo to exposedToOrigins; pages written before it still pass the old name.
+    exposedTo: options?.exposedToOrigins ?? options?.exposedTo ?? null,
   };
 }
 

@@ -28,6 +28,14 @@ test("webmcp: the recorder captures the spec shape and the older navigator.model
   assert.equal(tools[0].annotations.consequentialHint, true);
 });
 
+test("webmcp: exposedToOrigins, the spec's name since webmcp#439, counts as exposure", () => {
+  const p = page();
+  vm.runInContext(`
+    window.toolManager.registerTool({ name: "a", naturalLanguageProperties: { description: "A", inputSchema: {}, outputSchema: {} }, execute() {} }, { exposedToOrigins: ["https://b.example"] });
+  `, p.ctx);
+  assert.deepEqual(normalize(p.log())[0].exposedTo, ["https://b.example"]);
+});
+
 test("webmcp: the recorder captures document.modelContext.registerTool", () => {
   class Navigator {}
   class Document {}
