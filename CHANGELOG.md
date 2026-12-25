@@ -3,6 +3,7 @@
 ## 2026-12-26
 
 - Fix: the WebMCP census reads `exposedToOrigins`, the name the spec gave `registerTool()`'s exposure option on 23 December (webmcp#439). It read only the old `exposedTo`, so a site using the current name counted as exposing its tools to no other origin. The old name still counts.
+- The WebMCP census summary now counts tools still using the boolean hints (`readOnlyHint` and the rest) apart from tools using the enum hints that replaced them in webmcp#407 (`effectHint`, `outputTrustHint`, `audienceHint`). The 23 December crawl had 1,854 of 2,958 tools on the boolean hints and none on the enums, which had not merged yet.
 
 ## 2026-12-25
 

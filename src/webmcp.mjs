@@ -170,6 +170,10 @@ export function check(tool) {
   };
 }
 
+const BOOLEAN_HINTS = ["readOnlyHint", "consequentialHint", "untrustedContentHint", "debugging"];
+const ENUM_HINTS = ["effectHint", "outputTrustHint", "audienceHint"];
+const hasAny = (a, keys) => !!a && typeof a === "object" && keys.some((k) => k in a);
+
 // Totals over every site's tools; duplicates are counted per page.
 export function summarize(sites) {
   const ok = sites.filter((s) => s.ok);
@@ -205,6 +209,9 @@ export function summarize(sites) {
     stringFields: all.reduce((s, { c }) => s + c.stringFields, 0),
     stringFieldsWithMaxLength: all.reduce((s, { c }) => s + c.stringFieldsWithMaxLength, 0),
     withAnnotations: n((c) => c.annotations),
+    // webmcp#407 replaced the boolean hints with enums; these show how far sites have moved.
+    booleanHints: n((_, t) => hasAny(t.annotations, BOOLEAN_HINTS)),
+    enumHints: n((_, t) => hasAny(t.annotations, ENUM_HINTS)),
     readOnlyHint: n((c) => c.annotations?.readOnly),
     untrustedContentHint: n((c) => c.annotations?.untrusted),
     consequentialHint: n((c) => c.annotations?.consequential),

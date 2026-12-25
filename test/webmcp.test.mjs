@@ -155,3 +155,13 @@ test("the census counts effectHint like the old boolean hints", () => {
   assert.equal(s.untrustedContentHint, 1);
   assert.equal(s.looksConsequentialWithoutHint, 0);
 });
+
+test("the census counts tools still on the boolean hints apart from tools on the enum hints", () => {
+  const s = summarize([{ url: "https://e.example", ok: true, tools: [
+    { name: "a", description: "A", inputSchema: {}, annotations: { readOnlyHint: true } },
+    { name: "b", description: "B", inputSchema: {}, annotations: { effectHint: "modifies" } },
+    { name: "c", description: "C", inputSchema: {}, annotations: { title: "C" } },
+  ] }]);
+  assert.equal(s.booleanHints, 1);
+  assert.equal(s.enumHints, 1);
+});
