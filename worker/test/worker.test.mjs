@@ -7,9 +7,13 @@ const SITE = "https://rayo.test/";
 const directory = { generatedAt: "2026-12-23T00:00:00Z", sites: [
   { url: "https://flights.example/", tools: [{ name: "search_flights", description: "Search for available flights between cities.", readOnly: true, consequential: false }] },
 ] };
+const events = { generatedAt: "2026-12-25T00:00:00Z", probed: 40, advertising: 1, servers: [
+  { name: "polls.example/mcp", url: "https://polls.example/mcp", advertised: "extension", events: [{ name: "poll.response.created", description: "Someone answered a poll.", delivery: ["poll"] }] },
+] };
 globalThis.fetch = async (url) => {
   if (String(url) === `${SITE}data/index.json`) return new Response(JSON.stringify(index));
   if (String(url) === `${SITE}data/webmcp-directory.json`) return new Response(JSON.stringify(directory));
+  if (String(url) === `${SITE}data/mcp-events-directory.json`) return new Response(JSON.stringify(events));
   return new Response("not found", { status: 404 });
 };
 const { default: worker } = await import("../src/worker.mjs");
@@ -22,7 +26,7 @@ test("MCP: initialize, list and call the shared reads", async () => {
   const init = await (await call("/mcp", { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18" } })).json();
   assert.equal(init.result.protocolVersion, "2025-06-18");
   const list = await (await call("/mcp", { jsonrpc: "2.0", id: 2, method: "tools/list" })).json();
-  assert.deepEqual(list.result.tools.map((t) => t.name), ["search_agentic_web", "get_network_report", "get_index_info", "search_webmcp_tools", "check_site", "get_report_card", "verify_report"]);
+  assert.deepEqual(list.result.tools.map((t) => t.name), ["search_agentic_web", "get_network_report", "get_index_info", "search_webmcp_tools", "search_mcp_events", "check_site", "get_report_card", "verify_report"]);
   const hit = await (await call("/mcp", { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "search_agentic_web", arguments: { query: "order pizza" } } })).json();
   assert.equal(hit.result.isError, false);
   assert.ok(hit.result.structuredContent.results.length > 0);
@@ -33,6 +37,13 @@ test("MCP: search_webmcp_tools finds a page's tool in the WebMCP directory", asy
   assert.equal(hit.result.isError, false);
   assert.equal(hit.result.structuredContent.builtAt, "2026-12-23T00:00:00Z");
   assert.deepEqual(hit.result.structuredContent.results.map((r) => [r.site, r.name]), [["https://flights.example/", "search_flights"]]);
+});
+
+test("MCP: search_mcp_events finds an event type in the MCP Events directory", async () => {
+  const hit = await (await call("/mcp", { jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "search_mcp_events", arguments: { query: "poll answered" } } })).json();
+  assert.equal(hit.result.isError, false);
+  assert.equal(hit.result.structuredContent.builtAt, "2026-12-25T00:00:00Z");
+  assert.deepEqual(hit.result.structuredContent.results.map((r) => [r.url, r.name, r.delivery]), [["https://polls.example/mcp", "poll.response.created", ["poll"]]]);
 });
 
 test("MCP: a browser request with a foreign Origin is refused, as the spec asks", async () => {

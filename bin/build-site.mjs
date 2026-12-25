@@ -9,6 +9,9 @@ mkdirSync(new URL("site/data/", root), { recursive: true });
 // search.mjs runs the page's search; the rest let the page check a publisher's site with the crawl's own code.
 for (const m of ["search", "check", "visit", "rank", "parse", "safety", "trust", "history", "permissions", "offers", "webmcp-directory"]) copyFileSync(new URL(`src/${m}.mjs`, root), new URL(`site/lib/${m}.mjs`, root));
 copyFileSync(new URL("data/index.json", root), new URL("site/data/index.json", root));
-// The WebMCP directory comes from a local census run (bin/webmcp-census.mjs export), not the crawl.
-if (existsSync(new URL("data/webmcp-directory.json", root))) copyFileSync(new URL("data/webmcp-directory.json", root), new URL("site/data/webmcp-directory.json", root));
+// The census directories come from local runs (bin/webmcp-census.mjs export,
+// bin/mcp-events-census.mjs export), not the crawl.
+for (const f of ["webmcp-directory.json", "mcp-events-directory.json"]) {
+  if (existsSync(new URL(`data/${f}`, root))) copyFileSync(new URL(`data/${f}`, root), new URL(`site/data/${f}`, root));
+}
 console.error("site/lib/ and site/data/ updated");

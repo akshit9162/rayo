@@ -4,6 +4,7 @@
 import { SearchPage, statsNote } from "../../site/script.js";
 import { checkSite } from "../../src/check.mjs";
 import { searchTools } from "../../src/webmcp-directory.mjs";
+import { searchEvents } from "../../src/mcp-events.mjs";
 import { ALG, cardFor, keyId, publicJwk, signCard, sinceCard, verifyCard } from "../../src/card.mjs";
 import { readCapped } from "../../src/fetch.mjs";
 
@@ -40,6 +41,15 @@ const TOOLS = [
     description: "Search the WebMCP tools that live web pages register for in-browser agents, such as \"search flights\". Returns up to 10 tools, best first, each with the page that registers it, its description, and whether it says it only reads or has real effects. From Rayo's WebMCP census: one page load per site, so tools that appear only after a click are missing.",
     inputSchema: { type: "object", additionalProperties: false, required: ["query"], properties: {
       query: { type: "string", minLength: 2, maxLength: 200, description: "The job in a few plain words." },
+      limit: { type: "integer", minimum: 1, maximum: 10 },
+    } },
+    annotations: { readOnlyHint: true, openWorldHint: false },
+  },
+  {
+    name: "search_mcp_events",
+    description: "Search the event types that public MCP servers offer through the MCP Events extension, such as \"new order\" or \"build failed\". Returns up to 10 event types, best first, each with its server, description and delivery modes (poll, push, webhook). From Rayo's census of the MCP Registry: servers that need a key or an account are not probed.",
+    inputSchema: { type: "object", additionalProperties: false, required: ["query"], properties: {
+      query: { type: "string", minLength: 2, maxLength: 200, description: "What should happen, in a few plain words." },
       limit: { type: "integer", minimum: 1, maximum: 10 },
     } },
     annotations: { readOnlyHint: true, openWorldHint: false },
@@ -129,13 +139,16 @@ async function page(env) {
   return p;
 }
 
-let directoryCache = null;
-async function webmcpDirectory(env) {
-  if (directoryCache && Date.now() - directoryCache.at < INDEX_TTL_MS) return directoryCache.dir;
-  const r = await fetch(new URL("data/webmcp-directory.json", env.SITE), { cf: { cacheTtl: 600 } });
-  if (!r.ok) throw new Error(`the WebMCP directory answered HTTP ${r.status}`);
-  directoryCache = { at: Date.now(), dir: await r.json() };
-  return directoryCache.dir;
+// The census directories the site publishes, by file name.
+const directoryCache = new Map();
+async function directory(env, file) {
+  const hit = directoryCache.get(file);
+  if (hit && Date.now() - hit.at < INDEX_TTL_MS) return hit.dir;
+  const r = await fetch(new URL(`data/${file}`, env.SITE), { cf: { cacheTtl: 600 } });
+  if (!r.ok) throw new Error(`data/${file} answered HTTP ${r.status}`);
+  const dir = await r.json();
+  directoryCache.set(file, { at: Date.now(), dir });
+  return dir;
 }
 
 // Public HTTPS GETs only, size-capped; a site's files are parsed, never echoed back.
@@ -171,10 +184,14 @@ async function sha256(text) {
 
 export async function callTool(env, name, args = {}) {
   if (name === "check_site") return checkSite(String(args.url ?? ""), siteReader(), { sha256 });
+  const limit = Math.min(10, Math.max(1, Number(args.limit) || 5));
   if (name === "search_webmcp_tools") {
-    const dir = await webmcpDirectory(env);
-    const limit = Math.min(10, Math.max(1, Number(args.limit) || 5));
+    const dir = await directory(env, "webmcp-directory.json");
     return { builtAt: dir.generatedAt, results: searchTools(dir, String(args.query ?? ""), { limit }) };
+  }
+  if (name === "search_mcp_events") {
+    const dir = await directory(env, "mcp-events-directory.json");
+    return { builtAt: dir.generatedAt, results: searchEvents(dir, String(args.query ?? ""), { limit }) };
   }
   const p = await page(env);
   if (name === "search_agentic_web") return p.search(args);
@@ -219,7 +236,7 @@ async function mcp(request, env) {
       protocolVersion: MCP_VERSIONS.includes(asked) ? asked : MCP_VERSIONS[0],
       capabilities: { tools: { listChanged: false } },
       serverInfo: { name: "rayo", title: "Rayo: search the open agentic web", version: "1.0.0" },
-      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. search_webmcp_tools finds tools that web pages register for in-browser agents. get_report_card gives a signed card for one network that verify_report can check later. Everything here only reads.",
+      instructions: "Find open agentic websites for a job with search_agentic_web, explain a result with get_network_report, and check a publisher's own site with check_site. search_webmcp_tools finds tools that web pages register for in-browser agents, and search_mcp_events finds event types MCP servers offer. get_report_card gives a signed card for one network that verify_report can check later. Everything here only reads.",
     }));
   }
   if (method === "ping") return json(rpc(id, {}));
