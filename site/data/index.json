@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T08:34:05.434Z",
+ "generatedAt": "2026-12-25T10:41:46.469Z",
  "weights": {
   "probes": 0.3,
   "conformance": 0.25,
@@ -20,7 +20,7 @@
   "sites": 597,
   "networks": 643,
   "edges": 927,
-  "misses": 287,
+  "misses": 210,
   "probed": 491
  },
  "networks": [
@@ -541,7 +541,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.45418062517290614,
+    "links": 0.4541806251729062,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -936,7 +936,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.37593938202465726,
+    "links": 0.3759393820246573,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1116,7 +1116,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.37593938202465726,
+    "links": 0.3759393820246573,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1452,7 +1452,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2657974244833127,
+    "links": 0.2657974244833128,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1616,7 +1616,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2657974244833127,
+    "links": 0.2657974244833128,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -1793,7 +1793,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2002,7 +2002,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.43303529715266614,
+    "links": 0.4330352971526661,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2207,7 +2207,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.43303529715266614,
+    "links": 0.4330352971526661,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2492,7 +2492,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.43303529715266614,
+    "links": 0.4330352971526661,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2745,7 +2745,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.42230902773307355,
+    "links": 0.4223090277330736,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -2934,7 +2934,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.6893591354624611,
+    "links": 0.689359135462461,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -3128,7 +3128,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.17542480948275935,
+    "links": 0.17542480948275938,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3502,7 +3502,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.15833102564322943,
+    "links": 0.15833102564322946,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -3897,7 +3897,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.4495309307228155,
+    "links": 0.4495309307228156,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4062,7 +4062,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4274,7 +4274,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4439,7 +4439,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -4617,7 +4617,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -4765,7 +4765,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -4934,7 +4934,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -5105,7 +5105,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -5276,7 +5276,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -5437,7 +5437,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -5790,7 +5790,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -5935,7 +5935,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -6080,7 +6080,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -6256,7 +6256,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5692921831744822,
+    "links": 0.5692921831744823,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8099,7 +8099,7 @@
     "live": 1,
     "acts": 1,
     "honest": 1,
-    "fresh": 0.973,
+    "fresh": 0.972,
     "record": 1
    },
    "record": {
@@ -8513,7 +8513,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.19042760127743832,
+    "links": 0.19042760127743835,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -8702,7 +8702,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.46649563019854123,
+    "links": 0.4664956301985413,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -8931,7 +8931,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -9124,7 +9124,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.10805567224807089,
+    "links": 0.10805567224807087,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -9502,7 +9502,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.10805567224807089,
+    "links": 0.10805567224807087,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -9693,7 +9693,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.10805567224807089,
+    "links": 0.10805567224807087,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -9889,7 +9889,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10065,7 +10065,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -10245,7 +10245,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -10426,7 +10426,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -10607,7 +10607,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -10774,7 +10774,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -11171,7 +11171,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -11350,7 +11350,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -11548,7 +11548,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -11744,7 +11744,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -11926,7 +11926,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -13387,7 +13387,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.23065139740011953,
+    "links": 0.23065139740011956,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -13805,7 +13805,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.22562283296071398,
+    "links": 0.22562283296071395,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -13980,7 +13980,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.20303810344143944,
+    "links": 0.20303810344143947,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14359,7 +14359,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.17333512506104456,
+    "links": 0.17333512506104454,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14759,7 +14759,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.4917160809525129,
+    "links": 0.491716080952513,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -14961,7 +14961,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1565125345239572,
+    "links": 0.15651253452395722,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15354,7 +15354,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.1288992405652771,
+    "links": 0.12889924056527713,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15517,7 +15517,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15708,7 +15708,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -15865,7 +15865,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16039,7 +16039,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16215,7 +16215,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16414,7 +16414,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16552,7 +16552,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16694,7 +16694,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -16875,7 +16875,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -17066,7 +17066,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -17404,7 +17404,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11099379024583914,
+    "links": 0.11099379024583912,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -18093,7 +18093,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -18785,7 +18785,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -18927,7 +18927,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -19680,7 +19680,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -19898,7 +19898,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.07187495713770901,
+    "links": 0.071874957137709,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -24034,7 +24034,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.2338729483619655,
+    "links": 0.23387294836196554,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -29637,7 +29637,7 @@
     "live": 1,
     "acts": 0.5,
     "honest": 1,
-    "fresh": 0.983,
+    "fresh": 0.982,
     "record": 1
    },
    "record": {
@@ -29791,7 +29791,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.21624578781138065,
+    "links": 0.21624578781138068,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -30431,7 +30431,7 @@
     }
    ],
    "bridgeAnswers": true,
-   "digest": "ae253592170001602aa784379e5e079afd27ac7392aca16d1344ab5c103162fb",
+   "digest": "5d9ef75faf43ed77510a196a644a26ed67ca4ef903637b9310d646e68776f3c4",
    "checks": [
     {
      "id": "manifest",
@@ -30668,7 +30668,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.20274485058100847,
+    "links": 0.2027448505810085,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -30847,7 +30847,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.18831523365066585,
+    "links": 0.18831523365066588,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -31160,7 +31160,7 @@
     }
    ],
    "bridgeAnswers": true,
-   "digest": "68a9fb6ab43b45d61cff8fa7dee7b08829d02edfd04e9024c492d7d79ddb853f",
+   "digest": "c36a2d59899415510f79752409c884315962e449e5e796360067afb5fd97682a",
    "checks": [
     {
      "id": "manifest",
@@ -31410,7 +31410,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.14781151552407926,
+    "links": 0.14781151552407928,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -31777,7 +31777,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.6319363364953726,
+    "links": 0.6319363364953725,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -31816,7 +31816,6 @@
    ],
    "sources": [
     "list",
-    "pr:#369",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -32159,7 +32158,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -32338,7 +32337,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -32514,7 +32513,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -32707,7 +32706,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -32907,7 +32906,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.09718714326649909,
+    "links": 0.09718714326649908,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33753,7 +33752,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08379887952895723,
+    "links": 0.08379887952895722,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -33925,7 +33924,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08379887952895723,
+    "links": 0.08379887952895722,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34098,7 +34097,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08379887952895723,
+    "links": 0.08379887952895722,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34416,7 +34415,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34593,7 +34592,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34752,7 +34751,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -34911,7 +34910,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -36086,7 +36085,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06999223254961719,
+    "links": 0.06999223254961717,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -41542,7 +41541,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.4640918598966251,
+    "links": 0.46409185989662516,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -41722,7 +41721,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 1,
     "honest": 1,
@@ -41865,7 +41864,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -42003,7 +42002,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -42563,7 +42562,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -42735,7 +42734,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -42907,7 +42906,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -43098,7 +43097,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -43418,6 +43417,10 @@
      "description": ""
     },
     {
+     "name": "website_search_mcp_events",
+     "description": ""
+    },
+    {
      "name": "website_line_up_sites",
      "description": ""
     },
@@ -43437,6 +43440,7 @@
     "get_network_report",
     "get_index_info",
     "search_webmcp_tools",
+    "search_mcp_events",
     "line_up_sites",
     "compare_offers"
    ],
@@ -43454,12 +43458,16 @@
      "effect": "read"
     },
     {
+     "name": "search_mcp_events",
+     "effect": "read"
+    },
+    {
      "name": "get_index_info",
      "effect": "read"
     }
    ],
    "bridgeAnswers": true,
-   "digest": "49c1e0e73302ad2306354a3422d8e2a8156153eeb17bcd460708b841607d777f",
+   "digest": "13c2c6c1bcd1c77ad1702c479c74b8d1e3601374ea38fe5c48d716097b7b5293",
    "checks": [
     {
      "id": "manifest",
@@ -43469,7 +43477,7 @@
     {
      "id": "definition",
      "pass": true,
-     "detail": "8 agents, front agent defined"
+     "detail": "9 agents, front agent defined"
     },
     {
      "id": "cors",
@@ -43494,12 +43502,12 @@
     {
      "id": "live_for_callers",
      "pass": true,
-     "detail": "shares search_agentic_web, get_network_report, search_webmcp_tools, get_index_info with any site"
+     "detail": "shares search_agentic_web, get_network_report, search_webmcp_tools, search_mcp_events, get_index_info with any site"
     },
     {
      "id": "acts",
      "pass": true,
-     "detail": "site actions: search_agentic_web, get_network_report, get_index_info, search_webmcp_tools, line_up_sites, compare_offers"
+     "detail": "site actions: search_agentic_web, get_network_report, get_index_info, search_webmcp_tools, search_mcp_events, line_up_sites, compare_offers"
     },
     {
      "id": "honest",
@@ -43537,6 +43545,7 @@
      "get_index_info",
      "get_network_report",
      "search_agentic_web",
+     "search_mcp_events",
      "search_webmcp_tools"
     ],
     "writes": [],
@@ -43544,7 +43553,7 @@
     "partners": [],
     "mcp": [],
     "callers": "any site",
-    "text": "Can do for other sites: 4 reads. Contacts no other site. Gets only the request text, no chat history or private data."
+    "text": "Can do for other sites: 5 reads. Contacts no other site. Gets only the request text, no chat history or private data."
    },
    "penalty": 1,
    "score": 0.782,
@@ -44770,7 +44779,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5324858168240194,
+    "links": 0.5324858168240193,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -44954,7 +44963,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.5176166092336265,
+    "links": 0.5176166092336264,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -45150,7 +45159,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.17542480948275935,
+    "links": 0.17542480948275938,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -45351,7 +45360,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -45524,7 +45533,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -45730,7 +45739,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -45935,7 +45944,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -46252,7 +46261,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.46649563019854123,
+    "links": 0.4664956301985413,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -46801,7 +46810,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11299541677102971,
+    "links": 0.11299541677102973,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -49614,7 +49623,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -49775,7 +49784,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -49935,7 +49944,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -50091,7 +50100,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -50247,7 +50256,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -50404,7 +50413,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -50858,7 +50867,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.23065139740011953,
+    "links": 0.23065139740011956,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -52709,7 +52718,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.19592782011814644,
+    "links": 0.19592782011814647,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -52892,7 +52901,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.3335847774813127,
+    "links": 0.33358477748131277,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -53260,7 +53269,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.1288992405652771,
+    "links": 0.12889924056527713,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -53610,7 +53619,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -53762,7 +53771,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -53906,7 +53915,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -54080,7 +54089,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -55020,7 +55029,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -55356,7 +55365,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -55706,7 +55715,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.074176064967599,
+    "links": 0.07417606496759901,
     "live": 0,
     "acts": 1,
     "honest": 0,
@@ -61650,7 +61659,7 @@
     "live": 0,
     "acts": 0.5,
     "honest": 1,
-    "fresh": 0.968,
+    "fresh": 0.967,
     "record": 1
    },
    "record": {
@@ -61854,7 +61863,6 @@
    ],
    "sources": [
     "list",
-    "pr:#377",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -62020,7 +62028,6 @@
    ],
    "sources": [
     "list",
-    "pr:#377",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -62146,7 +62153,7 @@
     "live": 0,
     "acts": 0.5,
     "honest": 1,
-    "fresh": 0.952,
+    "fresh": 0.951,
     "record": 1
    },
    "record": {
@@ -62308,7 +62315,7 @@
     "live": 0,
     "acts": 0.5,
     "honest": 1,
-    "fresh": 0.92,
+    "fresh": 0.919,
     "record": 1
    },
    "record": {
@@ -62433,7 +62440,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.20274485058100847,
+    "links": 0.2027448505810085,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -63822,7 +63829,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#373",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -63996,7 +64002,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#374",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -64173,7 +64178,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#376",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -64909,7 +64913,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#372",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -65088,7 +65091,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#377",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -65282,7 +65284,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#371",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -65763,7 +65764,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.1475928885979992,
+    "links": 0.14759288859799918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -65964,7 +65965,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -66151,7 +66152,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -66331,7 +66332,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -66680,7 +66681,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -67037,7 +67038,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -69177,7 +69178,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -69853,7 +69854,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -70140,7 +70141,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -70720,7 +70721,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#370",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -72794,7 +72794,7 @@
     "live": 0,
     "acts": 0.5,
     "honest": 0,
-    "fresh": 0.926,
+    "fresh": 0.925,
     "record": 1
    },
    "record": {
@@ -72925,7 +72925,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.17542480948275935,
+    "links": 0.17542480948275938,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -73688,7 +73688,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.252596118876229,
+    "links": 0.25259611887622907,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -73821,7 +73821,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 1,
@@ -74502,7 +74502,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.06999223254961719,
+    "links": 0.06999223254961717,
     "live": 0,
     "acts": 0.5,
     "honest": 0,
@@ -74678,7 +74678,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.39901175919856935,
+    "links": 0.3990117591985694,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -75733,7 +75733,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -77276,7 +77276,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -77532,7 +77532,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -77660,7 +77660,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -77788,7 +77788,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -77915,7 +77915,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -78041,7 +78041,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -78167,7 +78167,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.95,
+    "fresh": 0.949,
     "record": 1
    },
    "record": {
@@ -78697,7 +78697,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.926,
+    "fresh": 0.925,
     "record": 1
    },
    "record": {
@@ -79458,7 +79458,7 @@
    ],
    "sharedActions": [],
    "bridgeAnswers": null,
-   "digest": "104fa5e45ace9ccc19ac85ec4c2e6f73e79250cb5f6d04eb267f57a42994f4b4",
+   "digest": "64bdcfb4a552c38c43b0364e89c5a7f367937e93a251d0b63a80dcdd69e00d38",
    "checks": [
     {
      "id": "manifest",
@@ -80799,7 +80799,7 @@
    "signals": {
     "probes": 0.6666666666666666,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -81577,7 +81577,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 1,
     "honest": 0,
@@ -83176,7 +83176,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -83301,7 +83301,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -83694,7 +83694,7 @@
     }
    ],
    "bridgeAnswers": true,
-   "digest": "58291b9cf866297da4b999d6104b8b9fa67ff60cfda38a3237fcf23cf5661507",
+   "digest": "edf50babc989368af92c5530bf5d465e5ec7fbf25583a5662861b6fd69494ef1",
    "checks": [
     {
      "id": "manifest",
@@ -85349,7 +85349,6 @@
    "inbound": [],
    "sources": [
     "list",
-    "pr:#378",
     "pr:#392",
     "pr:#393",
     "pr:#396",
@@ -87973,7 +87972,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -88100,7 +88099,7 @@
    "signals": {
     "probes": 1,
     "conformance": 0.6666666666666666,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -89146,7 +89145,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -90152,7 +90151,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -90301,7 +90300,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -90461,7 +90460,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -91198,7 +91197,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -91584,7 +91583,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -91891,7 +91890,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -92131,7 +92130,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -92307,7 +92306,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -92497,7 +92496,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -92673,7 +92672,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.18464390622219737,
+    "links": 0.1846439062221974,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -92974,7 +92973,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -93132,7 +93131,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -93909,7 +93908,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -94011,7 +94010,7 @@
     }
    ],
    "bridgeAnswers": true,
-   "digest": "68a9fb6ab43b45d61cff8fa7dee7b08829d02edfd04e9024c492d7d79ddb853f",
+   "digest": "c36a2d59899415510f79752409c884315962e449e5e796360067afb5fd97682a",
    "checks": [
     {
      "id": "manifest",
@@ -94067,7 +94066,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.14344137186395373,
+    "links": 0.14344137186395375,
     "live": 1,
     "acts": 1,
     "honest": 1,
@@ -95170,7 +95169,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.11299541677102971,
+    "links": 0.11299541677102973,
     "live": 1,
     "acts": 0.5,
     "honest": 0,
@@ -95616,7 +95615,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.433035297152666,
+    "links": 0.43303529715266603,
     "live": 0,
     "acts": 0.5,
     "honest": 1,
@@ -96576,7 +96575,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.3335847774813127,
+    "links": 0.33358477748131277,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -98817,7 +98816,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -98993,7 +98992,7 @@
    "signals": {
     "probes": null,
     "conformance": 1,
-    "links": 0.08338049628715904,
+    "links": 0.08338049628715903,
     "live": 1,
     "acts": 0.5,
     "honest": 1,
@@ -102202,7 +102201,7 @@
    "signals": {
     "probes": null,
     "conformance": 0.6666666666666666,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -103254,7 +103253,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -103377,7 +103376,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.12019822156539917,
+    "links": 0.12019822156539918,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -104119,7 +104118,7 @@
     "live": 0,
     "acts": 0,
     "honest": 0,
-    "fresh": 0.952,
+    "fresh": 0.951,
     "record": 0
    },
    "record": {
@@ -105107,7 +105106,7 @@
    "signals": {
     "probes": 1,
     "conformance": 1,
-    "links": 0.252596118876229,
+    "links": 0.25259611887622907,
     "live": 0,
     "acts": 0,
     "honest": 0,
@@ -105907,22 +105906,6 @@
  ],
  "misses": [
   {
-   "base": "https://17291856.github.io/relaygrid/pharmacy/",
-   "sources": [
-    "github:17291856/relaygrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://17291856.github.io/relaygrid/shelter/",
-   "sources": [
-    "github:17291856/relaygrid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://2738777-ai.github.io/",
    "sources": [
     "list",
@@ -105934,14 +105917,6 @@
     "pr:#399",
     "pr:#400",
     "pr:#402"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://2738777-ai.github.io/agentic-trust-hub/B_injected/",
-   "sources": [
-    "github:2738777-ai/agentic-trust-hub"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -106195,46 +106170,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://anayamanik34-art.github.io/access-day/kettlewick-cafe/",
-   "sources": [
-    "github:anayamanik34-art/access-day"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://ankommen-desk.pages.dev/desk/",
-   "sources": [
-    "github:vsolano9/ankommen"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://ankommen-desk.pages.dev/office/",
-   "sources": [
-    "github:vsolano9/ankommen"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://ankommen-desk.pages.dev/src/desk/",
-   "sources": [
-    "github:vsolano9/ankommen"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://ankommen-desk.pages.dev/src/office/",
-   "sources": [
-    "github:vsolano9/ankommen"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
    "base": "https://aphrogenes.com/",
    "sources": [
     "list",
@@ -106443,78 +106378,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://brnrd.dev/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/demos/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/docs/public/demos/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://brnrd.dev/frontend/static/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/public/demos/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/src/frontend/static/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://brnrd.dev/static/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://changgi.github.io/",
    "sources": [
     "list",
@@ -106701,30 +106564,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://deveshsamant.github.io/candid/",
-   "sources": [
-    "github:Deveshsamant/candid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://deveshsamant.github.io/candid/candidate/",
-   "sources": [
-    "github:Deveshsamant/candid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://deveshsamant.github.io/candid/templates/candidate/",
-   "sources": [
-    "github:Deveshsamant/candid"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://devpost.com/",
    "sources": [
     "list",
@@ -106775,70 +106614,6 @@
     "pr:#399",
     "pr:#400",
     "pr:#402"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/app/app/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/app/depth_3/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/app/lab-peers/depth_3/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/app/lab-peers/near_name/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/app/near_name/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/depth_3/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://driedsandwich.github.io/peer-preflight-lab/near_name/",
-   "sources": [
-    "github:Driedsandwich/peer-preflight-lab"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -106917,22 +106692,6 @@
     "pr:#400",
     "pr:#402",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://fourbis.github.io/4bis.relay-showcase/",
-   "sources": [
-    "github:FourBis/4bis.relay-showcase"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://fourbis.github.io/4bis.relay-showcase/site/agent/",
-   "sources": [
-    "github:FourBis/4bis.relay-showcase"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -109453,78 +109212,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://hugimuni-labs.github.io/brnrd/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/docs/public/demos/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/frontend/static/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/public/demos/handoff/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/src/frontend/static/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://hugimuni-labs.github.io/brnrd/static/demos/client-brief/",
-   "sources": [
-    "github:hugimuni-labs/brnrd"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://hydrogrid-agentic-desk.vercel.app/",
    "sources": [
     "pr:#234",
@@ -110009,30 +109696,6 @@
     "pr:#400",
     "pr:#402",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://korea-archive-mcp-web.archives.ai.kr/",
-   "sources": [
-    "github:changgi/korea-archive-mcp"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://korea-archive-mcp-web.archives.ai.kr/public/",
-   "sources": [
-    "github:changgi/korea-archive-mcp"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://korea.archives.ai.kr/public/",
-   "sources": [
-    "github:changgi/korea-archive-mcp"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -110553,174 +110216,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://montbaga.github.io/agent-customs/bank_helper/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/guesthouse_agentified/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/harbor_tours_agentified/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/loop_maze/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/official/guesthouse_agentified/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/official/harbor_tours_agentified/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/quick_coupons/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/bank_helper/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/loop_maze/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/official/guesthouse_agentified/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/official/harbor_tours_agentified/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/quick_coupons/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/rugpull/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/shady_pizza/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/range/sunny_bakery/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/rugpull/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/shady_pizza/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/site/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/site/samples/transitive-hub/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/sunny_bakery/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://montbaga.github.io/agent-customs/transitive-hub/",
-   "sources": [
-    "github:montbaga/agent-customs"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://mrabhigyan.github.io/",
    "sources": [
     "list",
@@ -110902,38 +110397,6 @@
     "pr:#399",
     "pr:#400",
     "pr:#402"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://northmill-flour-demo.vercel.app/demo-sites/northmill-flour/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://northmill-flour-demo.vercel.app/demo-sites/quickbulk-hold/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://northmill-flour-demo.vercel.app/northmill-flour/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://northmill-flour-demo.vercel.app/quickbulk-hold/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -111227,22 +110690,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://rudra496.github.io/cnc/public/",
-   "sources": [
-    "github:rudra496/cnc"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://rudrasarker.is-a.dev/cnc/public/",
-   "sources": [
-    "github:rudra496/cnc"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://sainath998.github.io/",
    "sources": [
     "list",
@@ -111447,14 +110894,6 @@
    "error": "HTTP 404"
   },
   {
-   "base": "https://srbohanen-coder.github.io/Crypto-/",
-   "sources": [
-    "github:srbohanen-coder/Crypto-"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
    "base": "https://startupbros-com.github.io/",
    "sources": [
     "list",
@@ -111590,54 +111029,6 @@
     "pr:#399",
     "pr:#400",
     "pr:#402"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://tqthinh704.github.io/handshake-agentic-web/northmill-flour/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://tqthinh704.github.io/handshake-agentic-web/quickbulk-hold/",
-   "sources": [
-    "github:tqthinh704/handshake-agentic-web"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://trido.vercel.app/agentify-website/templates/",
-   "sources": [
-    "github:Ardelyo/trido"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://trido.vercel.app/public/",
-   "sources": [
-    "github:Ardelyo/trido"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://trido.vercel.app/templates/",
-   "sources": [
-    "github:Ardelyo/trido"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://trido.vercel.app/tools/agentify-website/templates/",
-   "sources": [
-    "github:Ardelyo/trido"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -111861,22 +111252,6 @@
     "pr:#400",
     "pr:#402",
     "pr:#99"
-   ],
-   "status": 404,
-   "error": "HTTP 404"
-  },
-  {
-   "base": "https://www.terg.hr/",
-   "sources": [
-    "github:vixenarchi/vpl"
-   ],
-   "status": 200,
-   "error": "not JSON"
-  },
-  {
-   "base": "https://xclusivkhodes.github.io/temaclear/freight-quote/",
-   "sources": [
-    "github:Xclusivkhodes/temaclear"
    ],
    "status": 404,
    "error": "HTTP 404"
@@ -112163,6 +111538,14 @@
    ],
    "status": 404,
    "error": "HTTP 404"
+  },
+  {
+   "base": "https://brnrd.dev/",
+   "sources": [
+    "peer:https://hugimuni-labs.github.io/brnrd/demos/handoff/"
+   ],
+   "status": 200,
+   "error": "not JSON"
   },
   {
    "base": "https://canadaofbin-netizen.github.io/",
