@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/servicebridge-zeta.vercel.app.xml</id>
+  <title>Rayo: changes for https://servicebridge-zeta.vercel.app</title>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/servicebridge-zeta.vercel.app.xml"/>
+  <link href="https://servicebridge-zeta.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/servicebridge-zeta.vercel.app.xml#2026-12-10-added-https://servicebridge-zeta.vercel.app/service_broker</id>
+    <title>Added to Rayo: https://servicebridge-zeta.vercel.app</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link href="https://servicebridge-zeta.vercel.app/service_broker"/>
+    <summary>service_broker, ranked 92 of 305</summary>
+  </entry>
+</feed>

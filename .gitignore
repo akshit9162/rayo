@@ -6,3 +6,9 @@ web/out
 web/public
 web/next-env.d.ts
 web/tsconfig.tsbuildinfo
+data/webmcp.json
+data/webmcp-seeds.json
+data/webmcp-a11y.json
+
+# Full MCP Events census: names servers that fail. Only the directory of working servers is published.
+data/mcp-events.json

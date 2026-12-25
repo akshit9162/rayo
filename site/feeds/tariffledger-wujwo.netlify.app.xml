@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/tariffledger-wujwo.netlify.app.xml</id>
+  <title>Rayo: changes for https://tariffledger-wujwo.netlify.app</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/tariffledger-wujwo.netlify.app.xml"/>
+  <link href="https://tariffledger-wujwo.netlify.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/tariffledger-wujwo.netlify.app.xml#2026-12-18-added-https://tariffledger-wujwo.netlify.app/tariff_ledger</id>
+    <title>Added to Rayo: https://tariffledger-wujwo.netlify.app</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://tariffledger-wujwo.netlify.app/tariff_ledger"/>
+    <summary>tariff_ledger, ranked 250 of 447</summary>
+  </entry>
+</feed>

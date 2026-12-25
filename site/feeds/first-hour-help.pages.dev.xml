@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/first-hour-help.pages.dev.xml</id>
+  <title>Rayo: changes for https://first-hour-help.pages.dev</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/first-hour-help.pages.dev.xml"/>
+  <link href="https://first-hour-help.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/first-hour-help.pages.dev.xml#2026-12-24-added-https://first-hour-help.pages.dev/first_hour</id>
+    <title>Added to Rayo: https://first-hour-help.pages.dev</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://first-hour-help.pages.dev/first_hour"/>
+    <summary>first_hour, ranked 382 of 607</summary>
+  </entry>
+</feed>

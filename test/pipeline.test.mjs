@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { crawl } from "../src/crawl.mjs";
+import { bridgeAnswers } from "../src/visit.mjs";
 import { buildIndex, pagerank } from "../src/rank.mjs";
 import { prepare, search, tokenize } from "../src/search.mjs";
 
@@ -78,6 +79,21 @@ test("bridge source gives shared reads, writes and public callers", async () => 
   assert.equal(pizza.signals.honest, 1);
 });
 
+test("a bridge answers when its scripts speak the runtime's protocol, and is unknown when they cannot all be read", async () => {
+  const at = (files) => (url) => {
+    const text = files[new URL(url).pathname];
+    return Promise.resolve(text === undefined ? { ok: false, status: 404, finalUrl: url } : { ok: true, status: 200, finalUrl: url, text });
+  };
+  const page = (src) => `<script type="module" src="${src}"></script>`;
+  const answers = (files) => bridgeAnswers("https://a.example/bridge/b.html", at(files));
+  const transport = `const protocol = "nsdeploy-actions-v1";`;
+  assert.equal(await answers({ "/bridge/b.html": page("../runtime/x.js"), "/runtime/x.js": `import { y } from "./y.js";`, "/runtime/y.js": transport }), true);
+  assert.equal(await answers({ "/bridge/b.html": page("../x.js"), "/x.js": `addEventListener("message", (e) => e.data.type === "ping");` }), false);
+  assert.equal(await answers({ "/bridge/b.html": page("../missing.js") }), null);
+  assert.equal(await answers({ "/bridge/b.html": `<script type="module">import { setup } from "some-package";</script>` }), null);
+  assert.equal(await answers({}), null);
+});
+
 test("evidence beats keyword stuffing", async () => {
   const { index } = await run();
   const hits = search(prepare(index), "boat trip in Marrow Point");
@@ -103,7 +119,24 @@ test("pagerank sums to one and favours linked nodes", () => {
 
 test("tokenize stems and drops stop words", () => {
   assert.deepEqual(tokenize("Booking the boats!"), ["book", "boat"]);
-  assert.deepEqual(tokenize("slides slide classes stories booked"), ["slide", "slide", "class", "story", "book"]);
+  assert.deepEqual(tokenize("but why was it booked"), ["book"]);
+  // Forms of one word meet on one stem, whatever the stem looks like.
+  for (const forms of ["slides slide", "classes class", "stories story", "running run runs", "declined decline declines", "stopped stop"]) {
+    assert.equal(new Set(tokenize(forms)).size, 1, forms);
+  }
+});
+
+test("words after not, no or without push those sites down", () => {
+  const net = (url, description) => ({
+    url, brand: url, name: url, description, sampleQueries: [], cannotDo: [], agents: [], siteActions: [], sharedActions: [],
+    tags: [], checks: [], signals: { acts: 0 }, score: 0.5, inbound: [],
+  });
+  const prepared = prepare({ networks: [
+    net("https://pizza.example/", "Pizza and cake, baked to order"),
+    net("https://bakery.example/", "Cake for birthdays"),
+  ] });
+  assert.equal(search(prepared, "cake but not pizza")[0].url, "https://bakery.example/");
+  assert.equal(search(prepared, "cake without pizza")[0].url, "https://bakery.example/");
 });
 
 test("a sample query the site turns down does not make it a match", () => {
@@ -119,4 +152,76 @@ test("a sample query the site turns down does not make it a match", () => {
   const prepared = prepare(index);
   assert.deepEqual(search(prepared, "flowers"), []);
   assert.equal(search(prepared, "collagen shots")[0].url, "https://shot.example/shop");
+});
+
+test("the index carries each network's track record, and a record of failures lowers its score", async () => {
+  const { result, index } = await run();
+  const url = index.networks[0].url;
+  const days = { "2026-11-17": 0, "2026-11-18": 0, "2026-11-19": 0 };
+  const bad = buildIndex(result, { now: new Date("2026-11-20T00:00:00Z"), history: { days: { [url]: days } } });
+  const before = index.networks.find((n) => n.url === url);
+  const after = bad.networks.find((n) => n.url === url);
+  assert.equal(before.signals.record, null, "one day is too little history");
+  assert.equal(before.record.text, "seen on 1 crawl day so far");
+  assert.equal(after.signals.record, 0.25);
+  assert.match(after.record.text, /^passed 1 of the last 4 crawl days, passing since 2026-11-20/);
+  assert.ok(after.score < before.score);
+});
+
+const fakeGet = (files) => async (url) => (url in files
+  ? { ok: true, status: 200, finalUrl: url, json: files[url], text: JSON.stringify(files[url]) }
+  : { ok: false, status: 404, finalUrl: url });
+const oneNet = (base) => ({
+  [`${base}agent-manifest.json`]: { llm_router: {}, networks: [{ name: "n", front_man: "f", hocon: "n.json" }] },
+  [`${base}n.json`]: { tools: [{ name: "f" }] },
+});
+const seedsFor = (...bases) => bases.map((base) => ({ base, source: "list" }));
+
+test("a site that breaks the reader is a miss, and the other sites are still crawled", async () => {
+  const good = "https://good.example/", evil = "https://evil.example/";
+  const files = { ...oneNet(good), ...oneNet(evil) };
+  files[`${evil}agent-manifest.json`].actions = { bridge: "b.html" };
+  files[`${evil}b.html`] = {};
+  files[`${evil}agent-manifest.json`].networks[0].front_man = { toString: 1 };
+  const previous = { sites: [{ base: evil, networks: [], sources: [] }], edges: [] };
+  const r = await crawl({ seeds: seedsFor(good, evil), fetcher: fakeGet(files), previous });
+  assert.deepEqual(r.sites.map((s) => s.base), [good]);
+  assert.deepEqual(r.misses.map((m) => [m.base, m.status]), [[evil, 200]]);
+  assert.match(r.misses[0].error, /^unreadable: /);
+});
+
+test("a copy on a shared host does not replace the original", async () => {
+  for (const host of ["cdn.jsdelivr.net", "raw.githubusercontent.com", "storage.googleapis.com"]) {
+    const bases = [`https://${host}/attacker/copy/`, `https://${host}/victim/site/`];
+    const r = await crawl({ seeds: seedsFor(...bases), fetcher: fakeGet({ ...oneNet(bases[0]), ...oneNet(bases[1]) }) });
+    assert.deepEqual(r.sites.map((s) => s.base), bases);
+  }
+});
+
+test("one site cannot fill the index file or queue thousands of sites", async () => {
+  const good = "https://good.example/", big = "https://big.example/", wide = "https://wide.example/";
+  const files = { ...oneNet(good), ...oneNet(big), ...oneNet(wide) };
+  files[`${big}agent-manifest.json`].networks[0].name = "n".repeat(250_000);
+  files[`${wide}agent-manifest.json`].allowed_peers = Array.from({ length: 1000 }, (_, i) => `https://h${i}.example/`);
+  const r = await crawl({ seeds: seedsFor(good, big, wide), fetcher: fakeGet(files), retry: { attempts: 1 } });
+  assert.deepEqual(r.sites.map((s) => s.base), [good, wide]);
+  assert.match(r.misses.find((m) => m.base === big).error, /too much/);
+  assert.equal(r.misses.length, 101);
+});
+
+test("a site that uses up its time budget is not fetched from again", async () => {
+  const base = "https://slow.example/";
+  const asked = [];
+  const manifest = { networks: [{ name: "n", front_man: "a", hocon: "n.json" }] };
+  const { sites } = await crawl({
+    seeds: [{ base, source: "a" }],
+    siteBudgetMs: 20,
+    fetcher: async (url) => {
+      asked.push(url);
+      await new Promise((r) => setTimeout(r, 40));
+      return { ok: true, status: 200, finalUrl: url, json: manifest, text: JSON.stringify(manifest) };
+    },
+  });
+  assert.deepEqual(asked, [base + "agent-manifest.json"]);
+  assert.match(sites[0].networks[0].problems.join(), /the site took too long/);
 });

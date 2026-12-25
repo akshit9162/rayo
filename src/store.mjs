@@ -1,6 +1,7 @@
 // Files the pipeline reads and writes under data/.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { buildIndex } from "./rank.mjs";
+import { recordDay } from "./history.mjs";
 
 const DATA = new URL("../data/", import.meta.url);
 const path = (name) => new URL(name, DATA);
@@ -14,9 +15,14 @@ export function writeJson(name, value) {
   writeFileSync(path(name), `${JSON.stringify(value, null, 1)}\n`);
 }
 
-/** Rebuild data/index.json from data/crawl.json and data/probes.json. */
+/**
+ * Rebuild data/index.json from data/crawl.json, data/probes.json, data/expansions.json and
+ * data/history.json, then record today's results in data/history.json.
+ */
 export function writeIndex() {
-  const index = buildIndex(readJson("crawl.json"), { probes: readJson("probes.json", {}) });
+  const history = readJson("history.json", { days: {} });
+  const index = buildIndex(readJson("crawl.json"), { probes: readJson("probes.json", {}), expansions: readJson("expansions.json", {}), history });
   writeJson("index.json", index);
+  writeJson("history.json", recordDay(history, index));
   return index;
 }

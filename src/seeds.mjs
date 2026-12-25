@@ -13,6 +13,7 @@ export function seedsFromList(markdown, source = "list") {
   for (const line of markdown.split("\n")) {
     if (!line.startsWith("|") || /^\|\s*-/.test(line) || /\|\s*URL\s*\|/i.test(line)) continue;
     for (const url of line.match(/https:\/\/[^\s|)\]]+/g) ?? []) {
+      if (!URL.canParse(url)) continue;
       const u = new URL(url);
       // An agent URL names a network or a .network.json file: its folder is the site base.
       const base = u.pathname.endsWith("/") ? u.href : new URL(".", u).href;
@@ -56,7 +57,7 @@ export function seedsFromFile(file = new URL("../data/seeds.txt", import.meta.ur
   const out = [];
   for (const line of text.split("\n")) {
     const url = line.replace(/#.*/, "").trim();
-    if (!url.startsWith("https://")) continue;
+    if (!url.startsWith("https://") || !URL.canParse(url)) continue;
     const u = new URL(url);
     out.push({ base: u.pathname.endsWith("/") ? u.href : new URL(".", u).href, source: "submitted" });
   }
@@ -90,7 +91,7 @@ export async function seedsFromGitHub({ maxRepos = 80, log = () => {} } = {}) {
     } catch {}
     for (const root of roots) {
       if (!/^https:\/\//.test(root)) continue;
-      for (const dir of candidateDirs(paths)) seeds.push({ base: new URL(dir, root).href, source: `github:${repo}` });
+      for (const dir of candidateDirs(paths)) if (URL.canParse(dir, root)) seeds.push({ base: new URL(dir, root).href, source: `github:${repo}` });
     }
   }
   return seeds;

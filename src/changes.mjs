@@ -2,6 +2,8 @@
 // out, and required checks that started failing or were fixed. Publishers follow these as Atom feeds,
 // and those who opt in (data/watch.json) are mentioned on a GitHub issue.
 
+import { widened } from "./permissions.mjs";
+
 const REQUIRED = ["manifest", "definition", "cors", "integrity", "safety"];
 const originOf = (url) => new URL(url).origin;
 
@@ -37,6 +39,9 @@ export function diffIndex(prev, next, date = next.generatedAt.slice(0, 10)) {
       if (was === true && now?.pass === false) add(n, "check-failed", `${id}: ${now.detail}`);
       if (was === false && now?.pass === true) add(n, "check-fixed", `${id} passes again`);
     }
+    // A site a visitor allowed last week may do more today; say what it gained.
+    const gained = widened(old.permissions, n.permissions);
+    if (gained.length) add(n, "permission-widened", gained.join("; "));
   }
   return events.sort((a, b) => a.origin.localeCompare(b.origin) || a.kind.localeCompare(b.kind) || a.network.localeCompare(b.network));
 }
@@ -51,8 +56,9 @@ export function mergeChanges(history, events, { days = 90, today = events[0]?.da
     .sort((a, b) => b.date.localeCompare(a.date) || a.origin.localeCompare(b.origin));
 }
 
-const xml = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const TITLES = { added: "Added to Rayo", moved: "Manifest moved", dropped: "Dropped from Rayo", "check-failed": "Check failing", "check-fixed": "Check fixed" };
+// XML 1.0 cannot carry most control characters or lone surrogates, even escaped.
+const xml = (s) => String(s).replace(/[^\t\n\r\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const TITLES = { added: "Added to Rayo", moved: "Manifest moved", dropped: "Dropped from Rayo", "check-failed": "Check failing", "check-fixed": "Check fixed", "permission-widened": "Can do more" };
 
 /** Atom feed for one origin's events (or all of them). `updated` is the newest event, so a quiet site's feed never changes. */
 export function atomFeed(events, { title, selfUrl, siteUrl }) {
@@ -61,8 +67,7 @@ export function atomFeed(events, { title, selfUrl, siteUrl }) {
     <id>${xml(`${selfUrl}#${e.date}-${e.kind}-${e.network}`)}</id>
     <title>${xml(`${TITLES[e.kind] ?? e.kind}: ${e.origin}`)}</title>
     <updated>${e.date}T00:00:00Z</updated>
-    <link href="${xml(e.network)}"/>
-    <summary>${xml(e.detail)}</summary>
+${/^https?:\/\//i.test(e.network) ? `    <link href="${xml(e.network)}"/>\n` : ""}    <summary>${xml(e.detail)}</summary>
   </entry>`);
   return `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">

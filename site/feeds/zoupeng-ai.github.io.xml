@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml</id>
+  <title>Rayo: changes for https://zoupeng-ai.github.io</title>
+  <updated>2026-12-15T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml"/>
+  <link href="https://zoupeng-ai.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml#2026-12-15-added-https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor</id>
+    <title>Added to Rayo: https://zoupeng-ai.github.io</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor"/>
+    <summary>license_auditor, ranked 330 of 413</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml#2026-12-15-added-https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory</id>
+    <title>Added to Rayo: https://zoupeng-ai.github.io</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory"/>
+    <summary>security_advisory, ranked 331 of 413</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml#2026-12-15-added-https://zoupeng-ai.github.io/agentic-mesh/release_coordinator</id>
+    <title>Added to Rayo: https://zoupeng-ai.github.io</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://zoupeng-ai.github.io/agentic-mesh/release_coordinator"/>
+    <summary>release_coordinator, ranked 310 of 413</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml#2026-12-15-added-https://zoupeng-ai.github.io/contractlens/contractlens</id>
+    <title>Added to Rayo: https://zoupeng-ai.github.io</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://zoupeng-ai.github.io/contractlens/contractlens"/>
+    <summary>contractlens, ranked 314 of 413</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/zoupeng-ai.github.io.xml#2026-12-15-added-https://zoupeng-ai.github.io/flightrights/flightrights</id>
+    <title>Added to Rayo: https://zoupeng-ai.github.io</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://zoupeng-ai.github.io/flightrights/flightrights"/>
+    <summary>flightrights, ranked 325 of 413</summary>
+  </entry>
+</feed>

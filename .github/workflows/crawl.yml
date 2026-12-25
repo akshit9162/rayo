@@ -53,6 +53,21 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: .github/scripts/watch-alerts.sh "$RUNNER_TEMP/alerts.json"
+      # One note per new owner, never repeated (data/outreach.json). Writing to other people's repos
+      # and to agentic-web PRs needs a token of the account the notes come from (classic PAT, public_repo
+      # scope) in OUTREACH_TOKEN; GITHUB_TOKEN can only write to this repo. Skipped until it is set.
+      - name: Write once to owners of new sites
+        env:
+          GH_TOKEN: ${{ secrets.OUTREACH_TOKEN }}
+        run: |
+          [ -n "$GH_TOKEN" ] || { echo "::notice::OUTREACH_TOKEN is not set; no notes sent."; exit 0; }
+          git clone --quiet https://github.com/cognizant-ai-labs/agentic-web.git "$RUNNER_TEMP/upstream"
+          # At most 15 a day, 20 s apart. The ledger is written after each note, so commit it even if a send fails.
+          status=0
+          node bin/outreach.mjs --upstream "$RUNNER_TEMP/upstream" --send 15 || status=$?
+          git add data/outreach.json
+          git diff --cached --quiet || { git commit -m "Outreach $(date -u +%F)" && git pull --rebase -q && git push; }
+          exit $status
 
   build:
     needs: [crawl]

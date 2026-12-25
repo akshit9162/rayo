@@ -10,11 +10,21 @@ import { toRow, type Check as CheckT, type IndexNetwork, type Row } from "./rows
 // The page script the agent bundle ships (site/script.js). Importing it by URL gives the
 // form the same SearchPage instance the assistant's website_* tools use.
 type Result = { networkUrl: string };
+
+// The limits a visitor can put on the sites "Ask the top 3" contacts. The ids and labels
+// are site/lineup.js's LIMITS, which enforces them; the page only chooses them.
+const LIMITS: [string, string][] = [
+  ["read_only", "Only sites that can't change anything"],
+  ["no_irreversible", "No actions that can't be undone"],
+  ["no_onward_calls", "Only sites that contact no other site"],
+];
+const LIMITS_KEY = "rayo-ask-limits";
 type SearchPage = {
   search(args: { query: string; limit: number; mustAct?: boolean }): Promise<
     { ok: false; reason: string } | { ok: true; query: string; fullMatch: boolean; results: Result[] }
   >;
   network(url: string): IndexNetwork | null;
+  limits?: string[];
 };
 let pageModule: Promise<SearchPage> | null = null;
 function searchPage(): Promise<SearchPage> {
@@ -49,7 +59,20 @@ const SLOT = "chosen_agent";
  * before contacting the site, and any booking or order opens in the site's own window.
  */
 async function handOff(row: Row, job: string): Promise<string> {
-  const message = await bindAndSend(row, job);
+  return showBesideChat(await bindAndSend(row, job));
+}
+
+/**
+ * Put the job to the top three sites through Rayo's assistant. Its compare_desk agent links
+ * the sites itself (site/lineup.js), so nothing is bound here. The visitor allows each site.
+ */
+async function askTop(job: string): Promise<string> {
+  const engine = await assistantEngine();
+  if (!engine?.top?.network) return showBesideChat("The assistant could not load, so no site could be asked. Use the sites' pages instead.");
+  return showBesideChat(sendToChat(engine, `Ask the top sites and compare their answers: ${job}`, "the top sites"));
+}
+
+function showBesideChat(message: string): string {
   // Also say it beside the chat, where the page scrolls to.
   const status = document.querySelector("#assistant-status");
   if (status) status.textContent = message;
@@ -66,17 +89,25 @@ async function bindAndSend(row: Row, job: string): Promise<string> {
       localStorage.setItem(`nsdeploy-link-v1::${top.base}::${top.network.name}::${SLOT}`, row.url);
     } catch {}
   }
+  if (!engine || !top?.network) return NOT_LOADED;
+  return sendToChat(engine, `Hand this job to ${row.name}: ${job}`, row.name);
+}
+
+const NOT_LOADED = "The assistant could not load, so the job could not be handed over. Use the site's page instead.";
+
+/** Type a message into the chat and send it, or leave it ready when the visitor has no key yet. */
+function sendToChat(engine: Engine, message: string, to: string): string {
   const input = document.querySelector<HTMLInputElement>("#ns-input");
   const send = document.querySelector<HTMLButtonElement>("#ns-send");
-  if (!engine || !top?.network || !input || !send) return "The assistant could not load, so the job could not be handed over. Use the site's page instead.";
-  input.value = `Hand this job to ${row.name}: ${job}`;
+  if (!input || !send) return NOT_LOADED;
+  input.value = message;
   const needsKey = !engine.mockLLM && (!engine.byokKey || engine.byokKey === "demo");
   if (needsKey) {
     input.focus();
-    return `Ready to hand your job to ${row.name}. Add your AI provider key in the assistant's settings, then press Send.`;
+    return `Ready to send your job to ${to}. Add your AI provider key in the assistant's settings, then press Send.`;
   }
   send.click();
-  return `Handing your job to ${row.name}. Allow the call on the assistant's card.`;
+  return `Sending your job to ${to}. Allow each call on the assistant's card.`;
 }
 
 type Board =
@@ -110,15 +141,45 @@ export function Search({
   stats,
   graph,
   brand,
+  networkUrl,
 }: {
   top: Row[];
   stats: { networks: number; sites: number; edges: number; built: string };
   graph: GlobeGraph;
   brand: string;
+  networkUrl: string;
 }) {
   const [board, setBoard] = useState<Board>({ kind: "top", rows: top });
   const [query, setQuery] = useState("");
   const [mustAct, setMustAct] = useState(false);
+  const [limits, setLimits] = useState<string[]>([]);
+
+  // Limits persist across visits, and the page's SearchPage enforces them in every line-up,
+  // whether the button or the chat starts it.
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(LIMITS_KEY) ?? "[]");
+      if (Array.isArray(saved)) setLimits(saved.filter((id) => LIMITS.some(([k]) => k === id)));
+    } catch {
+      // Nothing saved, or storage is blocked.
+    }
+  }, []);
+  useEffect(() => {
+    void searchPage().then((p) => (p.limits = limits));
+    try {
+      localStorage.setItem(LIMITS_KEY, JSON.stringify(limits));
+    } catch {
+      // Storage is blocked: the limits still hold for this visit.
+    }
+  }, [limits]);
+  // The globe's drawing holds up the assistant's startup on a slow device, so it waits,
+  // but not for ever: a stalled request can keep the assistant from ever settling.
+  const [assistantDone, setAssistantDone] = useState(false);
+  useEffect(() => {
+    const giveUp = setTimeout(() => setAssistantDone(true), 10_000);
+    void assistantEngine().then(() => setAssistantDone(true));
+    return () => clearTimeout(giveUp);
+  }, []);
   const [handoff, setHandoff] = useState("");
   const [handed, setHanded] = useState(0);
 
@@ -168,23 +229,26 @@ export function Search({
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const job = query.trim();
-    const handing = (e.nativeEvent as SubmitEvent).submitter?.getAttribute("value") === "handoff";
+    const way = (e.nativeEvent as SubmitEvent).submitter?.getAttribute("value");
+    const handing = way === "handoff" || way === "compare";
     setHandoff("");
     const rows = await run(job, mustAct, !handing);
     if (!handing || !rows) return;
-    if (!rows.length) {
+    // Rayo can match a job too, but it cannot hand a job to itself.
+    const others = rows.filter((r) => r.url !== networkUrl);
+    if (!others.length) {
       setHandoff(`No agent site in the index does “${job}” yet.`);
       boardRef.current?.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
       return;
     }
-    setHandoff(await handOff(rows[0], job));
+    setHandoff(await (way === "compare" ? askTop(job) : handOff(others[0], job)));
     setHanded((n) => n + 1);
   }
 
   return (
     <>
       <section className="hero" aria-labelledby="hero-title">
-        <Globe graph={graph} />
+        {assistantDone && <Globe graph={graph} />}
         <div className="hero-center container">
           <h1 id="hero-title" className="logo">
             {brand}
@@ -214,11 +278,27 @@ export function Search({
               <button type="submit" name="go" value="handoff" className="btn btn--soft" disabled={board.kind === "busy"}>
                 Hand it to the top agent
               </button>
+              <button type="submit" name="go" value="compare" className="btn btn--soft" disabled={board.kind === "busy"}>
+                Ask the top 3 and compare
+              </button>
             </div>
             <label className="tick">
               <input type="checkbox" checked={mustAct} onChange={(e) => setMustAct(e.target.checked)} />
               Only sites that can act: book, order, write
             </label>
+            <fieldset className="limits">
+              <legend>When asking sites</legend>
+              {LIMITS.map(([id, label]) => (
+                <label className="tick" key={id}>
+                  <input
+                    type="checkbox"
+                    checked={limits.includes(id)}
+                    onChange={(e) => setLimits((l) => (e.target.checked ? [...l, id] : l.filter((x) => x !== id)))}
+                  />
+                  {label}
+                </label>
+              ))}
+            </fieldset>
           </form>
           <p className="handoff" role="status">
             {handoff}
@@ -305,6 +385,22 @@ function BoardRow({ row }: { row: Row }) {
               {row.linkedFrom ? `linked from ${row.linkedFrom} other site${row.linkedFrom > 1 ? "s" : ""}` : "no other site links here yet"}
             </span>
           </li>
+          <li className="check">
+            <span className="check-mark">
+              <Minus aria-hidden="true" weight="bold" />
+            </span>
+            <span className="check-id">record</span>
+            <span>{row.record}</span>
+          </li>
+          {row.permissions && (
+            <li className="check">
+              <span className="check-mark">
+                <Minus aria-hidden="true" weight="bold" />
+              </span>
+              <span className="check-id">may do</span>
+              <span>{row.permissions}</span>
+            </li>
+          )}
         </ul>
         <p className="row-url">
           Network URL <code>{row.url}</code>

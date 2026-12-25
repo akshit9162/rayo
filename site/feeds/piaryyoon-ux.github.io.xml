@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/piaryyoon-ux.github.io.xml</id>
+  <title>Rayo: changes for https://piaryyoon-ux.github.io</title>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/piaryyoon-ux.github.io.xml"/>
+  <link href="https://piaryyoon-ux.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/piaryyoon-ux.github.io.xml#2026-12-11-added-https://piaryyoon-ux.github.io/bandal-market/bandal_market</id>
+    <title>Added to Rayo: https://piaryyoon-ux.github.io</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://piaryyoon-ux.github.io/bandal-market/bandal_market"/>
+    <summary>bandal_market, ranked 136 of 308</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/piaryyoon-ux.github.io.xml#2026-12-11-added-https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch</id>
+    <title>Added to Rayo: https://piaryyoon-ux.github.io</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch"/>
+    <summary>dalbit_dispatch, ranked 6 of 308</summary>
+  </entry>
+</feed>

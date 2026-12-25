@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/legalease-agentic.nuelbuilds.dev.xml</id>
+  <title>Rayo: changes for https://legalease-agentic.nuelbuilds.dev</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/legalease-agentic.nuelbuilds.dev.xml"/>
+  <link href="https://legalease-agentic.nuelbuilds.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/legalease-agentic.nuelbuilds.dev.xml#2026-12-18-added-https://legalease-agentic.nuelbuilds.dev/peers/compliance_verifier</id>
+    <title>Added to Rayo: https://legalease-agentic.nuelbuilds.dev</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://legalease-agentic.nuelbuilds.dev/peers/compliance_verifier"/>
+    <summary>compliance_verifier, ranked 370 of 447</summary>
+  </entry>
+</feed>

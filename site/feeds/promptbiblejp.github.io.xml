@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/promptbiblejp.github.io.xml</id>
+  <title>Rayo: changes for https://promptbiblejp.github.io</title>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/promptbiblejp.github.io.xml"/>
+  <link href="https://promptbiblejp.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/promptbiblejp.github.io.xml#2026-12-18-added-https://promptbiblejp.github.io/hitokoto/hitokoto</id>
+    <title>Added to Rayo: https://promptbiblejp.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://promptbiblejp.github.io/hitokoto/hitokoto"/>
+    <summary>hitokoto, ranked 233 of 447</summary>
+  </entry>
+</feed>

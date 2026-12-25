@@ -17,14 +17,16 @@ const next = read(new URL("data/index.json", root));
 const prevText = opt("--previous") ? readFileSync(opt("--previous"), "utf8") : execFileSync("git", ["show", "HEAD:data/index.json"], { cwd: root, encoding: "utf8", maxBuffer: 1 << 28 });
 const events = diffIndex(JSON.parse(prevText), next);
 const historyUrl = new URL("data/changes.json", root);
-const history = mergeChanges(existsSync(historyUrl) ? read(historyUrl).events : [], events);
+// An event whose origin is not a URL (older history can hold one) has no feed to go in.
+const history = mergeChanges(existsSync(historyUrl) ? read(historyUrl).events : [], events).filter((e) => URL.canParse(e.origin));
 writeFileSync(historyUrl, JSON.stringify({ updated: next.generatedAt, events: history }, null, 1) + "\n");
 
 // One feed per origin that has had a change in the window, plus one for everything.
 const feeds = new URL("site/feeds/", root);
 rmSync(feeds, { recursive: true, force: true });
 mkdirSync(feeds, { recursive: true });
-const byOrigin = Map.groupBy(history, (e) => e.origin);
+// A longer file name cannot be written on common file systems; those events are still in all.xml.
+const byOrigin = Map.groupBy(history.filter((e) => feedName(e.origin).length <= 255), (e) => e.origin);
 for (const [origin, evs] of byOrigin) {
   const name = feedName(origin);
   writeFileSync(new URL(name, feeds), atomFeed(evs, { title: `Rayo: changes for ${origin}`, selfUrl: `${SITE}feeds/${name}`, siteUrl: origin }));

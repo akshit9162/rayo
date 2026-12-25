@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/agentcontract-orchid-79059d8.pages.dev.xml</id>
+  <title>Rayo: changes for https://agentcontract-orchid-79059d8.pages.dev</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/agentcontract-orchid-79059d8.pages.dev.xml"/>
+  <link href="https://agentcontract-orchid-79059d8.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/agentcontract-orchid-79059d8.pages.dev.xml#2026-12-24-added-https://agentcontract-orchid-79059d8.pages.dev/pickup-baseline/store</id>
+    <title>Added to Rayo: https://agentcontract-orchid-79059d8.pages.dev</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://agentcontract-orchid-79059d8.pages.dev/pickup-baseline/store"/>
+    <summary>store, ranked 497 of 607</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/agentcontract-orchid-79059d8.pages.dev.xml#2026-12-13-added-https://agentcontract-orchid-79059d8.pages.dev/baseline/store</id>
+    <title>Added to Rayo: https://agentcontract-orchid-79059d8.pages.dev</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link href="https://agentcontract-orchid-79059d8.pages.dev/baseline/store"/>
+    <summary>store, ranked 262 of 324</summary>
+  </entry>
+</feed>

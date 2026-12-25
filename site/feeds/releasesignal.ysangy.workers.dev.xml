@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/releasesignal.ysangy.workers.dev.xml</id>
+  <title>Rayo: changes for https://releasesignal.ysangy.workers.dev</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/releasesignal.ysangy.workers.dev.xml"/>
+  <link href="https://releasesignal.ysangy.workers.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/releasesignal.ysangy.workers.dev.xml#2026-12-20-added-https://releasesignal.ysangy.workers.dev/release_signal</id>
+    <title>Added to Rayo: https://releasesignal.ysangy.workers.dev</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://releasesignal.ysangy.workers.dev/release_signal"/>
+    <summary>release_signal, ranked 272 of 487</summary>
+  </entry>
+</feed>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/offgrid.mddatatools.com.xml</id>
+  <title>Rayo: changes for https://offgrid.mddatatools.com</title>
+  <updated>2026-12-15T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/offgrid.mddatatools.com.xml"/>
+  <link href="https://offgrid.mddatatools.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/offgrid.mddatatools.com.xml#2026-12-15-added-https://offgrid.mddatatools.com/offgrid_planner</id>
+    <title>Added to Rayo: https://offgrid.mddatatools.com</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://offgrid.mddatatools.com/offgrid_planner"/>
+    <summary>offgrid_planner, ranked 294 of 413</summary>
+  </entry>
+</feed>

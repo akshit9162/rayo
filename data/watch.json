@@ -2,6 +2,26 @@
   "about": "Publishers who want a GitHub mention when Rayo sees their site change. Add yourself with a pull request: { \"site\": \"https://your-site.example/\", \"github\": \"your-handle\" }. Remove the line to stop.",
   "watch": [
     {
+      "site": "https://conveyor-pizza.pages.dev/",
+      "github": "niu602"
+    },
+    {
+      "site": "https://conveyor-courier.pages.dev/",
+      "github": "niu602"
+    },
+    {
+      "site": "https://agent-passport-ruby.vercel.app/",
+      "github": "kaianuar"
+    },
+    {
+      "site": "https://momo-proof-oaw.vercel.app/",
+      "github": "NanaWhan"
+    },
+    {
+      "site": "https://demo-lender-oaw.vercel.app/",
+      "github": "NanaWhan"
+    },
+    {
       "site": "https://bacajelas-agentic.web.app/",
       "github": "arizkis"
     }

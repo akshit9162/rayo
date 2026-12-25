@@ -10,11 +10,12 @@ import { normalizeBase } from "./parse.mjs";
 const REQUIRED = new Set(["manifest", "definition", "cors", "integrity", "safety"]);
 const ADVICE = {
   manifest: (d) => `Fix agent-manifest.json: ${d}.`,
-  definition: (d) => `Fix the network definition: ${d}.`,
+  definition: (d) => `Fix the network definition: ${d}.${/refuses to run/.test(d) ? " Run build_network.mjs again: it adds an entry for each website_* action an agent lists. Name a partner by its full URL, or declare it in link_slots." : ""}`,
   cors: (d) => `Serve agent-manifest.json and every network definition with "Access-Control-Allow-Origin: *" so agents on other sites can read them (now: ${d}).`,
   integrity: (d) => `The declared digest or claim does not hold: ${d}. Publish a fresh digest after each change.`,
   safety: (d) => `Remove text aimed at other agents, rankers or keys: ${d}. It cuts the rank to a third.`,
   live_for_callers: (d) => {
+    if (/does not answer/.test(d)) return `Other agent sites cannot reach your actions: your manifest names no actions.bridge, or that page never sends the "ready" message the runtime waits for, so each caller waits 10 seconds and then asks its visitor to open a window. Use the standard bridge/action-bridge.html, which loads runtime/action-bridge.js; build_network.mjs copies it.`;
     const pub = `If a read returns only what your public page already shows, such as hours, prices or a menu, its callerOrigins can be "*" so any agent site can call it. Keep exact origins for every other read and for all writes.`;
     return /named sites only/.test(d)
       ? `Only sites you name can call your agent live (${d.replace(/^shares /, "it shares ")}). ${pub}`
@@ -22,7 +23,7 @@ const ADVICE = {
   },
   acts: () => `Your agent can only talk. If visitors come to your site to book, order or sign up, add a site action for it, so an agent can finish the job instead of sending them to a form.`,
   honest: () => `List what your agent cannot do in its grounding rules; honest limits rank higher.`,
-  original: (d) => `This network ${d}. Describe what is different about yours.`,
+  original: (d) => `This network has ${d}. Describe what is different about yours.`,
 };
 
 /** A pasted URL (site, page or manifest) -> the site base the crawl would read. */
@@ -33,7 +34,7 @@ export function siteBase(input) {
   u.search = "";
   u.hash = "";
   if (/\/agent-manifest\.json$/i.test(u.pathname)) u.pathname = u.pathname.replace(/agent-manifest\.json$/i, "");
-  else if (!u.pathname.endsWith("/")) u.pathname = u.pathname.replace(/[^/]*$/, "");
+  else if (!u.pathname.endsWith("/")) u.pathname = u.pathname.slice(0, u.pathname.lastIndexOf("/") + 1);
   return normalizeBase(u.href);
 }
 
