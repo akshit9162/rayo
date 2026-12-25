@@ -12,6 +12,14 @@
     {
       "site": "https://agent-passport-ruby.vercel.app/",
       "github": "kaianuar"
+    },
+    {
+      "site": "https://momo-proof-oaw.vercel.app/",
+      "github": "NanaWhan"
+    },
+    {
+      "site": "https://demo-lender-oaw.vercel.app/",
+      "github": "NanaWhan"
     }
   ]
 }
