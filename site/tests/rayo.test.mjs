@@ -110,7 +110,7 @@ test("agentTools are page actions and shared bridge actions with no TODO left", 
 
 test("the bridge shares every read with any site, and no writes", async () => {
   const defs = await bridgeDefinitions();
-  assert.deepEqual(defs.map((d) => d.name).sort(), ["get_index_info", "get_network_report", "search_agentic_web", "search_webmcp_tools"]);
+  assert.deepEqual(defs.map((d) => d.name).sort(), ["get_index_info", "get_network_report", "search_agentic_web", "search_mcp_events", "search_webmcp_tools"]);
   for (const d of defs) {
     assert.equal(d.effect, "read");
     assert.equal(d.availability, "bridge");
@@ -165,6 +165,23 @@ test("WebMCP tool search refuses an empty query and finds a page's tool by what 
   assert.equal(r.ok, true);
   assert.equal(r.builtAt, "2026-12-23T06:45:57.531Z");
   assert.deepEqual(r.results.map((h) => [h.site, h.name]), [["https://shop.example/", "add_to_cart"]]);
+});
+
+test("MCP Events search refuses an empty query and finds an event type by what it does", async () => {
+  const page = new SearchPage().useEventsDirectory({
+    generatedAt: "2026-12-25T08:53:21.770Z",
+    probed: 2,
+    advertising: 2,
+    servers: [
+      { name: "polls.example/mcp", url: "https://polls.example/mcp", advertised: "extension", events: [{ name: "poll.response.created", description: "Someone answered a poll.", delivery: ["poll"], arguments: ["pollId"] }] },
+      { name: "shop.example/mcp", url: "https://shop.example/mcp", advertised: "sketch", events: [{ name: "order.created", description: "A customer placed a new order.", delivery: ["webhook"], arguments: [] }] },
+    ],
+  });
+  assert.equal((await page.mcpEvents({ query: " " })).ok, false);
+  const r = await page.mcpEvents({ query: "new order" });
+  assert.equal(r.ok, true);
+  assert.equal(r.builtAt, "2026-12-25T08:53:21.770Z");
+  assert.deepEqual(r.results.map((h) => [h.url, h.name, h.delivery]), [["https://shop.example/mcp", "order.created", ["webhook"]]]);
 });
 
 test("info reports the build time and counts", async () => {

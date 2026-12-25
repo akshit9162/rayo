@@ -55,6 +55,21 @@ export function sharedReads(page) {
       execute: (args) => page.webmcpTools(args),
     },
     {
+      name: "search_mcp_events",
+      description: "Search the event types that public MCP servers offer through the MCP Events extension, such as \"new order\" or \"build failed\". Returns up to 10 event types, best first, each with its server's name and MCP URL, the event's name and description, how it can be delivered (poll, push or webhook) and its subscription arguments. An agent subscribes to them with its own MCP client; this site cannot. From Rayo's census of the MCP Registry. Changes nothing.",
+      effect: "read",
+      inputSchema: {
+        type: "object",
+        additionalProperties: false,
+        required: ["query"],
+        properties: {
+          query: { type: "string", minLength: 2, maxLength: 200, description: "What should happen, in a few plain words." },
+          limit: { type: "integer", minimum: 1, maximum: 10, description: "How many results. Default 5." },
+        },
+      },
+      execute: (args) => page.mcpEvents(args),
+    },
+    {
       name: "get_index_info",
       description: "Read when the index was built, how many sites, networks and links it holds, how many were probed, and the ranking weights and penalties. Changes nothing. Call it when the visitor asks how Rayo works, how fresh it is, or how ranking is decided.",
       effect: "read",

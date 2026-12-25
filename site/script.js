@@ -4,10 +4,12 @@
 import { prepare, search } from "./lib/search.mjs";
 import { LIMITS, lineUp } from "./lineup.js";
 import { searchTools } from "./lib/webmcp-directory.mjs";
+import { searchEvents } from "./lib/mcp-events.mjs";
 
 // Resolved on first use: in a Cloudflare Worker (worker/) import.meta.url is not a URL, and the worker passes its index in.
 const indexUrl = () => new URL("./data/index.json", import.meta.url).href;
 const directoryUrl = () => new URL("./data/webmcp-directory.json", import.meta.url).href;
+const eventsDirectoryUrl = () => new URL("./data/mcp-events-directory.json", import.meta.url).href;
 const MAX_LIMIT = 10;
 
 /** How to read the index numbers, for a model that sees only the JSON. */
@@ -23,6 +25,7 @@ export class SearchPage {
     this.prepared = null;
     this.loading = null;
     this.directory = null;
+    this.eventsDirectory = null;
   }
 
   /** Use a WebMCP directory already in memory (tests). */
@@ -44,6 +47,28 @@ export class SearchPage {
     });
     const dir = await this.directory;
     const results = searchTools(dir, q, { limit: Math.min(Math.max(1, Number(limit) || 5), MAX_LIMIT) });
+    return { ok: true, query: q, builtAt: dir.generatedAt, results };
+  }
+
+  /** Use an MCP Events directory already in memory (tests). */
+  useEventsDirectory(directory) {
+    this.eventsDirectory = Promise.resolve(directory);
+    return this;
+  }
+
+  /**
+   * Search the event types that public MCP servers offer through the MCP Events extension,
+   * from Rayo's census of the MCP Registry. Refuses an empty query without searching.
+   */
+  async mcpEvents({ query, limit = 5 }) {
+    const q = String(query ?? "").trim();
+    if (q.length < 2) return { ok: false, reason: "Say what should happen, in a few words." };
+    this.eventsDirectory ??= fetch(eventsDirectoryUrl()).then(async (r) => {
+      if (!r.ok) throw new Error(`The MCP Events directory answered ${r.status}.`);
+      return r.json();
+    });
+    const dir = await this.eventsDirectory;
+    const results = searchEvents(dir, q, { limit: Math.min(Math.max(1, Number(limit) || 5), MAX_LIMIT) });
     return { ok: true, query: q, builtAt: dir.generatedAt, results };
   }
 

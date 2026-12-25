@@ -85,6 +85,7 @@
       "get_network_report",
       "get_index_info",
       "search_webmcp_tools",
+      "search_mcp_events",
       "line_up_sites",
       "compare_offers"
     ]

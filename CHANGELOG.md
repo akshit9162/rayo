@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- New: `search_mcp_events` finds MCP servers that can tell an agent when something happens, such as a new order or a failed build. It searches the event types from Rayo's [MCP Events census](docs/mcp-events-census.md): 47 servers, 151 types. The assistant on Rayo's page, other sites through the bridge, and the MCP endpoint all have it.
 - Rayo no longer gets credit in its own index for two actions it does not share with other sites (`line_up_sites` and `compare_offers`). Its rank drops with the next crawl.
 
 ## 2026-12-24
