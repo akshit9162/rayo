@@ -6,9 +6,7 @@
 import { createHash } from "node:crypto";
 import { splitNetworkUrl, normalizeBase, isCrawlable } from "./parse.mjs";
 import { visit } from "./visit.mjs";
-
-// Unrelated owners share these hosts by path, so one origin there does not mean one publisher.
-const SHARED_HOSTS = new Set(["cdn.jsdelivr.net", "unpkg.com", "raw.githubusercontent.com", "raw.githack.com", "rawcdn.githack.com", "cdn.statically.io", "storage.googleapis.com", "s3.amazonaws.com"]);
+import { SHARED_HOSTS } from "./owner.mjs";
 
 // Far above any real site (the largest record is 16 KB, the most links 22), so no one site can fill the index file or the crawl.
 const MAX_SITE_READ = 20_000_000;

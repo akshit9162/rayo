@@ -6,6 +6,7 @@
 
 import { fixesFor, missFixes } from "./check.mjs";
 import { seedsFromList } from "./seeds.mjs";
+import { cdnRepo, domainOf } from "./owner.mjs";
 
 const PAGE = "https://akshit9162.github.io/rayo/";
 
@@ -18,8 +19,8 @@ export function repoOf(site, sources = []) {
     const pages = `${project[1]}/${project[1]}.github.io`.toLowerCase();
     return claims.get(pages) ?? `${project[1]}/${project[2]}`;
   }
-  const cdn = site.match(/^https:\/\/(?:raw\.githubusercontent\.com\/([\w.-]+)\/([\w.-]+)\/|cdn\.jsdelivr\.net\/gh\/([\w.-]+)\/([\w.-]+?)(?:@|\/))/i);
-  if (cdn) return `${cdn[1] ?? cdn[3]}/${cdn[2] ?? cdn[4]}`;
+  const cdn = cdnRepo(site);
+  if (cdn) return cdn;
   const user = site.match(/^https:\/\/([\w-]+)\.github\.io\/$/i);
   if (user) return `${user[1]}/${user[1]}.github.io`;
   // Anyone can set their repo's homepage to another's site, so several claimants means nobody is known.
@@ -35,15 +36,6 @@ export function addedBy(lines) {
   }
   return out;
 }
-
-// Hosts many unrelated people share: two sites under one of these are not the same owner.
-const SHARED = /(^|\.)(blogspot\.(com(\.[a-z]{2})?|co\.[a-z]{2}|[a-z]{2})|wordpress\.com|surge\.sh|glitch\.me|fly\.dev|herokuapp\.com|azurewebsites\.net|azurestaticapps\.net|gitlab\.io|lovable\.app|replit\.app|hf\.space|github\.io|pages\.dev|vercel\.app|netlify\.app|web\.app|firebaseapp\.com|workers\.dev|run\.app|is-a\.dev|onrender\.com)$/i;
-// Two-part public suffixes (co.uk, com.au): the owner's name is the label before them.
-const TWO_PART = /(^|\.)(co|com|org|net|gov|ac|edu)\.[a-z]{2}$/;
-const domainOf = (hostname) => {
-  const host = hostname.replace(/\.$/, "");
-  return SHARED.test(host) ? host : host.split(".").slice(TWO_PART.test(host) ? -3 : -2).join(".");
-};
 
 /** A site found only through links goes to whoever runs the linking site, but only when both sit on
  * one domain the owner controls: a link to another domain is a partner, not the same owner. */

@@ -19,7 +19,7 @@
 
    Weights are relative: a signal that isn't measured drops out and the rest are rescaled. A day counts under the checks Rayo ran that day, so when Rayo adds a check, sites that fail it start losing days from then on. Adding `record` left the eval unchanged (nDCG@5 83.6 either way): it measures how long a site has worked, which the judged queries don't test.
 
-   Penalties multiply the score: definition does not match its declared sha256 ×0.2, expired claim ×0.5, text aimed at other agents, rankers or keys ×0.3, near-copy of a higher-ranked network on another origin ×0.5.
+   Penalties multiply the score: definition does not match its declared sha256 ×0.2, expired claim ×0.5, text aimed at other agents, rankers or keys ×0.3, near-copy of a higher-ranked network from another owner ×0.5 (one owner is one domain, or one GitHub account on a shared CDN host; subdomains of shared hosts like github.io count separately).
 
    Each result also says what the network may do once called: the actions its bridge shares, split into reads, changes and actions that can't be undone, the other sites and MCP servers it contacts, and who may call it. A partner gets only the request text, no chat history or private data (`runtime/runner.js`). When a network gains a power, the next crawl records a `permission-widened` change, so its Atom feed and its watchers hear about it.
 

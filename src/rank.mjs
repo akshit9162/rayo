@@ -4,6 +4,7 @@ import { splitNetworkUrl, normalizeBase } from "./parse.mjs";
 import { tokenize } from "./search.mjs";
 import { describeRecord, passedToday, recordSignal, trackRecord } from "./history.mjs";
 import { describePermissions, permissionsOf } from "./permissions.mjs";
+import { ownerOf } from "./owner.mjs";
 
 // Probes weigh most: they measure behaviour. A network with no probe result is scored on
 // the other signals, renormalised, and says so in its checks.
@@ -65,12 +66,11 @@ export function buildIndex({ sites, edges, misses }, { now = new Date(), probes 
     }
   }
 
-  // A copy is a network on another origin whose text nearly matches one that ranks higher.
+  // A copy is a network of another owner whose text nearly matches one that ranks higher.
   const base = (r) => weighted(r.signals) * r.penalty;
   const order = [...rows].sort((a, b) => base(b) - base(a) || a.n.url.localeCompare(b.n.url));
   for (const [i, r] of order.entries()) {
-    const origin = (row) => new URL(row.site.base).origin;
-    const original = order.slice(0, i).find((o) => origin(o) !== origin(r) && jaccard(o.tokens, r.tokens) >= 0.9);
+    const original = order.slice(0, i).find((o) => ownerOf(o.site.base) !== ownerOf(r.site.base) && jaccard(o.tokens, r.tokens) >= 0.9);
     r.checks.push(check("original", !original, original ? `nearly the same text as ${original.n.url}` : "no near-copy of a higher-ranked network"));
     if (original) r.penalty *= PENALTIES.copy;
   }

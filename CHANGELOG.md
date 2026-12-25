@@ -2,11 +2,12 @@
 
 ## 2026-12-26
 
-- Outreach can be paused: while `data/outreach-paused` exists, the daily crawl sends no notes to site owners or agentic-web PRs. It is paused now. Delete the file to send again.
+- Outreach can be paused: while `data/outreach-paused` exists, the daily crawl sends no notes to site owners or agentic-web PRs. Delete the file to send again.
 - The WebMCP census summary counts sites whose tools are all registered where shipping Chrome does not look: `navigator.modelContext`, or the removed `provideContext()`. Chrome 157 and 158 read `document.modelContext.registerTool()` and declarative forms, and `navigator.modelContext` is undefined there (webmcp#415). In the 23 December crawl that was 34 of the 302 sites with tools (`sitesOnlyOnOldApis`).
 - The MCP Events census now asks each server for push on a type that does not offer it and records how it refuses (`pushRefusal`). SEP-3415 asks for `-32026` Unsupported. In a probe of the 46 servers that answered `events/list`, 24 of the 37 that answered returned `-32601` Method not found instead and 9 returned `-32026`. The scan also sends `Mcp-Name` on requests that name an event type. See [the census notes](docs/mcp-events-census.md#refusing-a-delivery-mode).
 - Fix: the WebMCP census reads `exposedToOrigins`, the name the spec gave `registerTool()`'s exposure option on 23 December (webmcp#439). It read only the old `exposedTo`, so a site using the current name counted as exposing its tools to no other origin. The old name still counts.
 - The WebMCP census summary now counts tools still using the boolean hints (`readOnlyHint` and the rest) apart from tools using the enum hints that replaced them in webmcp#407 (`effectHint`, `outputTrustHint`, `audienceHint`). The 23 December crawl had 1,854 of 2,958 tools on the boolean hints and none on the enums, which had not merged yet.
+- Fixed: the near-copy rule compared origins, so sites one operator runs on its own subdomains halved each other (three of Guild Street's four freelancer pages, #11), and copies at different paths of a shared host like `cdn.jsdelivr.net` were never compared. It now compares owners: one domain, or one GitHub account on a shared CDN host. Subdomains of shared hosts (`github.io`, `pages.dev`, `cloudfront.net` and others) still count as separate owners. On the 25 Dec index this lifts 8 networks out of the penalty; ranking quality on the 39 judged queries is unchanged (nDCG@5 84.5).
 
 ## 2026-12-25
 

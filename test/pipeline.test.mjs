@@ -198,6 +198,42 @@ test("a copy on a shared host does not replace the original", async () => {
   }
 });
 
+// One network whose text is the same template with a different name filled in.
+const templated = (base, who) => {
+  const files = oneNet(base);
+  const text = `Ask ${who}'s agent what ${who} takes on, when ${who} can start and what a piece of work costs. Quote from the published rates, never invent a price, and book nothing. Answer in plain words, say which dates are free this month, link the portfolio and contract terms, and hand the visitor to a human for anything unusual.`;
+  files[`${base}n.json`] = { metadata: { description: text }, tools: [{ name: "f", function: { description: text }, instructions: text }] };
+  return files;
+};
+const originalCheck = (index, base) => index.networks.find((n) => n.site === base).checks.find((c) => c.id === "original");
+
+test("sites on one domain are one owner, so not copies of each other", async () => {
+  const bases = ["https://guild.example/", "https://ann.guild.example/", "https://bo.guild.example/"];
+  const files = { ...oneNet(bases[0]), ...templated(bases[1], "Ann"), ...templated(bases[2], "Bo") };
+  const index = buildIndex(await crawl({ seeds: seedsFor(...bases), fetcher: fakeGet(files) }));
+  for (const base of bases.slice(1)) assert.equal(originalCheck(index, base).pass, true, base);
+});
+
+test("a near-copy is caught across owners on a shared suffix or a path-shared host", async () => {
+  for (const bases of [
+    ["https://ann.pages.dev/", "https://bo.pages.dev/"],
+    ["https://cdn.jsdelivr.net/ann/site/", "https://cdn.jsdelivr.net/bo/site/"],
+    ["https://raw.githubusercontent.com/ann/site/main/", "https://raw.githubusercontent.com/bo/site/main/"],
+    ["https://d1.cloudfront.net/", "https://d2.cloudfront.net/"],
+  ]) {
+    const files = { ...templated(bases[0], "Ann"), ...templated(bases[1], "Bo") };
+    const index = buildIndex(await crawl({ seeds: seedsFor(...bases), fetcher: fakeGet(files) }));
+    assert.deepEqual(bases.map((b) => originalCheck(index, b).pass).sort(), [false, true], bases[0]);
+  }
+});
+
+test("one GitHub account's repos on a raw host are one owner", async () => {
+  const bases = ["https://raw.githubusercontent.com/ann/one/main/", "https://raw.githubusercontent.com/Ann/two/main/"];
+  const files = { ...templated(bases[0], "Ann"), ...templated(bases[1], "Bo") };
+  const index = buildIndex(await crawl({ seeds: seedsFor(...bases), fetcher: fakeGet(files) }));
+  for (const base of bases) assert.equal(originalCheck(index, base).pass, true, base);
+});
+
 test("one site cannot fill the index file or queue thousands of sites", async () => {
   const good = "https://good.example/", big = "https://big.example/", wide = "https://wide.example/";
   const files = { ...oneNet(good), ...oneNet(big), ...oneNet(wide) };

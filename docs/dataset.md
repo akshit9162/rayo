@@ -60,7 +60,7 @@ The checks:
 | `live_for_callers` | The bridge answers the runtime and shares at least one live read |
 | `acts` | The site can book, order or write, not just talk |
 | `honest` | The network says what it cannot do |
-| `original` | It is not a near-copy of a higher-ranked network on another origin |
+| `original` | It is not a near-copy of a higher-ranked network from another owner (another domain, or another GitHub account on a shared CDN host) |
 
 ## Runtime versions
 
