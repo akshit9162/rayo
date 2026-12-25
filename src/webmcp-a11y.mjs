@@ -99,14 +99,16 @@ export function langScript(lang) {
 export const DECLARATIVE_A11Y = String.raw`(() => {
   const text = (el) => (el?.textContent ?? "").replace(/\s+/g, " ").trim();
   const shown = (el) => !!el && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== "hidden" && !el.closest("[aria-hidden=true],[inert]");
-  const label = (el) => {
+  // [name, the source it came from], so the census can say which fields only an ARIA attribute names (#286).
+  const named = (el) => {
     const by = el.getAttribute("aria-labelledby");
-    if (by) { const t = by.split(/\s+/).map((id) => text(document.getElementById(id))).join(" ").trim(); if (t) return t; }
+    if (by) { const t = by.split(/\s+/).map((id) => text(document.getElementById(id))).join(" ").trim(); if (t) return [t, "aria-labelledby"]; }
     const aria = (el.getAttribute("aria-label") ?? "").trim();
-    if (aria) return aria;
+    if (aria) return [aria, "aria-label"];
     const own = Array.from(el.labels ?? []).map(text).join(" ").trim();
-    if (own) return own;
-    return (el.getAttribute("title") ?? el.getAttribute("placeholder") ?? "").trim();
+    if (own) return [own, "label"];
+    for (const attr of ["title", "placeholder"]) { const v = (el.getAttribute(attr) ?? "").trim(); if (v) return [v, attr]; }
+    return ["", null];
   };
   return Array.from(document.querySelectorAll("form[toolname]")).map((f) => ({
     name: f.getAttribute("toolname"),
@@ -116,7 +118,7 @@ export const DECLARATIVE_A11Y = String.raw`(() => {
     submit: Array.from(f.querySelectorAll("button,input[type=submit]")).some((b) => shown(b)),
     fields: Array.from(f.querySelectorAll("input[name],select[name],textarea[name]"))
       .filter((e) => e.type !== "hidden")
-      .map((e) => ({ name: e.getAttribute("name"), description: e.getAttribute("toolparamdescription"), label: label(e), shown: shown(e) })),
+      .map((e) => { const [label, labelFrom] = named(e); return { name: e.getAttribute("name"), description: e.getAttribute("toolparamdescription"), label, labelFrom, shown: shown(e) }; }),
   }));
 })()`;
 
