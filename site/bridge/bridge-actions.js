@@ -3,10 +3,10 @@
 // hidden frame on Rayo's origin. The searches read only the public index, so they are
 // shared with every site ("*"). There are no writes.
 import { SearchPage } from "../script.js";
-import { SiteActions } from "../site-actions.js";
+import { sharedReads } from "../shared-reads.js";
 
 /**
- * Shares Rayo's three reads with any calling site, on a fresh SearchPage that fetches
+ * Shares Rayo's four reads with any calling site, on a fresh SearchPage that fetches
  * data/index.json, as a fresh page would.
  */
 class BridgeActions {
@@ -15,7 +15,7 @@ class BridgeActions {
 
   static registerActions(actions) {
     const page = new SearchPage();
-    for (const definition of SiteActions.definitions(page)) {
+    for (const definition of sharedReads(page)) {
       actions.register({ ...definition, availability: "bridge", callerOrigins: BridgeActions.CALLERS });
     }
   }

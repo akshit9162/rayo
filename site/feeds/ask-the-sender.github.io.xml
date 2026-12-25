@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/ask-the-sender.github.io.xml</id>
+  <title>Rayo: changes for https://ask-the-sender.github.io</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/ask-the-sender.github.io.xml"/>
+  <link href="https://ask-the-sender.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ask-the-sender.github.io.xml#2026-12-20-added-https://ask-the-sender.github.io/ask_the_sender</id>
+    <title>Added to Rayo: https://ask-the-sender.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://ask-the-sender.github.io/ask_the_sender"/>
+    <summary>ask_the_sender, ranked 245 of 487</summary>
+  </entry>
+</feed>

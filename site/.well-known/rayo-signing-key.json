@@ -1,0 +1,10 @@
+{
+ "alg": "Ed25519",
+ "kid": "685453823cbf0f17",
+ "key": {
+  "kty": "OKP",
+  "crv": "Ed25519",
+  "x": "Fsp27M-Gdpi9GYLkQlUJ1nGNxYqyX9E3jx9LGv9bw1s"
+ },
+ "signs": "canonical JSON of the card: object keys sorted, no spaces"
+}

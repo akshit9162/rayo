@@ -2,6 +2,9 @@
 //   <script type="module" src="site.js"></script>
 // The page needs the mount markup from assistant-section.html.
 
+import { SLOTS } from "./lineup.js";
+import { App } from "./script.js";
+
 /**
  * Boots the browser runtime in the page's assistant section.
  *
@@ -38,6 +41,10 @@ export class AssistantMount {
         sandboxWorkerUrl: new URL("runtime/sandbox-worker.js", siteBase).href,
       });
       AssistantMount.engine = booted.engine;
+      // Keep what each partner site said, so compare_offers checks offers against it.
+      App.replies = new Map();
+      booted.trace.addEventListener("event", ({ detail }) => AssistantMount.recordReply(detail, location.host));
+      App.bindSlots = AssistantMount.bindSlots;
       AssistantMount.defaultReview = booted.engine.onActionConfirm;
       booted.engine.onActionConfirm = AssistantMount.review;
       AssistantMount.defaultConsent = booted.engine.onConsent;
@@ -126,12 +133,62 @@ export class AssistantMount {
   static async consent(info) {
     // defaultConsent() adds the card at once. The card has no role, and the stylesheet
     // hides the status line while it waits, so name the card and focus its title.
-    const answer = AssistantMount.defaultConsent(info);
+    const answer = AssistantMount.defaultConsent({ ...info, peerLabel: AssistantMount.siteName(info) });
     AssistantMount.focusConsentCard();
     const decision = await answer;
     // Answering the card removes its buttons, so focus may fall to the page body.
     AssistantMount.keepFocusInChat();
     return decision;
+  }
+
+  /**
+   * Link each comparison slot to a network URL, and clear the slots not given.
+   *
+   * :param links: Network URLs by slot.
+   * :return: True when the slots are linked.
+   */
+  /**
+   * Keep what a partner site said, by its host. Every agent of the partner adds to it.
+   *
+   * :param ev: A trace event.
+   * :param ownHost: This page's host, whose own agents are not partners.
+   */
+  static recordReply(ev, ownHost) {
+    if (ev.phase !== "note" || ev.kind !== "agent_result" || !ev.text || ev.origin === ownHost) return;
+    App.replies ??= new Map();
+    App.replies.set(ev.origin, [App.replies.get(ev.origin), ev.text].filter(Boolean).join("\n"));
+  }
+
+  static bindSlots(links) {
+    // A new line-up starts a new comparison.
+    App.replies?.clear();
+    const top = AssistantMount.engine?.top;
+    if (!top?.network) {
+      return false;
+    }
+    for (const slot of SLOTS) {
+      top.network.setLink(slot, links[slot] ?? "");
+      // The runtime falls back to a link it stored on an earlier visit, so drop that too.
+      try {
+        localStorage.removeItem(`nsdeploy-link-v1::${top.base}::${top.network.name}::${slot}`);
+      } catch {
+        // Storage is blocked, so nothing was stored.
+      }
+    }
+    return true;
+  }
+
+  /**
+   * The name a consent card gives a linked site. The runtime passes the slot's name, such
+   * as "site_1", which tells the visitor nothing. The card shows the real host beside it.
+   *
+   * :param info: What the card shows.
+   * :return: The site's name in the index, or the label unchanged.
+   */
+  static siteName(info) {
+    const url = AssistantMount.engine?.top?.network?.getLink?.(info.peerLabel);
+    const network = url && App.page.index ? App.page.network(url) : null;
+    return network ? network.brand || network.name : info.peerLabel;
   }
 
   /**

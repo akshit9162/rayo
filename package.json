@@ -9,12 +9,15 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test 'test/*.test.mjs' 'site/tests/*.test.mjs'",
+    "test": "node --test \"test/*.test.mjs\" \"site/tests/*.test.mjs\"",
     "crawl": "node bin/crawl.mjs",
     "probe": "node bin/probe.mjs",
     "search": "node bin/search.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.10.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
   }
 }

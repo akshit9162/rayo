@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/localstay.mentarich.com.xml</id>
+  <title>Rayo: changes for https://localstay.mentarich.com</title>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/localstay.mentarich.com.xml"/>
+  <link href="https://localstay.mentarich.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/localstay.mentarich.com.xml#2026-12-21-added-https://localstay.mentarich.com/local_stay</id>
+    <title>Added to Rayo: https://localstay.mentarich.com</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://localstay.mentarich.com/local_stay"/>
+    <summary>local_stay, ranked 365 of 516</summary>
+  </entry>
+</feed>

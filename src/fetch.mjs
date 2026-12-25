@@ -4,6 +4,25 @@ const MAX_BYTES = 2_000_000;
 export const CRAWLER_ORIGIN = "https://rayo.example";
 export const USER_AGENT = "RayoCrawler/0.1 (+open agentic web search)";
 
+/** A Request's or Response's body as text, or null once it passes max bytes; the rest is never read. */
+export async function readCapped({ body }, max) {
+  if (!body) return "";
+  const reader = body.getReader();
+  const decoder = new TextDecoder();
+  let text = "";
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return text + decoder.decode();
+    size += value.byteLength;
+    if (size > max) {
+      reader.cancel().catch(() => {});
+      return null;
+    }
+    text += decoder.decode(value, { stream: true });
+  }
+}
+
 /** Fetch a URL and report status, final URL, CORS header and body. Never throws. */
 export async function fetchResource(url, { timeoutMs = 15_000 } = {}) {
   const ctrl = new AbortController();
@@ -15,9 +34,8 @@ export async function fetchResource(url, { timeoutMs = 15_000 } = {}) {
       signal: ctrl.signal,
       headers: { Origin: CRAWLER_ORIGIN, "User-Agent": USER_AGENT, Accept: "application/json, text/javascript, */*" },
     });
-    const buf = await res.arrayBuffer();
-    if (buf.byteLength > MAX_BYTES) return { ok: false, status: res.status, finalUrl: res.url, error: "too large" };
-    const text = new TextDecoder().decode(buf);
+    const text = await readCapped(res, MAX_BYTES);
+    if (text === null) return { ok: false, status: res.status, finalUrl: res.url, error: "too large" };
     let json = null;
     try {
       json = JSON.parse(text);

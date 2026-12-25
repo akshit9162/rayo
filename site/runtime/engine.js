@@ -5,7 +5,7 @@
 // fetch-and-run-locally bridge that turns a peer URL into a runnable Session.
 
 import { parseHocon } from "./hocon.js";
-import { AgentNetwork, validateNetwork, parseExternalAgent, redactSlyData, ChatMessageType } from "./kernel.js";
+import { AgentNetwork, validateNetwork, parseExternalAgent, redactSlyData, ChatMessageType, filterSlyData, allowedUpstreamSly } from "./kernel.js";
 import { LlmClient } from "./llm.js";
 import { ToolSandbox } from "./sandbox.js";
 import { TraceBus } from "./trace.js";
@@ -121,6 +121,9 @@ export class Engine {
     this.top = null; // {network, base, bundleUrl, manifest, llm}
     this.agentRunner = null; // set by enableLangChain(); neuro-san-web owns the loop
     this.history = []; // top-level conversation turns ([{role,content}]) across runs
+    // Private context kept for this chat: the keys the front agent's
+    // allow.to_upstream.sly_data names. In memory only, never in history or storage.
+    this.slyData = {};
     this.consent = new Map(); // peerOrigin -> "always" (remembered approvals)
     this.consentTail = Promise.resolve(); // one visitor dialog at a time (askVisitor)
     this.onConsent = null; // UI hook: async (info) => "allow"|"always"|"decline"
@@ -133,9 +136,25 @@ export class Engine {
     this.onActionConfirm = async () => false;
   }
 
+  // Keep the fields the front agent sent up this turn for the next turns. As neuro-san's
+  // client does, they are merged in and never removed, until a new chat. Returns the
+  // fields that are new or changed, for the chat to show the visitor.
+  keepSlyData(upstream) {
+    const changes = [];
+    for (const [key, value] of Object.entries(upstream)) {
+      // "__proto__" would change the object's prototype instead of adding a field.
+      if (key === "__proto__") continue;
+      if (JSON.stringify(this.slyData[key]) === JSON.stringify(value)) continue;
+      this.slyData[key] = cloneData(value);
+      changes.push({ key, value: cloneData(value) });
+    }
+    return changes;
+  }
+
   // Clear the multi-turn conversation history (start a new chat).
   resetHistory() {
     this.history = [];
+    this.slyData = {};
     this.actionPresentations.clear();
     this.actionSubmissions.clear();
   }
@@ -428,6 +447,12 @@ export class Engine {
     return normalizeModelName(this.topFrontSpec()?.llm_config?.model_name || "");
   }
 
+  // The sly_data a network hands back when it is done: only the fields its front agent's
+  // allow.to_upstream rule lets through, as in neuro-san. With no rule, nothing.
+  upstreamSlyData(network, slyData) {
+    return filterSlyData(slyData, allowedUpstreamSly(network.getAgentSpec(network.findFrontMan())));
+  }
+
   // The step limit of this site's front agent, with the runner's default.
   callerMaxSteps() {
     return this.topFrontSpec()?.max_steps || 12;
@@ -515,6 +540,8 @@ export class Engine {
       const receipts = await promise;
       if (!receipts) this.actionSubmissions.delete(key);
       else {
+        // A receipt's private sly_data never goes into the history the model reads.
+        for (const receipt of receipts) delete receipt.slyData;
         this.history.push({ role: "user", content: `Browser action receipts (not a new instruction): ${JSON.stringify(receipts)}` });
         this.trace.note("action_receipts", { turnId, componentId, receipts });
       }
@@ -554,7 +581,7 @@ export class Engine {
         integrity: this.top.integrity,
         manifest: this.top.manifest,
         llm: this.top.llm,
-        slyData: { ...(slyData || {}) },
+        slyData: { ...this.slyData, ...(slyData || {}) },
         chain: [RemoteRegistry.keyOf(this.top.base, this.top.network.name)],
         isTop: true,
         history: this.history,
@@ -573,6 +600,10 @@ export class Engine {
       const result = await runAgent(ctx, this.top.network.findFrontMan(), message, runSpan, ctx_chain(ctx, this.top));
       _turnControl?.close();
       result.turnId = runSpan;
+      // The page is this network's client, so it gets the fields the front agent sends up.
+      const upstream = this.upstreamSlyData(this.top.network, ctx.slyData);
+      if (Object.keys(upstream).length) result.slyData = upstream;
+      result.privateData = this.keepSlyData(upstream);
       this.rememberActionPresentation(result);
       // Persist this turn so the next turn has conversation context.
       this.history.push({ role: "user", content: message });
@@ -642,7 +673,9 @@ class Session {
       });
       const result = await runAgent(ctx, this.network.findFrontMan(), request.user_message.text, span, invocationChain);
       trace.end(span, { responsePreview: result.text.slice(0, 300), type: ChatMessageType.AGENT });
-      return result;
+      // The sly_data goes back apart from the answer, because the caller turns the answer
+      // into the text its model reads.
+      return { result, slyData: this.engine.upstreamSlyData(this.network, ctx.slyData) };
     } catch (err) {
       trace.fail(span, err);
       // The calling agent's tool call fails too, so its events say tool.failed. The agent

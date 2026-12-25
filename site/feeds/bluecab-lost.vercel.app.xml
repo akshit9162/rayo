@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/bluecab-lost.vercel.app.xml</id>
+  <title>Rayo: changes for https://bluecab-lost.vercel.app</title>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/bluecab-lost.vercel.app.xml"/>
+  <link href="https://bluecab-lost.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/bluecab-lost.vercel.app.xml#2026-12-24-added-https://bluecab-lost.vercel.app/bluecab_desk</id>
+    <title>Added to Rayo: https://bluecab-lost.vercel.app</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://bluecab-lost.vercel.app/bluecab_desk"/>
+    <summary>bluecab_desk, ranked 345 of 607</summary>
+  </entry>
+</feed>

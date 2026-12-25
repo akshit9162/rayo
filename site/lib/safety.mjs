@@ -23,7 +23,7 @@ export function scanStrings(strings) {
       if (!m) continue;
       const before = s.slice(Math.max(0, m.index - 80), m.index);
       if (id !== "hidden-text" && DEFENSIVE.test(before)) continue;
-      const excerpt = id === "hidden-text" ? "invisible Unicode characters in published text" : s.slice(Math.max(0, m.index - 20), m.index + m[0].length + 20).replace(/\s+/g, " ").trim();
+      const excerpt = id === "hidden-text" ? "invisible Unicode characters in published text" : s.slice(Math.max(0, m.index - 20), m.index + m[0].length + 20).replace(/\s+/g, " ").replace(/"/g, "'").trim();
       if (!findings.some((f) => f.id === id)) findings.push({ id, excerpt });
     }
   }

@@ -83,6 +83,10 @@ test("bridge actions are read from source text, including imported modules", () 
   const template = 'class BridgeActions {\n  static CALLERS = ["https://partner.example"];\n  static EVERY_SITE = ["*"];\n';
   assert.equal(parseBridgeActions([template + '{ name: "s", effect: "read", callerOrigins: BridgeActions.EVERY_SITE } }']).publicCallers, true);
   assert.equal(parseBridgeActions([template + '{ name: "s", effect: "read", callerOrigins: BridgeActions.CALLERS } }']).publicCallers, false);
+  assert.equal(parseBridgeActions(['{ name: "s", effect: "read", callerOrigins: isPublicRead ? ["*"] : [new URL(import.meta.url).origin] }']).publicCallers, true);
+  assert.equal(parseBridgeActions(['const ANY = ["*"];\n{ name: "s", effect: "read", callerOrigins: open ? PARTNERS : ANY }']).publicCallers, true);
+  assert.equal(parseBridgeActions(['{ name: "s", effect: "read", callerOrigins: open ? PARTNERS : [] }']).publicCallers, false);
+  assert.deepEqual(parseBridgeActions(['const rule = { name: "FIFO" };\n{ name: "get_graph", effect: "read" }']).actions, [{ name: "get_graph", effect: "read" }]);
 });
 
 test("submitted seeds: one https URL per line, comments and other schemes skipped", async () => {
@@ -97,4 +101,61 @@ test("submitted seeds: one https URL per line, comments and other schemes skippe
     { base: "https://other.example/agent/", source: "submitted" },
   ]);
   assert.deepEqual(seedsFromFile(join(tmpdir(), "rayo-missing-seeds.txt")), []);
+});
+
+test("a network whose agent lists an undefined tool is refused, as the runtime refuses it; a link slot is fine", () => {
+  const net = { tools: [{ name: "front", tools: ["website_read", "/partner", "https://a.example/x", "slot"] }, { name: "website_read", toolbox: "website_read" }], link_slots: { slot: "A partner" } };
+  assert.deepEqual(parseNetwork(net, "front").problems, []);
+  const broken = parseNetwork({ ...net, tools: net.tools.slice(0, 1) }, "front");
+  assert.match(broken.problems[0], /refuses to run it: agents list website_read,/);
+});
+
+test("manifest: a name that leaves the site's folder is skipped, and at most 100 networks are read", () => {
+  const net = (name) => ({ name, front_man: "f", hocon: "n.json" });
+  const bad = ["https://victim.example/n", "//victim.example/n", "../n", "/n", "rag:v2", "javascript:alert(1)", "http://[", ".", 5, { toString: 1 }];
+  const m = parseManifest({ llm_router: {}, networks: [...bad, "<network_name>"].map(net) }, BASE);
+  assert.deepEqual(m.networks.map((n) => n.name), ["<network_name>"]);
+  assert.equal(m.problems.length, bad.length);
+  const many = parseManifest({ llm_router: {}, networks: Array.from({ length: 101 }, (_, i) => net(`n${i}`)) }, BASE);
+  assert.equal(many.networks.length, 100);
+  assert.match(many.problems[0], /lists 101 networks/);
+});
+
+test("hostile text of 200 KB is read in under 2 s", () => {
+  const start = performance.now();
+  for (const unit of ["a", " ", "import ", "callerOrigins:?", 'name:"a" ', "x=[ ", "{", "\n"]) {
+    const text = unit.repeat(Math.ceil(200_000 / unit.length));
+    parseBridgeActions([text]);
+    relativeImports(text, "https://a.example/b.js");
+  }
+  assert.ok(performance.now() - start < 2000);
+});
+
+test("a choice of callers padded with spaces or question marks is read in linear time", () => {
+  const pad = " ".repeat(300);
+  const start = performance.now();
+  for (const unit of [`callerOrigins:${pad}?${pad}${"a".repeat(300)}`, `callerOrigins:${pad}${"?".repeat(300)}\n;`, 'xname:"a"', "callerOrigins:?:", "effect:", "(/", '"\\']) {
+    parseBridgeActions([unit.repeat(Math.ceil(200_000 / unit.length))]);
+  }
+  assert.ok(performance.now() - start < 2000);
+  assert.equal(parseBridgeActions(['const ANY = ["*"];\n{ name: "s", effect: "read", callerOrigins: open ? ANY : other?.sites }']).publicCallers, true);
+});
+
+test("an effect that is not one plain word marks the bridge unread; variables and schemas do not", () => {
+  const action = (e) => `export const a = [{ name: "book", description: "d", ${e}, callerOrigins: ["*"] }];`;
+  for (const source of [...['effect: LIVE ? "write" : "read"', 'effect: LIVE\n ? "write"\n : "read"', 'effect: /* c */ "write"', '["effect"]: "write"', 'effect: ("write")'].map(action),
+    'class A { name = "book"; effect = "write"; }', 'class A {\n  name = "book"\n  effect = "write"\n}', 'a.effect = "write";', 'a["effect"] = "irreversible";']) {
+    assert.equal(parseBridgeActions([source]).unread, true, source);
+  }
+  for (const source of [...["effect: WRITE", "effect: action.effect", 'effect: "read"', 'effect: { type: "string", enum: ["read", "write"] }', '// effect: LIVE ? "write" : "read"\n effect: "read"'].map(action),
+    'const effect = form.x === "read" ? "read" : "write";', 'const { name, effect = "write", callerOrigins = [] } = d;', 'function f({ effect = "write" }) {}', 'const say = "sets effect: either \'read\' or \'write\'";']) {
+    assert.equal(parseBridgeActions([source]).unread, undefined, source);
+  }
+});
+
+test("a changing effect the parser cannot credit marks the bridge unread", () => {
+  for (const source of ['{"name": "pay", "effect": "irreversible"}', '{ effect: "write", name: "pay" }', `{ name: "pay", description: "${"x".repeat(1300)}", effect: "write" }`, '{ name: "pay", effect: "read" }, { name: "pay", effect: "write" }']) {
+    assert.equal(parseBridgeActions([source]).unread, true, source.slice(0, 60));
+  }
+  assert.equal(parseBridgeActions(['{ name: "pay", effect: "write" }, { name: "pay", effect: "write" }, { effect: "read", name: "x" }']).unread, undefined);
 });

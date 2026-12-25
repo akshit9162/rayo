@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/shoparound.tororank.com.xml</id>
+  <title>Rayo: changes for https://shoparound.tororank.com</title>
+  <updated>2026-12-17T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/shoparound.tororank.com.xml"/>
+  <link href="https://shoparound.tororank.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/shoparound.tororank.com.xml#2026-12-17-dropped-https://shoparound.tororank.com/shop_around</id>
+    <title>Dropped from Rayo: https://shoparound.tororank.com</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://shoparound.tororank.com/shop_around"/>
+    <summary>the crawl could not read https://shoparound.tororank.com/agent-manifest.json: HTTP 403</summary>
+  </entry>
+</feed>

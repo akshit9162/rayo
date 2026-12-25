@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/ahawissenschaft.github.io.xml</id>
+  <title>Rayo: changes for https://ahawissenschaft.github.io</title>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/ahawissenschaft.github.io.xml"/>
+  <link href="https://ahawissenschaft.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ahawissenschaft.github.io.xml#2026-12-20-check-failed-https://ahawissenschaft.github.io/audit/veriforge_audit</id>
+    <title>Check failing: https://ahawissenschaft.github.io</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://ahawissenschaft.github.io/audit/veriforge_audit"/>
+    <summary>definition: network definition unavailable (HTTP 404); using the record from 2026-12-19</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ahawissenschaft.github.io.xml#2026-12-18-added-https://ahawissenschaft.github.io/audit/veriforge_audit</id>
+    <title>Added to Rayo: https://ahawissenschaft.github.io</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://ahawissenschaft.github.io/audit/veriforge_audit"/>
+    <summary>veriforge_audit, ranked 229 of 447</summary>
+  </entry>
+</feed>

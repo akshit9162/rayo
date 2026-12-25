@@ -6,7 +6,7 @@
     "sync": "node ../bin/sync-web.mjs",
     "dev": "npm run sync && next dev",
     "build": "npm run sync && next build",
-    "test": "node --test 'test/*.test.mjs'"
+    "test": "node --test \"test/*.test.mjs\""
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

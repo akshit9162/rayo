@@ -11,6 +11,8 @@ const enc = new TextEncoder();
 
 /** JSON with sorted keys and no whitespace, as the signer wrote it. */
 export function canonicalize(value) {
+  // JSON.stringify writes Infinity as null, so a record edited from null to 1e999 would still verify.
+  if (typeof value === "number" && !Number.isFinite(value)) throw new TypeError("record numbers must be finite");
   if (value === null || typeof value !== "object") return JSON.stringify(value);
   if (Array.isArray(value)) return `[${value.map(canonicalize).join(",")}]`;
   const keys = Object.keys(value).filter((k) => value[k] !== undefined).sort();
@@ -45,20 +47,24 @@ const bare = (url) => {
 export async function verifyTrustRecord(record, siteBase) {
   if (!record || typeof record !== "object") return { state: "unsigned", detail: "no trust record" };
   if (!record.signature) return { state: "unsigned", detail: "the trust record is not signed" };
+  const text = (v) => (typeof v === "string" ? v : "unknown");
   if (record.signature.alg !== "ES256" || record.key?.kty !== "EC" || record.key?.crv !== "P-256") {
-    return { state: "unsupported", detail: `signature algorithm ${record.signature.alg ?? "unknown"} is not checked` };
+    return { state: "unsupported", detail: `signature algorithm ${text(record.signature.alg)} is not checked` };
   }
   if (bare(record.subject) !== bare(siteBase)) {
-    return { state: "invalid", detail: `the record was signed for ${record.subject}, not this site` };
+    return { state: "invalid", detail: `the record was signed for ${text(record.subject)}, not this site` };
   }
   const { crv, kty, x, y } = record.key;
-  if (record.key_id && record.key_id !== (await sha256Hex(canonicalize({ crv, kty, x, y })))) {
-    return { state: "invalid", detail: "key_id does not match the key" };
-  }
-  if (Array.isArray(record.revoked_key_ids) && record.revoked_key_ids.includes(record.key_id)) {
-    return { state: "invalid", detail: "the signing key is listed as revoked" };
-  }
+  const lower = (v) => (typeof v === "string" ? v.toLowerCase() : v);
   try {
+    const fingerprint = await sha256Hex(canonicalize({ crv, kty, x, y }));
+    if (record.key_id && lower(record.key_id) !== fingerprint) {
+      return { state: "invalid", detail: "key_id does not match the key" };
+    }
+    // Checked by fingerprint, so a revocation list still blocks a record that leaves out its key_id.
+    if ([record.revoked_key_ids].flat().map(lower).includes(fingerprint)) {
+      return { state: "invalid", detail: "the signing key is listed as revoked" };
+    }
     const key = await crypto.subtle.importKey("jwk", { crv, kty, x, y }, ALG, false, ["verify"]);
     const { signature, ...rest } = record;
     const ok = await crypto.subtle.verify(SIGN, key, fromB64url(signature.value), enc.encode(canonicalize(rest)));

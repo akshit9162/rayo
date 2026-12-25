@@ -19,8 +19,10 @@ const CALL_BUDGET = 16000;
 
 globalThis.document = StubDocument.fromHtml(await readFile(new URL("../index.html", import.meta.url), "utf8"), `${BASE}/`);
 const { App, SearchPage } = await import("../script.js");
-const { registerActions } = await import("../site-actions.js");
+const { SLOTS } = await import("../lineup.js");
+const { registerActions, SiteActions } = await import("../site-actions.js");
 const { AssistantMount } = await import("../site.js");
+const { readBridge } = await import("../lib/visit.mjs");
 
 // A fixed index, so the tests do not depend on today's crawl.
 const check = (id, pass, detail = id) => ({ id, pass, detail });
@@ -85,13 +87,14 @@ test("network is valid, has no demo mode and keeps its grounding rules", async (
     "Offer only what your tools can do.",
     "Never ask for passwords or payment card details.",
     "Then give what the page offers instead",
-    "It contacts a site only through chosen_agent.",
+    "It contacts a site only through chosen_agent or compare_desk.",
     "Never call chosen_agent otherwise.",
     "If a result failed integrity, safety or original, say so first and do not recommend it.",
   ]) assert.ok(instructions.includes(line), `instructions lost: ${line}`);
   assert.equal(loaded.manifest.peer_policy.mode, "closed");
-  // The handoff button's slot: the only partner, bound by the page before each handoff.
-  assert.deepEqual(Object.keys(loaded.config.link_slots), ["chosen_agent"]);
+  // The handoff button's slot, and the slots the page links for a comparison.
+  assert.deepEqual(Object.keys(loaded.config.link_slots), ["chosen_agent", ...SLOTS]);
+  for (const slot of SLOTS) assert.equal(loaded.network.classifyTool(slot).kind, "link");
   assert.equal(loaded.network.classifyTool("chosen_agent").kind, "link");
 });
 
@@ -107,7 +110,7 @@ test("agentTools are page actions and shared bridge actions with no TODO left", 
 
 test("the bridge shares every read with any site, and no writes", async () => {
   const defs = await bridgeDefinitions();
-  assert.deepEqual(defs.map((d) => d.name).sort(), ["get_index_info", "get_network_report", "search_agentic_web"]);
+  assert.deepEqual(defs.map((d) => d.name).sort(), ["get_index_info", "get_network_report", "search_agentic_web", "search_webmcp_tools"]);
   for (const d of defs) {
     assert.equal(d.effect, "read");
     assert.equal(d.availability, "bridge");
@@ -149,10 +152,190 @@ test("report refuses an unknown URL and returns checks for a known one", async (
   assert.equal(r.checks.find((c) => c.id === "integrity").pass, false);
 });
 
+test("WebMCP tool search refuses an empty query and finds a page's tool by what it does", async () => {
+  const page = new SearchPage().useDirectory({
+    generatedAt: "2026-12-23T06:45:57.531Z",
+    sites: [
+      { url: "https://shop.example/", tools: [{ name: "add_to_cart", description: "Add a product to the shopping cart." }] },
+      { url: "https://news.example/", tools: [{ name: "search_stories", description: "Search news stories by topic." }] },
+    ],
+  });
+  assert.equal((await page.webmcpTools({ query: " " })).ok, false);
+  const r = await page.webmcpTools({ query: "add to cart" });
+  assert.equal(r.ok, true);
+  assert.equal(r.builtAt, "2026-12-23T06:45:57.531Z");
+  assert.deepEqual(r.results.map((h) => [h.site, h.name]), [["https://shop.example/", "add_to_cart"]]);
+});
+
 test("info reports the build time and counts", async () => {
   const info = await App.page.info();
   assert.equal(info.builtAt, INDEX.generatedAt);
   assert.equal(info.networks, 3);
+  assert.match(info.note, /of 3, not sites/);
+});
+
+// A page of sites that all do one job, for the comparison tests.
+function refundPage() {
+  const site = (url, opts) => net(url, "Explains flight refund rules.", opts);
+  return new SearchPage().useIndex({
+    ...INDEX,
+    networks: [
+      site("https://one.example/a", { score: 0.9 }),
+      site("https://one.example/b", { score: 0.89 }),
+      site("https://tampered.example/c", { score: 0.88, fails: ["integrity"] }),
+      { ...site("https://silent.example/s", { score: 0.85 }), bridgeAnswers: false },
+      site("https://two.example/d", { score: 0.8 }),
+      site("https://three.example/e", { score: 0.7 }),
+      site("https://four.example/f", { score: 0.6 }),
+      net("https://pizza.example/pizza", "Order pizza."),
+      net("https://shop.example/shop", "Gives a refund on shoes.", { score: 0.95 }),
+    ].map((n) => ({ ...n, checks: [...n.checks, check("cors", true)] })),
+  });
+}
+
+test("a limit that is not a number falls back to the default, not to no results", async () => {
+  const r = await refundPage().search({ query: "flight refund", limit: "abc" });
+  assert.equal(r.results.length, 5);
+});
+
+test("the line-up is the three best sites, one per origin, none that failed a check", async () => {
+  let links;
+  const r = await refundPage().lineUp({ job: "flight refund" }, (l) => ((links = l), true));
+  assert.equal(r.ok, true);
+  assert.deepEqual(links, { site_1: "https://one.example/a", site_2: "https://two.example/d", site_3: "https://three.example/e" });
+  assert.deepEqual(r.sites.map((s) => s.slot), SLOTS);
+});
+
+test("visitor limits hold in code: the page's limits stay, a request can only add", async () => {
+  const none = { reads: [], writes: [], irreversible: [], partners: [], mcp: [] };
+  const perms = {
+    "https://one.example/a": { ...none, irreversible: ["book"] },
+    "https://two.example/d": { ...none, writes: ["hold"] },
+    "https://three.example/e": { ...none, partners: ["https://x.example"] },
+    "https://four.example/f": none,
+  };
+  const page = refundPage();
+  for (const n of page.index.networks) if (perms[n.url]) n.permissions = perms[n.url];
+  const picked = async (args) => {
+    const r = await page.lineUp({ job: "flight refund", ...args }, () => true);
+    return r.ok ? r.sites.map((s) => s.networkUrl) : r.reason;
+  };
+  assert.deepEqual(await picked({ limits: ["no_irreversible"] }), ["https://two.example/d", "https://three.example/e", "https://four.example/f"]);
+  assert.deepEqual(await picked({ limits: ["read_only"] }), ["https://three.example/e", "https://four.example/f"]);
+  page.limits = ["read_only"];
+  assert.deepEqual(await picked({ limits: [] }), ["https://three.example/e", "https://four.example/f"], "a request cannot drop the page's limits");
+  assert.deepEqual(await picked({ limits: ["no_onward_calls", "made_up"] }), ["https://four.example/f"]);
+  page.limits = [];
+  // A network Rayo has no permissions for never passes a limit.
+  delete page.index.networks.find((n) => n.url === "https://four.example/f").permissions;
+  assert.match(await picked({ limits: ["no_onward_calls", "read_only"] }), /^4 sites could do this job, but none within the visitor's limits/);
+  // Nor does one whose actions could not all be read.
+  page.index.networks.find((n) => n.url === "https://three.example/e").permissions = { ...none, unknown: true };
+  assert.match(await picked({ limits: ["read_only"] }), /none within the visitor.s limits/);
+});
+
+test("a job no site does lines up nobody and clears the slots of the job before", async () => {
+  let links;
+  const r = await refundPage().lineUp({ job: "walk my dog" }, (l) => ((links = l), true));
+  assert.equal(r.ok, false);
+  assert.deepEqual(links, {});
+});
+
+test("binding replaces every slot and drops links stored on an earlier visit", async () => {
+  const { network } = await load();
+  const stored = new Map([[`nsdeploy-link-v1::${BASE}::rayo::site_3`, "https://old.example/x"]]);
+  globalThis.localStorage = { removeItem: (k) => stored.delete(k) };
+  AssistantMount.engine = { top: { base: BASE, network } };
+  network.setLink("site_2", "https://old.example/y");
+  assert.equal(AssistantMount.bindSlots({ site_1: "https://pizza.example/pizza" }), true);
+  assert.equal(network.getLink("site_1"), "https://pizza.example/pizza");
+  assert.equal(network.getLink("site_2"), null);
+  assert.equal(stored.size, 0);
+  // The card names the site, not the slot.
+  assert.equal(AssistantMount.siteName({ peerLabel: "site_1" }), "pizza");
+  assert.equal(AssistantMount.siteName({ peerLabel: "Other" }), "Other");
+  AssistantMount.engine = null;
+  delete globalThis.localStorage;
+});
+
+test("compare_desk asks every lined-up site once, with consent, and survives a refusal", async () => {
+  const loaded = await load();
+  const page = refundPage();
+  const reg = new ActionRegistry();
+  const bindSlots = (links) => {
+    for (const slot of SLOTS) loaded.network.setLink(slot, links[slot] ?? "");
+    return true;
+  };
+  reg.register(scope, { ...SiteActions.lineUp({ page, bindSlots }) });
+  const asked = [];
+  const model = new ScriptedModel([
+    { tool: "website_line_up_sites", arguments: { job: "flight refund" } },
+    { tool: "site_1", arguments: { request: "What refund is due?" } },
+    { tool: "site_2", arguments: { request: "What refund is due?" } },
+    { tool: "site_3", arguments: { request: "What refund is due?" } },
+    { text: "Two sites answered." },
+  ]);
+  const ctx = {
+    ...context(loaded, reg, model),
+    resolveLink: async (slot) => loaded.network.getLink(slot),
+    requestConsent: async ({ peerOrigin }) => (peerOrigin === "two.example" ? "decline" : "allow"),
+    resolveRemote: async (url) => ({ invoke: async () => (asked.push(url), { result: { text: `answer from ${url}` }, slyData: {} }) }),
+  };
+  const result = await runAgent(ctx, "compare_desk", "What refund is due for a cancelled flight?", null, []);
+  assert.deepEqual(asked, ["https://one.example/a", "https://three.example/e"]);
+  assert.match(JSON.stringify(model.calls.at(-1).messages), /declined to contact two\.example/);
+  assert.match(result.text, /Two sites/);
+});
+
+test("compare_offers checks each offer against what that site said and picks by priority", async () => {
+  const loaded = await load();
+  const page = refundPage();
+  const bindSlots = (links) => {
+    for (const slot of SLOTS) loaded.network.setLink(slot, links[slot] ?? "");
+    return true;
+  };
+  const app = { page, replies: new Map() };
+  await SiteActions.lineUp({ page, bindSlots }).execute({ job: "flight refund" });
+  // What the runtime's trace reports for each partner, through the page's recorder.
+  const saved = App.replies;
+  App.replies = app.replies;
+  AssistantMount.recordReply({ phase: "note", kind: "agent_result", origin: "one.example", text: "You are owed EUR 400 within 7 days." }, "akshit9162.github.io");
+  AssistantMount.recordReply({ phase: "note", kind: "agent_result", origin: "three.example", text: "The refund is EUR 250, paid in 14 days." }, "akshit9162.github.io");
+  AssistantMount.recordReply({ phase: "note", kind: "agent_result", origin: "akshit9162.github.io", text: "Rayo's own words" }, "akshit9162.github.io");
+  App.replies = saved;
+  assert.equal(app.replies.size, 2);
+  const blank = { included: "not stated", conditions: [], validUntil: "not stated" };
+  const out = await SiteActions.compareOffers(app).execute({
+    priority: "cheapest",
+    offers: [
+      { slot: "site_1", price: "400", currency: "EUR", timing: "7 days", ...blank },
+      // A price site_3 never said: the model invented it.
+      { slot: "site_3", price: "150", currency: "EUR", timing: "14 days", ...blank },
+    ],
+  });
+  assert.equal(out.ok, true);
+  const row = (slot) => out.rows.find((r) => r.slot === slot);
+  assert.deepEqual(row("site_3").notInItsAnswer, ["price"]);
+  assert.equal(row("site_2").answered, false, "a site with no reply did not answer");
+  assert.equal(out.best.slot, "site_1", "the invented lower price cannot win");
+});
+
+test("the line-up is for this page only: the bridge does not share it", async () => {
+  assert.ok(!(await bridgeDefinitions()).some((d) => d.name === "line_up_sites"));
+});
+
+test("the crawl credits Rayo with exactly the actions its bridge shares", async () => {
+  const root = new URL("../", import.meta.url);
+  const get = async (url) => {
+    const text = await readFile(new URL(url.slice(`${BASE}/`.length), root), "utf8");
+    let json = null;
+    try { json = JSON.parse(text); } catch {}
+    return { ok: true, status: 200, finalUrl: url, text, json };
+  };
+  const read = await readBridge(`${BASE}/bridge/action-bridge.html`, get);
+  const shared = (await bridgeDefinitions()).map(({ name, effect }) => ({ name, effect }));
+  assert.deepEqual(read.actions, shared);
+  assert.ok(!read.unread);
 });
 
 test("a fresh SearchPage, as the bridge uses, starts empty and loads on demand", () => {

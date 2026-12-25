@@ -118,7 +118,7 @@ export function search(prepared, query, { limit = 5, mustAct, callableOnly = fal
   if (Math.max(0, ...scored.map((s) => s.cover)) < minCover) return [];
   const top = Math.max(...scored.map((s) => s.bm), 1e-9);
   return scored
-    .map(({ d, bm, matched }) => {
+    .map(({ d, bm, matched, cover }) => {
       // Matching more of the query's words counts, so one shared word cannot carry a result.
       const coverage = matched.length / Math.max(1, terms.length);
       const relevance = (bm / top) * (0.5 + 0.5 * coverage);
@@ -132,6 +132,7 @@ export function search(prepared, query, { limit = 5, mustAct, callableOnly = fal
           matched,
           relevance: Math.round(relevance * 100) / 100,
           coverage: Math.round(coverage * 100) / 100,
+          cover: Math.round(cover * 100) / 100, // the same share, its words weighted by rarity
           rank: d.n.score,
           canAct: d.n.signals.acts > 0,
           checks: d.n.checks.map((c) => `${c.pass === null ? "–" : c.pass ? "✓" : "✗"} ${c.id}: ${c.detail}`),

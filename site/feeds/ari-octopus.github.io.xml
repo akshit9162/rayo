@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/ari-octopus.github.io.xml</id>
+  <title>Rayo: changes for https://ari-octopus.github.io</title>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/ari-octopus.github.io.xml"/>
+  <link href="https://ari-octopus.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ari-octopus.github.io.xml#2026-12-19-added-https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab</id>
+    <title>Added to Rayo: https://ari-octopus.github.io</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link href="https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab"/>
+    <summary>octopus_chaos_lab, ranked 286 of 467</summary>
+  </entry>
+</feed>

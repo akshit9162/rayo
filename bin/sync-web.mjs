@@ -3,13 +3,16 @@
 // agent file unchanged beside its own page. site/ stays the source: its tests and the
 // network check read it. The page itself (index.html, styles.css) comes from web/app.
 import { cpSync, rmSync } from "node:fs";
+import { relative, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const SKIP = new Set(["index.html", "styles.css", "tests"]);
-const dest = new URL("web/public/", root);
+const site = fileURLToPath(new URL("site/", root));
+const dest = fileURLToPath(new URL("web/public/", root));
 rmSync(dest, { recursive: true, force: true });
-cpSync(new URL("site/", root), dest, {
+cpSync(site, dest, {
   recursive: true,
-  filter: (src) => !SKIP.has(src.slice(new URL("site/", root).pathname.length).split("/")[0]),
+  filter: (src) => !SKIP.has(relative(site, src).split(sep)[0]),
 });
 console.error("web/public/ now mirrors site/ without its page");
