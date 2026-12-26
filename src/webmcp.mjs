@@ -173,6 +173,9 @@ export function check(tool) {
 const BOOLEAN_HINTS = ["readOnlyHint", "consequentialHint", "untrustedContentHint", "debugging"];
 const ENUM_HINTS = ["effectHint", "outputTrustHint", "audienceHint"];
 const hasAny = (a, keys) => !!a && typeof a === "object" && keys.some((k) => k in a);
+// Chrome 157/158 read document.modelContext.registerTool and declarative forms; navigator.modelContext is
+// undefined there and provideContext is gone (webmcp#415). window.toolManager is the spec's next surface.
+const OLD_APIS = new Set(["modelContext.registerTool", "modelContext.provideContext", "document.modelContext.provideContext"]);
 
 // Totals over every site's tools; duplicates are counted per page.
 export function summarize(sites) {
@@ -197,6 +200,7 @@ export function summarize(sites) {
     sitesTried: sites.length, sitesLoaded: ok.length, sitesWithTools: withTools.length, tools: all.length,
     byApi: count(all.map(({ t }) => t.api)),
     byShape: count(all.map(({ t }) => t.shape)),
+    sitesOnlyOnOldApis: withTools.filter((s) => s.tools.every((t) => OLD_APIS.has(t.api))).length,
     nameInvalid: n((c) => c.nameInvalid),
     descriptionMissing: n((c) => c.descriptionMissing),
     descriptionWhitespace: n((c) => c.descriptionWhitespace),

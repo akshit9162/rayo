@@ -165,3 +165,15 @@ test("the census counts tools still on the boolean hints apart from tools on the
   assert.equal(s.booleanHints, 1);
   assert.equal(s.enumHints, 1);
 });
+
+test("the census counts sites whose tools are all on surfaces shipping Chrome does not read", () => {
+  const site = (url, ...apis) => ({ url, ok: true, tools: apis.map((api, i) => ({ name: `t${i}`, description: "T", inputSchema: {}, api })) });
+  const s = summarize([
+    site("https://old.example", "modelContext.registerTool"),
+    site("https://provide.example", "modelContext.provideContext", "document.modelContext.provideContext"),
+    site("https://both.example", "modelContext.registerTool", "document.modelContext.registerTool"),
+    site("https://form.example", "declarative"),
+    site("https://next.example", "toolManager.registerTool"),
+  ]);
+  assert.equal(s.sitesOnlyOnOldApis, 2);
+});
