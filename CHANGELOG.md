@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+- New: Rayo's assistant can ask Brief Desk (agenticsystemcore.com/desk) for a passage when the visitor wants to know what a standard says about publishing for agents, or wants a source they can check. Brief Desk checks each passage against its published digest. As with other partner calls, the visitor allows it first (#7).
 - Outreach can be paused: while `data/outreach-paused` exists, the daily crawl sends no notes to site owners or agentic-web PRs. Delete the file to send again.
 - The WebMCP census summary counts sites whose tools are all registered where shipping Chrome does not look: `navigator.modelContext`, or the removed `provideContext()`. Chrome 157 and 158 read `document.modelContext.registerTool()` and declarative forms, and `navigator.modelContext` is undefined there (webmcp#415). In the 23 December crawl that was 34 of the 302 sites with tools (`sitesOnlyOnOldApis`).
 - The MCP Events census now asks each server for push on a type that does not offer it and records how it refuses (`pushRefusal`). SEP-3415 asks for `-32026` Unsupported. In a probe of the 46 servers that answered `events/list`, 24 of the 37 that answered returned `-32601` Method not found instead and 9 returned `-32026`. The scan also sends `Mcp-Name` on requests that name an event type. See [the census notes](docs/mcp-events-census.md#refusing-a-delivery-mode).

@@ -26,11 +26,13 @@
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"
   },
-  "allowed_peers": [],
+  "allowed_peers": [
+    "https://agenticsystemcore.com"
+  ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Contacts a site only when the visitor hands it a job or asks for a comparison, and only after they allow it. Its searches are shared with every site through the bridge."
+    "note": "Contacts a site only when the visitor hands it a job or asks for a comparison, and Brief Desk (agenticsystemcore.com) for checkable passages, each only after they allow it. Its searches are shared with every site through the bridge."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

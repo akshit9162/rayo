@@ -87,7 +87,7 @@ test("network is valid, has no demo mode and keeps its grounding rules", async (
     "Offer only what your tools can do.",
     "Never ask for passwords or payment card details.",
     "Then give what the page offers instead",
-    "It contacts a site only through chosen_agent or compare_desk.",
+    "It contacts a site only through chosen_agent, compare_desk or desk_brief_desk.",
     "Never call chosen_agent otherwise.",
     "If a result failed integrity, safety or original, say so first and do not recommend it.",
   ]) assert.ok(instructions.includes(line), `instructions lost: ${line}`);
