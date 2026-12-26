@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/outage-bench.pages.dev.xml</id>
+  <title>Rayo: changes for https://outage-bench.pages.dev</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/outage-bench.pages.dev.xml"/>
+  <link href="https://outage-bench.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/outage-bench.pages.dev.xml#2026-12-26-added-https://outage-bench.pages.dev/outage_bench</id>
+    <title>Added to Rayo: https://outage-bench.pages.dev</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://outage-bench.pages.dev/outage_bench"/>
+    <summary>outage_bench, ranked 417 of 668</summary>
+  </entry>
+</feed>

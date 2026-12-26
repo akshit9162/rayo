@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/thoth.elghaly.dev.xml</id>
+  <title>Rayo: changes for https://thoth.elghaly.dev</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/thoth.elghaly.dev.xml"/>
+  <link href="https://thoth.elghaly.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/thoth.elghaly.dev.xml#2026-12-26-check-fixed-https://thoth.elghaly.dev/agent/thoth_assistant</id>
+    <title>Check fixed: https://thoth.elghaly.dev</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://thoth.elghaly.dev/agent/thoth_assistant"/>
+    <summary>definition passes again</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/thoth.elghaly.dev.xml#2026-12-26-check-fixed-https://thoth.elghaly.dev/agent/thoth_assistant</id>
+    <title>Check fixed: https://thoth.elghaly.dev</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://thoth.elghaly.dev/agent/thoth_assistant"/>
+    <summary>cors passes again</summary>
+  </entry>
+</feed>

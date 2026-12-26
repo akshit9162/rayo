@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/modelspec-atlas.vercel.app.xml</id>
   <title>Rayo: changes for https://modelspec-atlas.vercel.app</title>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/modelspec-atlas.vercel.app.xml"/>
   <link href="https://modelspec-atlas.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/modelspec-atlas.vercel.app.xml#2026-12-26-permission-widened-https://modelspec-atlas.vercel.app/modelspec_atlas</id>
+    <title>Can do more: https://modelspec-atlas.vercel.app</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://modelspec-atlas.vercel.app/modelspec_atlas"/>
+    <summary>new cannot-undo action: seal_peer_spec_sheet</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/modelspec-atlas.vercel.app.xml#2026-12-20-added-https://modelspec-atlas.vercel.app/modelspec_atlas</id>
     <title>Added to Rayo: https://modelspec-atlas.vercel.app</title>

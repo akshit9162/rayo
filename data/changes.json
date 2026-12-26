@@ -1,6 +1,244 @@
 {
- "updated": "2026-12-25T10:41:46.469Z",
+ "updated": "2026-12-26T10:09:30.026Z",
  "events": [
+  {
+   "date": "2026-12-26",
+   "origin": "https://agentcosign-buyer.first-call.workers.dev",
+   "kind": "added",
+   "network": "https://agentcosign-buyer.first-call.workers.dev/buyer_desk",
+   "detail": "buyer_desk, ranked 524 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://agentcosign-store.first-call.workers.dev",
+   "kind": "added",
+   "network": "https://agentcosign-store.first-call.workers.dev/dock_store",
+   "detail": "dock_store, ranked 577 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://agentify.essm.cloud",
+   "kind": "added",
+   "network": "https://agentify.essm.cloud/agentify_studio",
+   "detail": "agentify_studio, ranked 525 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://akshit9162.github.io",
+   "kind": "permission-widened",
+   "network": "https://akshit9162.github.io/rayo/rayo",
+   "detail": "now contacts agenticsystemcore.com"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://biolab-12.ai.studio",
+   "kind": "added",
+   "network": "https://biolab-12.ai.studio/BioLab_12_Biology_Practical_Network",
+   "detail": "BioLab_12_Biology_Practical_Network, ranked 562 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://careroute-tau.vercel.app",
+   "kind": "added",
+   "network": "https://careroute-tau.vercel.app/careroute_coordinator",
+   "detail": "careroute_coordinator, ranked 514 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://careroute-tau.vercel.app",
+   "kind": "added",
+   "network": "https://careroute-tau.vercel.app/passport/careroute_passport",
+   "detail": "careroute_passport, ranked 515 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://chenzhiwei951.github.io",
+   "kind": "dropped",
+   "network": "https://chenzhiwei951.github.io/crossborder_trademesh",
+   "detail": "the crawl could not read https://chenzhiwei951.github.io/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://cherry7593.github.io",
+   "kind": "added",
+   "network": "https://cherry7593.github.io/YuiDeck/yui_deck",
+   "detail": "yui_deck, ranked 378 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://credence.davidpacheco.me",
+   "kind": "added",
+   "network": "https://credence.davidpacheco.me/credence",
+   "detail": "credence, ranked 224 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://itsolaph.github.io",
+   "kind": "added",
+   "network": "https://itsolaph.github.io/tape/trace_doctor",
+   "detail": "trace_doctor, ranked 555 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://jacksterling.go.altare.global",
+   "kind": "added",
+   "network": "https://jacksterling.go.altare.global/northgate-desk/northgate_desk",
+   "detail": "northgate_desk, ranked 490 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://jacksterling.go.altare.global",
+   "kind": "added",
+   "network": "https://jacksterling.go.altare.global/trial-site-desk/trial_site_desk",
+   "detail": "trial_site_desk, ranked 491 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://jacksterling22.github.io",
+   "kind": "added",
+   "network": "https://jacksterling22.github.io/trialbridge/trialbridge",
+   "detail": "trialbridge, ranked 379 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://lab.agentic.essm.cloud",
+   "kind": "added",
+   "network": "https://lab.agentic.essm.cloud/diagnostic_lab",
+   "detail": "diagnostic_lab, ranked 448 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://localrig-studio.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://localrig-studio.vercel.app/localrig_studio",
+   "detail": "now contacts carbonpulse-oracle-262249810904.us-central1.run.app, pricing-beacon-hub.github.io"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://mhc313.github.io",
+   "kind": "added",
+   "network": "https://mhc313.github.io/heliosite-desk/heliosite_desk",
+   "detail": "heliosite_desk, ranked 382 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://modelspec-atlas.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+   "detail": "new cannot-undo action: seal_peer_spec_sheet"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://nihadmemmedli.github.io",
+   "kind": "added",
+   "network": "https://nihadmemmedli.github.io/kestrel-test-desk/kestrel_test_desk",
+   "detail": "kestrel_test_desk, ranked 384 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://outage-bench.pages.dev",
+   "kind": "added",
+   "network": "https://outage-bench.pages.dev/outage_bench",
+   "detail": "outage_bench, ranked 417 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://patrickkellyyoung-ai.github.io",
+   "kind": "added",
+   "network": "https://patrickkellyyoung-ai.github.io/whisper-office-agentic/whisper_office",
+   "detail": "whisper_office, ranked 542 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://pharmacy.agentic.essm.cloud",
+   "kind": "added",
+   "network": "https://pharmacy.agentic.essm.cloud/pharmacy_store",
+   "detail": "pharmacy_store, ranked 450 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://porden-courier.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://porden-courier.vercel.app/courier",
+   "detail": "new action that changes things: create_damage_case"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://porden-merchant.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://porden-merchant.vercel.app/merchant",
+   "detail": "new action that changes things: create_damage_case"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://riverbend-clinic.vercel.app",
+   "kind": "added",
+   "network": "https://riverbend-clinic.vercel.app/riverbend_clinic",
+   "detail": "riverbend_clinic, ranked 225 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://riverbend-pharmacy.vercel.app",
+   "kind": "added",
+   "network": "https://riverbend-pharmacy.vercel.app/riverbend_pharmacy",
+   "detail": "riverbend_pharmacy, ranked 226 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://riverbend-rides.vercel.app",
+   "kind": "added",
+   "network": "https://riverbend-rides.vercel.app/riverbend_rides",
+   "detail": "riverbend_rides, ranked 227 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://romanfjose.github.io",
+   "kind": "added",
+   "network": "https://romanfjose.github.io/exitdoor/exitdoor_desk",
+   "detail": "exitdoor_desk, ranked 385 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://saafacac222-dotcom.github.io",
+   "kind": "added",
+   "network": "https://saafacac222-dotcom.github.io/bountymesh-agentic-web/bountymesh",
+   "detail": "bountymesh, ranked 386 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://tape-caller.onrender.com",
+   "kind": "added",
+   "network": "https://tape-caller.onrender.com/limit_probe_caller",
+   "detail": "limit_probe_caller, ranked 659 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://thoth.elghaly.dev",
+   "kind": "check-fixed",
+   "network": "https://thoth.elghaly.dev/agent/thoth_assistant",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://thoth.elghaly.dev",
+   "kind": "check-fixed",
+   "network": "https://thoth.elghaly.dev/agent/thoth_assistant",
+   "detail": "cors passes again"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://vaquewei.github.io",
+   "kind": "added",
+   "network": "https://vaquewei.github.io/ruleforge-web/ruleforge_studio",
+   "detail": "ruleforge_studio, ranked 388 of 668"
+  },
+  {
+   "date": "2026-12-26",
+   "origin": "https://wildanhabibie.github.io",
+   "kind": "added",
+   "network": "https://wildanhabibie.github.io/openlabel-desk/openlabel_desk",
+   "detail": "openlabel_desk, ranked 389 of 668"
+  },
   {
    "date": "2026-12-24",
    "origin": "https://agentcontract-orchid-79059d8.pages.dev",

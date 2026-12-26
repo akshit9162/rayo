@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/jacksterling.go.altare.global.xml</id>
+  <title>Rayo: changes for https://jacksterling.go.altare.global</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/jacksterling.go.altare.global.xml"/>
+  <link href="https://jacksterling.go.altare.global"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/jacksterling.go.altare.global.xml#2026-12-26-added-https://jacksterling.go.altare.global/northgate-desk/northgate_desk</id>
+    <title>Added to Rayo: https://jacksterling.go.altare.global</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://jacksterling.go.altare.global/northgate-desk/northgate_desk"/>
+    <summary>northgate_desk, ranked 490 of 668</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/jacksterling.go.altare.global.xml#2026-12-26-added-https://jacksterling.go.altare.global/trial-site-desk/trial_site_desk</id>
+    <title>Added to Rayo: https://jacksterling.go.altare.global</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://jacksterling.go.altare.global/trial-site-desk/trial_site_desk"/>
+    <summary>trial_site_desk, ranked 491 of 668</summary>
+  </entry>
+</feed>

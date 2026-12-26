@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/agentcosign-buyer.first-call.workers.dev.xml</id>
+  <title>Rayo: changes for https://agentcosign-buyer.first-call.workers.dev</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/agentcosign-buyer.first-call.workers.dev.xml"/>
+  <link href="https://agentcosign-buyer.first-call.workers.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/agentcosign-buyer.first-call.workers.dev.xml#2026-12-26-added-https://agentcosign-buyer.first-call.workers.dev/buyer_desk</id>
+    <title>Added to Rayo: https://agentcosign-buyer.first-call.workers.dev</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://agentcosign-buyer.first-call.workers.dev/buyer_desk"/>
+    <summary>buyer_desk, ranked 524 of 668</summary>
+  </entry>
+</feed>

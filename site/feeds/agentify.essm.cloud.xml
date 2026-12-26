@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/agentify.essm.cloud.xml</id>
+  <title>Rayo: changes for https://agentify.essm.cloud</title>
+  <updated>2026-12-26T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/agentify.essm.cloud.xml"/>
+  <link href="https://agentify.essm.cloud"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/agentify.essm.cloud.xml#2026-12-26-added-https://agentify.essm.cloud/agentify_studio</id>
+    <title>Added to Rayo: https://agentify.essm.cloud</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://agentify.essm.cloud/agentify_studio"/>
+    <summary>agentify_studio, ranked 525 of 668</summary>
+  </entry>
+</feed>

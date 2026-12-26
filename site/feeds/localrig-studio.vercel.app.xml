@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/localrig-studio.vercel.app.xml</id>
   <title>Rayo: changes for https://localrig-studio.vercel.app</title>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/localrig-studio.vercel.app.xml"/>
   <link href="https://localrig-studio.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/localrig-studio.vercel.app.xml#2026-12-26-permission-widened-https://localrig-studio.vercel.app/localrig_studio</id>
+    <title>Can do more: https://localrig-studio.vercel.app</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://localrig-studio.vercel.app/localrig_studio"/>
+    <summary>now contacts carbonpulse-oracle-262249810904.us-central1.run.app, pricing-beacon-hub.github.io</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/localrig-studio.vercel.app.xml#2026-12-20-added-https://localrig-studio.vercel.app/localrig_studio</id>
     <title>Added to Rayo: https://localrig-studio.vercel.app</title>
