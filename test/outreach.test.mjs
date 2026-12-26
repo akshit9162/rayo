@@ -170,3 +170,21 @@ test("a note stays under GitHub's body limit", () => {
   assert.equal(n.sites.length, 500);
   assert.match(n.body, /Close this issue/);
 });
+
+test("with data/outreach-paused present, --send writes to nobody and calls gh not at all", async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync, existsSync, chmodSync } = await import("node:fs");
+  const { execFileSync } = await import("node:child_process");
+  const { tmpdir } = await import("node:os");
+  const path = await import("node:path");
+  const dir = mkdtempSync(path.join(tmpdir(), "rayo-pause-"));
+  mkdirSync(path.join(dir, "data"));
+  writeFileSync(path.join(dir, "data", "outreach-paused"), "");
+  const bin = path.join(dir, "bin");
+  mkdirSync(bin);
+  writeFileSync(path.join(bin, "gh"), `#!/bin/sh\ntouch "${path.join(dir, "gh-called")}"\n`);
+  chmodSync(path.join(bin, "gh"), 0o755);
+  const script = new URL("../bin/outreach.mjs", import.meta.url).pathname;
+  const out = execFileSync(process.execPath, [script, "--send", "15"], { cwd: dir, encoding: "utf8", env: { ...process.env, PATH: `${bin}:${process.env.PATH}` } });
+  assert.match(out, /paused/);
+  assert.equal(existsSync(path.join(dir, "gh-called")), false);
+});

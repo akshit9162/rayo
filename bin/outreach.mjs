@@ -10,6 +10,12 @@ import { addedBy, findings, notes } from "../src/outreach.mjs";
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i < 0 ? d : process.argv[i + 1]; };
 const send = Number(arg("--send", 0));
+// While data/outreach-paused exists nothing is sent, so a person can stop the daily notes without
+// touching the workflow. Previews (no --send) still work. Delete the file to send again.
+if (send && existsSync("data/outreach-paused")) {
+  console.log("::notice::Outreach is paused (data/outreach-paused); no notes sent.");
+  process.exit(0);
+}
 const out = arg("--out", "outreach-preview");
 const LEDGER = "data/outreach.json";
 const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, "utf8")) : { about: "Repos Rayo has written to, once each. Never written to again.", contacted: [] };
