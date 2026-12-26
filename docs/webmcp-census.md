@@ -45,6 +45,8 @@ More than 1,100 repos matched; with the awesome-webmcp sites, 728 URLs were live
 | Have a tool named like an action with no `consequentialHint: true` | 93 | #53 |
 | Declare an `outputSchema` on any tool | 17 | |
 
+Shipping Chrome (157 and 158) reads `document.modelContext.registerTool()` and `toolname` forms, and `navigator.modelContext` is undefined there (webmcp#415). In the 23 December crawl, 34 of the 302 sites with tools registered every tool through `navigator.modelContext` or the removed `provideContext()`, so Chrome's own agent sees none of them. The summary reports this as `sitesOnlyOnOldApis`.
+
 Tool by tool: 2,747 of 2,892 tools use the flat shape rather than `naturalLanguageProperties`; 21 of the 114 that use it have no `outputSchema`, which the IDL marks required. 0 invalid names, 0 empty or whitespace-only descriptions (#372), 0 tools with invisible characters (#360). 680 of 4,279 string parameters set `maxLength` (#359). 17 tools set `destructiveHint: true` without `consequentialHint`.
 
 ## Tools inside frames, 2026-12-23
