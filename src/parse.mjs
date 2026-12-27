@@ -205,6 +205,10 @@ export function parseBridgeActions(sources) {
     if (!actions.has(name)) actions.set(name, { name, effect: m[2] });
     if (actions.get(name).effect === m[2]) credited.add(end);
   }
+  for (const { name, effect, end } of helperActions(text)) {
+    if (!actions.has(name)) actions.set(name, { name, effect });
+    if (actions.get(name).effect === effect) credited.add(end);
+  }
   // A changing effect written in a way the pattern above does not credit: what the site shares is unknown.
   const unread = [...text.matchAll(/(?<![\w$])effect["'`]?\s{0,300}:\s{0,300}["'`](?:write|irreversible)["'`]/g)]
     .some((m) => !credited.has(m.index + m[0].length)) || hasOddEffect(maskSource(text), credited);
@@ -215,6 +219,29 @@ export function parseBridgeActions(sources) {
   const opensAll = (v) => /^\[\s{0,300}["']\*["']\s{0,300}\]/.test(v) || everySite.has(v.split(".").pop());
   const publicCallers = callers.some((c) => c.startsWith("[") || everySite.has(c)) || callerChoices(text).some(opensAll);
   return { actions: [...actions.values()], publicCallers, ...(unread && { unread }) };
+}
+
+/**
+ * Actions made by a helper whose first parameter is the name and whose effect is written in it, such as
+ * const shared = (name, run) => ({ name, effect: "read", execute: run }), then register(shared("list_menu", menu)).
+ * Bundlers write the same thing as z=(r,e)=>({name:r,effect:"read",...}). Each call's first argument names one action.
+ */
+function helperActions(text) {
+  const found = [];
+  const heads = /(?<![\w$.])(?:function\s{1,300}([A-Za-z_$][\w$]{0,300})\s{0,300}|([A-Za-z_$][\w$]{0,300})\s{0,300}=\s{0,300}(?:function\s{0,300})?)\(\s{0,300}([A-Za-z_$][\w$]{0,300})\s{0,300}[,)]/g;
+  for (const h of text.matchAll(heads)) {
+    const helper = h[1] ?? h[2];
+    const param = h[3];
+    const body = text.slice(h.index + h[0].length, h.index + h[0].length + 600);
+    const named = new RegExp(`name:\\s{0,300}${param.replace(/\$/g, "\\$")}(?![\\w$])`).test(body)
+      || (param === "name" && /[{,]\s{0,300}name\s{0,300}[,}]/.test(body));
+    const effect = /(?<![\w$])effect:\s{0,300}["'`]([a-z]{1,300})["'`]/.exec(body);
+    if (!named || !effect || !EFFECTS.has(effect[1])) continue;
+    const end = h.index + h[0].length + effect.index + effect[0].length;
+    const calls = new RegExp(`(?<![\\w$.])${helper.replace(/\$/g, "\\$")}\\(\\s{0,300}["'\`]([A-Za-z0-9_]{1,300})["'\`]`, "g");
+    for (const c of text.matchAll(calls)) found.push({ name: c[1], effect: effect[1], end });
+  }
+  return found;
 }
 
 /** Both sides of each choice such as callerOrigins: isPublicRead ? ["*"] : [ownOrigin], which opens the actions it picks. */

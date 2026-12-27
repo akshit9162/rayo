@@ -89,6 +89,26 @@ test("bridge actions are read from source text, including imported modules", () 
   assert.deepEqual(parseBridgeActions(['const rule = { name: "FIFO" };\n{ name: "get_graph", effect: "read" }']).actions, [{ name: "get_graph", effect: "read" }]);
 });
 
+test("bridge actions built by a helper are read from the helper's calls", () => {
+  const names = (b) => b.actions.map((a) => [a.name, a.effect]).sort();
+  // Minified, as a bundler serves it: the name is the helper's first parameter.
+  const minified = 'var V=["*"],z=(r,e,n,t)=>({name:r,description:e,effect:"read",availability:"bridge",callerOrigins:V,inputSchema:n,execute:t}),'
+    + 'G=r=>{r.register(z("list_questions","List.",{},Z)),r.register(z("weigh_levels","Weigh.",{},t0))};';
+  const b = parseBridgeActions([minified]);
+  assert.deepEqual(names(b), [["list_questions", "read"], ["weigh_levels", "read"]]);
+  assert.equal(b.publicCallers, true);
+  // Unminified, with the name passed through shorthand.
+  const source = 'const EVERY_SITE = ["*"];\nconst shared = (name, description, execute) => ({ name, description, effect: "read", callerOrigins: EVERY_SITE, execute });\n'
+    + 'actions.register(shared("list_questions", "List.", list));';
+  assert.deepEqual(names(parseBridgeActions([source])), [["list_questions", "read"]]);
+  // A helper that changes things is credited as such, so its actions never pass as reads.
+  const writes = parseBridgeActions(['function act(name, run) { return { name, effect: "write", execute: run }; }\nregister(act("send_order", go));']);
+  assert.deepEqual(names(writes), [["send_order", "write"]]);
+  assert.equal(writes.unread, undefined);
+  // A helper whose effect comes from the caller is not guessed.
+  assert.deepEqual(parseBridgeActions(['const a = (name, effect) => ({ name, effect });\nregister(a("x", "read"));']).actions, []);
+});
+
 test("submitted seeds: one https URL per line, comments and other schemes skipped", async () => {
   const { writeFileSync, mkdtempSync } = await import("node:fs");
   const { tmpdir } = await import("node:os");
