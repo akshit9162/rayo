@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/faint-signal.vercel.app.xml</id>
+  <title>Rayo: changes for https://faint-signal.vercel.app</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/faint-signal.vercel.app.xml"/>
+  <link href="https://faint-signal.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/faint-signal.vercel.app.xml#2026-12-27-added-https://faint-signal.vercel.app/faint_signal</id>
+    <title>Added to Rayo: https://faint-signal.vercel.app</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://faint-signal.vercel.app/faint_signal"/>
+    <summary>faint_signal, ranked 545 of 699</summary>
+  </entry>
+</feed>

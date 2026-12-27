@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/biolab-12.ai.studio.xml</id>
   <title>Rayo: changes for https://biolab-12.ai.studio</title>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/biolab-12.ai.studio.xml"/>
   <link href="https://biolab-12.ai.studio"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/biolab-12.ai.studio.xml#2026-12-27-permission-widened-https://biolab-12.ai.studio/BioLab_12_Biology_Practical_Network</id>
+    <title>Can do more: https://biolab-12.ai.studio</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://biolab-12.ai.studio/BioLab_12_Biology_Practical_Network"/>
+    <summary>new cannot-undo action: issue_biology_practice_cert; new action that changes things: log_biology_observation; its changing actions are now open to any site</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/biolab-12.ai.studio.xml#2026-12-26-added-https://biolab-12.ai.studio/BioLab_12_Biology_Practical_Network</id>
     <title>Added to Rayo: https://biolab-12.ai.studio</title>

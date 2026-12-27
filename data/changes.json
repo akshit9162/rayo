@@ -1,6 +1,244 @@
 {
- "updated": "2026-12-26T10:09:30.026Z",
+ "updated": "2026-12-27T10:24:35.696Z",
  "events": [
+  {
+   "date": "2026-12-27",
+   "origin": "https://benchmark-lens-app.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://benchmark-lens-app.vercel.app/agents/benchmark_lens",
+   "detail": "new action that changes things: pin_audit; its changing actions are now open to any site"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://benchmark-lens-app.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://benchmark-lens-app.vercel.app/agents/metric_lookup",
+   "detail": "new action that changes things: pin_audit; its changing actions are now open to any site"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://biolab-12.ai.studio",
+   "kind": "permission-widened",
+   "network": "https://biolab-12.ai.studio/BioLab_12_Biology_Practical_Network",
+   "detail": "new cannot-undo action: issue_biology_practice_cert; new action that changes things: log_biology_observation; its changing actions are now open to any site"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://clearrent-hazards-oaw.satinfable128.chatgpt.site",
+   "kind": "added",
+   "network": "https://clearrent-hazards-oaw.satinfable128.chatgpt.site/geoguard_hazards",
+   "detail": "geoguard_hazards, ranked 435 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://clearrent-hub-oaw.satinfable128.chatgpt.site",
+   "kind": "added",
+   "network": "https://clearrent-hub-oaw.satinfable128.chatgpt.site/clearrent_hub",
+   "detail": "clearrent_hub, ranked 559 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://clearrent-livability-oaw.satinfable128.chatgpt.site",
+   "kind": "added",
+   "network": "https://clearrent-livability-oaw.satinfable128.chatgpt.site/walkscope_livability",
+   "detail": "walkscope_livability, ranked 436 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://clearrent-tenantlaw-oaw.satinfable128.chatgpt.site",
+   "kind": "added",
+   "network": "https://clearrent-tenantlaw-oaw.satinfable128.chatgpt.site/statutebook_tenantlaw",
+   "detail": "statutebook_tenantlaw, ranked 437 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://emart29.github.io",
+   "kind": "added",
+   "network": "https://emart29.github.io/rights-desk/rights_desk",
+   "detail": "rights_desk, ranked 577 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://faint-signal.vercel.app",
+   "kind": "added",
+   "network": "https://faint-signal.vercel.app/faint_signal",
+   "detail": "faint_signal, ranked 545 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://fintruth-peer.vercel.app",
+   "kind": "added",
+   "network": "https://fintruth-peer.vercel.app/fintruth_peer",
+   "detail": "fintruth_peer, ranked 340 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://ledgerpeer-desk.vercel.app",
+   "kind": "added",
+   "network": "https://ledgerpeer-desk.vercel.app/ledgerpeer_desk",
+   "detail": "ledgerpeer_desk, ranked 546 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://mrityunjay1199.github.io",
+   "kind": "added",
+   "network": "https://mrityunjay1199.github.io/asli-ya-nakli-web/asli_ya_nakli",
+   "detail": "asli_ya_nakli, ranked 547 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://ngrey9.github.io",
+   "kind": "added",
+   "network": "https://ngrey9.github.io/eu-compliance-agentic-web/cra-peer/cra_triage",
+   "detail": "cra_triage, ranked 543 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://ngrey9.github.io",
+   "kind": "added",
+   "network": "https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/invoice_compliance",
+   "detail": "invoice_compliance, ranked 544 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://pranayoga-specialist.ai.studio",
+   "kind": "added",
+   "network": "https://pranayoga-specialist.ai.studio/PranaYoga_Specialist_Network",
+   "detail": "PranaYoga_Specialist_Network, ranked 171 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://riskrca-open.vercel.app",
+   "kind": "added",
+   "network": "https://riskrca-open.vercel.app/riskrca",
+   "detail": "riskrca, ranked 548 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://shopatlas.usesitemirror.com",
+   "kind": "added",
+   "network": "https://shopatlas.usesitemirror.com/shopatlas_advisor",
+   "detail": "shopatlas_advisor, ranked 266 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://shopfront-caterer.netlify.app",
+   "kind": "added",
+   "network": "https://shopfront-caterer.netlify.app/mama_tola_kitchen",
+   "detail": "mama_tola_kitchen, ranked 267 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://shopfront-salon.netlify.app",
+   "kind": "added",
+   "network": "https://shopfront-salon.netlify.app/adaeze_beauty_studio",
+   "detail": "adaeze_beauty_studio, ranked 624 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://shopfront-tailor.netlify.app",
+   "kind": "added",
+   "network": "https://shopfront-tailor.netlify.app/sew_fine_tailoring",
+   "detail": "sew_fine_tailoring, ranked 625 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://sillage-fragrance-finder.netlify.app",
+   "kind": "added",
+   "network": "https://sillage-fragrance-finder.netlify.app/sillage_advisor",
+   "detail": "sillage_advisor, ranked 280 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://stackguard.usesitemirror.com",
+   "kind": "added",
+   "network": "https://stackguard.usesitemirror.com/stackguard_auditor",
+   "detail": "stackguard_auditor, ranked 268 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://still-open-als.pages.dev",
+   "kind": "added",
+   "network": "https://still-open-als.pages.dev/still_open",
+   "detail": "still_open, ranked 693 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://still-open-larkfield.pages.dev",
+   "kind": "added",
+   "network": "https://still-open-larkfield.pages.dev/larkfield_desk",
+   "detail": "larkfield_desk, ranked 438 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://still-open-oldharbor.pages.dev",
+   "kind": "added",
+   "network": "https://still-open-oldharbor.pages.dev/oldharbor_desk",
+   "detail": "oldharbor_desk, ranked 644 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://still-open-tidewater.pages.dev",
+   "kind": "added",
+   "network": "https://still-open-tidewater.pages.dev/tidewater_desk",
+   "detail": "tidewater_desk, ranked 645 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://su1less.github.io",
+   "kind": "added",
+   "network": "https://su1less.github.io/localrig-agentic-web/localrig",
+   "detail": "localrig, ranked 408 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://tarrow-clinic-desk.vercel.app",
+   "kind": "added",
+   "network": "https://tarrow-clinic-desk.vercel.app/riverside_clinic_desk",
+   "detail": "riverside_clinic_desk, ranked 572 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://tarrow-pharmacy-desk.vercel.app",
+   "kind": "added",
+   "network": "https://tarrow-pharmacy-desk.vercel.app/quay_street_pharmacy_desk",
+   "detail": "quay_street_pharmacy_desk, ranked 573 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://tarrow-schools-desk.vercel.app",
+   "kind": "added",
+   "network": "https://tarrow-schools-desk.vercel.app/tarrow_schools_desk",
+   "detail": "tarrow_schools_desk, ranked 574 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://tarrow-water-desk.vercel.app",
+   "kind": "added",
+   "network": "https://tarrow-water-desk.vercel.app/tarrow_water_desk",
+   "detail": "tarrow_water_desk, ranked 575 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://ttth001.github.io",
+   "kind": "added",
+   "network": "https://ttth001.github.io/stacktrim/stacktrim_desk",
+   "detail": "stacktrim_desk, ranked 409 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://viveking21.github.io",
+   "kind": "added",
+   "network": "https://viveking21.github.io/tableproof/tableproof",
+   "detail": "tableproof, ranked 474 of 699"
+  },
+  {
+   "date": "2026-12-27",
+   "origin": "https://zuhalsicimkaradavut.com",
+   "kind": "added",
+   "network": "https://zuhalsicimkaradavut.com/rigforge-open/rigforge_architect",
+   "detail": "rigforge_architect, ranked 475 of 699"
+  },
   {
    "date": "2026-12-26",
    "origin": "https://agentcosign-buyer.first-call.workers.dev",

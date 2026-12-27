@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/benchmark-lens-app.vercel.app.xml</id>
+  <title>Rayo: changes for https://benchmark-lens-app.vercel.app</title>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/benchmark-lens-app.vercel.app.xml"/>
+  <link href="https://benchmark-lens-app.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/benchmark-lens-app.vercel.app.xml#2026-12-27-permission-widened-https://benchmark-lens-app.vercel.app/agents/benchmark_lens</id>
+    <title>Can do more: https://benchmark-lens-app.vercel.app</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://benchmark-lens-app.vercel.app/agents/benchmark_lens"/>
+    <summary>new action that changes things: pin_audit; its changing actions are now open to any site</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/benchmark-lens-app.vercel.app.xml#2026-12-27-permission-widened-https://benchmark-lens-app.vercel.app/agents/metric_lookup</id>
+    <title>Can do more: https://benchmark-lens-app.vercel.app</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://benchmark-lens-app.vercel.app/agents/metric_lookup"/>
+    <summary>new action that changes things: pin_audit; its changing actions are now open to any site</summary>
+  </entry>
+</feed>
