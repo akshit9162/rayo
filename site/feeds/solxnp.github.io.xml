@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/solxnp.github.io.xml</id>
+  <title>Rayo: changes for https://solxnp.github.io</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/solxnp.github.io.xml"/>
+  <link href="https://solxnp.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/solxnp.github.io.xml#2026-12-28-added-https://solxnp.github.io/localsupply-mesh/localsupply_buyer_hub</id>
+    <title>Added to Rayo: https://solxnp.github.io</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://solxnp.github.io/localsupply-mesh/localsupply_buyer_hub"/>
+    <summary>localsupply_buyer_hub, ranked 427 of 744</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/solxnp.github.io.xml#2026-12-28-added-https://solxnp.github.io/localsupply-mesh/peers/greenbox/greenbox_works</id>
+    <title>Added to Rayo: https://solxnp.github.io</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://solxnp.github.io/localsupply-mesh/peers/greenbox/greenbox_works"/>
+    <summary>greenbox_works, ranked 500 of 744</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/solxnp.github.io.xml#2026-12-28-added-https://solxnp.github.io/localsupply-mesh/peers/roastcraft/roastcraft_studio</id>
+    <title>Added to Rayo: https://solxnp.github.io</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://solxnp.github.io/localsupply-mesh/peers/roastcraft/roastcraft_studio"/>
+    <summary>roastcraft_studio, ranked 501 of 744</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/solxnp.github.io.xml#2026-12-28-added-https://solxnp.github.io/localsupply-mesh/peers/swiftbike/swiftbike_local</id>
+    <title>Added to Rayo: https://solxnp.github.io</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://solxnp.github.io/localsupply-mesh/peers/swiftbike/swiftbike_local"/>
+    <summary>swiftbike_local, ranked 413 of 744</summary>
+  </entry>
+</feed>

@@ -1,6 +1,349 @@
 {
- "updated": "2026-12-27T10:24:35.696Z",
+ "updated": "2026-12-28T11:40:19.347Z",
  "events": [
+  {
+   "date": "2026-12-28",
+   "origin": "https://alder-pine-returns.a-ryan-1.workers.dev",
+   "kind": "added",
+   "network": "https://alder-pine-returns.a-ryan-1.workers.dev/alder_pine_returns",
+   "detail": "alder_pine_returns, ranked 449 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://ask-the-house.vercel.app",
+   "kind": "added",
+   "network": "https://ask-the-house.vercel.app/confessing_house",
+   "detail": "confessing_house, ranked 570 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://blueconduit-water.pages.dev",
+   "kind": "added",
+   "network": "https://blueconduit-water.pages.dev/blueconduit_water",
+   "detail": "blueconduit_water, ranked 17 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://brseeni.github.io",
+   "kind": "added",
+   "network": "https://brseeni.github.io/madurai-agentic/guides/meenakshi_heritage_guides",
+   "detail": "meenakshi_heritage_guides, ranked 497 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://brseeni.github.io",
+   "kind": "added",
+   "network": "https://brseeni.github.io/madurai-agentic/residency/meenakshi_residency",
+   "detail": "meenakshi_residency, ranked 498 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://brseeni.github.io",
+   "kind": "added",
+   "network": "https://brseeni.github.io/madurai-agentic/temple/meenakshi_temple",
+   "detail": "meenakshi_temple, ranked 502 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://brseeni.github.io",
+   "kind": "added",
+   "network": "https://brseeni.github.io/madurai-agentic/transport/meenakshi_transport",
+   "detail": "meenakshi_transport, ranked 499 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://chinkara-claim-desk.netlify.app",
+   "kind": "added",
+   "network": "https://chinkara-claim-desk.netlify.app/chinkara_claim_desk",
+   "detail": "chinkara_claim_desk, ranked 276 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://cuacadesk.pages.dev",
+   "kind": "added",
+   "network": "https://cuacadesk.pages.dev/cuaca_desk",
+   "detail": "cuaca_desk, ranked 617 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://d16m9p98cgbxru.cloudfront.net",
+   "kind": "added",
+   "network": "https://d16m9p98cgbxru.cloudfront.net/sponsor_desk",
+   "detail": "sponsor_desk, ranked 547 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://d1bza2f3po9ywo.cloudfront.net",
+   "kind": "added",
+   "network": "https://d1bza2f3po9ywo.cloudfront.net/tally_plate",
+   "detail": "tally_plate, ranked 589 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://d1gj9po1mr91do.cloudfront.net",
+   "kind": "added",
+   "network": "https://d1gj9po1mr91do.cloudfront.net/meal_pattern_desk",
+   "detail": "meal_pattern_desk, ranked 616 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://daylight-811.pages.dev",
+   "kind": "added",
+   "network": "https://daylight-811.pages.dev/daylight_clearance",
+   "detail": "daylight_clearance, ranked 459 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://ethansawyerpgh-collab.github.io",
+   "kind": "added",
+   "network": "https://ethansawyerpgh-collab.github.io/missionbench/missionbench_desk",
+   "detail": "missionbench_desk, ranked 425 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://fernhill-bank.pages.dev",
+   "kind": "added",
+   "network": "https://fernhill-bank.pages.dev/fernhill_bank",
+   "detail": "fernhill_bank, ranked 587 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://harbor-status.sayfcloud.com",
+   "kind": "added",
+   "network": "https://harbor-status.sayfcloud.com/harbor",
+   "detail": "harbor, ranked 620 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://hearthkey-rentals.vercel.app",
+   "kind": "added",
+   "network": "https://hearthkey-rentals.vercel.app/hearthkey_rentals",
+   "detail": "hearthkey_rentals, ranked 573 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://hornbill-claim-desk.netlify.app",
+   "kind": "added",
+   "network": "https://hornbill-claim-desk.netlify.app/hornbill_claim_desk",
+   "detail": "hornbill_claim_desk, ranked 667 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://kubatbekovuson57-cmd.github.io",
+   "kind": "added",
+   "network": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/sql_guard_network",
+   "detail": "sql_guard_network, ranked 663 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://leaveword.pages.dev",
+   "kind": "added",
+   "network": "https://leaveword.pages.dev/leave_word",
+   "detail": "leave_word, ranked 590 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://loving-transformation-production-b939f100.up.railway.app",
+   "kind": "added",
+   "network": "https://loving-transformation-production-b939f100.up.railway.app/seller_b_supply",
+   "detail": "seller_b_supply, ranked 452 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://lumen-photos.pages.dev",
+   "kind": "added",
+   "network": "https://lumen-photos.pages.dev/lumen_photos",
+   "detail": "lumen_photos, ranked 730 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://material-rescue-production.up.railway.app",
+   "kind": "added",
+   "network": "https://material-rescue-production.up.railway.app/buyer_rescue",
+   "detail": "buyer_rescue, ranked 629 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://next-of-kin-india.netlify.app",
+   "kind": "added",
+   "network": "https://next-of-kin-india.netlify.app/next_of_kin",
+   "detail": "next_of_kin, ranked 460 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://nilgai-claim-desk.netlify.app",
+   "kind": "added",
+   "network": "https://nilgai-claim-desk.netlify.app/nilgai_claim_desk",
+   "detail": "nilgai_claim_desk, ranked 668 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://northgate-returns.a-ryan-1.workers.dev",
+   "kind": "added",
+   "network": "https://northgate-returns.a-ryan-1.workers.dev/northgate_returns",
+   "detail": "northgate_returns, ranked 687 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://northline-status.sayfcloud.com",
+   "kind": "added",
+   "network": "https://northline-status.sayfcloud.com/northline",
+   "detail": "northline, ranked 621 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://palash-claim-desk.netlify.app",
+   "kind": "added",
+   "network": "https://palash-claim-desk.netlify.app/palash_claim_desk",
+   "detail": "palash_claim_desk, ranked 669 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://pawpass-clinic-wlcs.pages.dev",
+   "kind": "added",
+   "network": "https://pawpass-clinic-wlcs.pages.dev/riverside_clinic",
+   "detail": "riverside_clinic, ranked 272 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://pawpass-groomer-fxgt.pages.dev",
+   "kind": "added",
+   "network": "https://pawpass-groomer-fxgt.pages.dev/suds_and_snips",
+   "detail": "suds_and_snips, ranked 273 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://pawpass-lodge-clns.pages.dev",
+   "kind": "added",
+   "network": "https://pawpass-lodge-clns.pages.dev/hudson_paws_lodge",
+   "detail": "hudson_paws_lodge, ranked 461 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://postwell-mail.pages.dev",
+   "kind": "added",
+   "network": "https://postwell-mail.pages.dev/postwell_mail",
+   "detail": "postwell_mail, ranked 731 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://pretty-embrace-production-73b66dba.up.railway.app",
+   "kind": "added",
+   "network": "https://pretty-embrace-production-73b66dba.up.railway.app/seller_c_supply",
+   "detail": "seller_c_supply, ranked 453 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://proactive-grace-production-c43ce65e.up.railway.app",
+   "kind": "added",
+   "network": "https://proactive-grace-production-c43ce65e.up.railway.app/seller_a_supply",
+   "detail": "seller_a_supply, ranked 454 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://redline-grid.pages.dev",
+   "kind": "added",
+   "network": "https://redline-grid.pages.dev/redline_grid",
+   "detail": "redline_grid, ranked 18 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://refund-desk.a-ryan-1.workers.dev",
+   "kind": "added",
+   "network": "https://refund-desk.a-ryan-1.workers.dev/refund_desk",
+   "detail": "refund_desk, ranked 591 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://relay-desk.sayfcloud.com",
+   "kind": "added",
+   "network": "https://relay-desk.sayfcloud.com/handoff",
+   "detail": "handoff, ranked 592 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://riskrca-open.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://riskrca-open.vercel.app/riskrca",
+   "detail": "new cannot-undo action: investigate_shift"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://shopfront-kit.netlify.app",
+   "kind": "added",
+   "network": "https://shopfront-kit.netlify.app/shopfront_kit",
+   "detail": "shopfront_kit, ranked 630 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://solxnp.github.io",
+   "kind": "added",
+   "network": "https://solxnp.github.io/localsupply-mesh/localsupply_buyer_hub",
+   "detail": "localsupply_buyer_hub, ranked 427 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://solxnp.github.io",
+   "kind": "added",
+   "network": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/greenbox_works",
+   "detail": "greenbox_works, ranked 500 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://solxnp.github.io",
+   "kind": "added",
+   "network": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/roastcraft_studio",
+   "detail": "roastcraft_studio, ranked 501 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://solxnp.github.io",
+   "kind": "added",
+   "network": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/swiftbike_local",
+   "detail": "swiftbike_local, ranked 413 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://taniplan.loc.cc",
+   "kind": "added",
+   "network": "https://taniplan.loc.cc/taniplan",
+   "detail": "taniplan, ranked 639 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://tape-caller.onrender.com",
+   "kind": "check-fixed",
+   "network": "https://tape-caller.onrender.com/limit_probe_caller",
+   "detail": "definition passes again"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://tape-caller.onrender.com",
+   "kind": "check-fixed",
+   "network": "https://tape-caller.onrender.com/limit_probe_caller",
+   "detail": "cors passes again"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://tape-caller.onrender.com",
+   "kind": "permission-widened",
+   "network": "https://tape-caller.onrender.com/limit_probe_caller",
+   "detail": "now contacts itsolaph.github.io"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://verify.neuramance.com",
+   "kind": "added",
+   "network": "https://verify.neuramance.com/neuramance_verify",
+   "detail": "neuramance_verify, ranked 655 of 744"
+  },
+  {
+   "date": "2026-12-28",
+   "origin": "https://zuhalsicimkaradavut.com",
+   "kind": "added",
+   "network": "https://zuhalsicimkaradavut.com/proofgate-desk/proofgate_desk",
+   "detail": "proofgate_desk, ranked 430 of 744"
+  },
   {
    "date": "2026-12-27",
    "origin": "https://benchmark-lens-app.vercel.app",

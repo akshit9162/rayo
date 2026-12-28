@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/refund-desk.a-ryan-1.workers.dev.xml</id>
+  <title>Rayo: changes for https://refund-desk.a-ryan-1.workers.dev</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/refund-desk.a-ryan-1.workers.dev.xml"/>
+  <link href="https://refund-desk.a-ryan-1.workers.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/refund-desk.a-ryan-1.workers.dev.xml#2026-12-28-added-https://refund-desk.a-ryan-1.workers.dev/refund_desk</id>
+    <title>Added to Rayo: https://refund-desk.a-ryan-1.workers.dev</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://refund-desk.a-ryan-1.workers.dev/refund_desk"/>
+    <summary>refund_desk, ranked 591 of 744</summary>
+  </entry>
+</feed>

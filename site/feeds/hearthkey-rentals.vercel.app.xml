@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/hearthkey-rentals.vercel.app.xml</id>
+  <title>Rayo: changes for https://hearthkey-rentals.vercel.app</title>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/hearthkey-rentals.vercel.app.xml"/>
+  <link href="https://hearthkey-rentals.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/hearthkey-rentals.vercel.app.xml#2026-12-28-added-https://hearthkey-rentals.vercel.app/hearthkey_rentals</id>
+    <title>Added to Rayo: https://hearthkey-rentals.vercel.app</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://hearthkey-rentals.vercel.app/hearthkey_rentals"/>
+    <summary>hearthkey_rentals, ranked 573 of 744</summary>
+  </entry>
+</feed>
