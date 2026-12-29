@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-28T11:40:19.347Z",
+ "updated": "2026-12-29T11:09:31.097Z",
  "events": [
+  {
+   "date": "2026-12-29",
+   "origin": "https://a-hundred.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://a-hundred.like-you.workers.dev/hundred",
+   "detail": "hundred, ranked 469 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://a-hundred.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://a-hundred.like-you.workers.dev/people_like",
+   "detail": "people_like, ranked 470 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://blindmesh-aurora.kaosbey21.workers.dev",
+   "kind": "dropped",
+   "network": "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers",
+   "detail": "the crawl could not read https://blindmesh-aurora.kaosbey21.workers.dev/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://blindmesh-helio.kaosbey21.workers.dev",
+   "kind": "dropped",
+   "network": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
+   "detail": "the crawl could not read https://blindmesh-helio.kaosbey21.workers.dev/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://blindmesh-hub.kaosbey21.workers.dev",
+   "kind": "dropped",
+   "network": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub",
+   "detail": "the crawl could not read https://blindmesh-hub.kaosbey21.workers.dev/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://blindmesh-mirage.kaosbey21.workers.dev",
+   "kind": "dropped",
+   "network": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
+   "detail": "the crawl could not read https://blindmesh-mirage.kaosbey21.workers.dev/agent-manifest.json: HTTP 404"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://competemesh.pages.dev",
+   "kind": "added",
+   "network": "https://competemesh.pages.dev/competemesh",
+   "detail": "competemesh, ranked 471 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://dvqn-neyugn.github.io",
+   "kind": "added",
+   "network": "https://dvqn-neyugn.github.io/vibepreflight-agentic/vibepreflight_auditor",
+   "detail": "vibepreflight_auditor, ranked 432 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://evidence.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://evidence.like-you.workers.dev/evidence",
+   "detail": "evidence, ranked 467 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://hxhfuudd-ship-it.github.io",
+   "kind": "added",
+   "network": "https://hxhfuudd-ship-it.github.io/clauseshield/clauseshield",
+   "detail": "clauseshield, ranked 434 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://landedgate-corridor.pages.dev",
+   "kind": "added",
+   "network": "https://landedgate-corridor.pages.dev/corridor_rules",
+   "detail": "corridor_rules, ranked 463 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://landedgate-freight.pages.dev",
+   "kind": "added",
+   "network": "https://landedgate-freight.pages.dev/freight_peer",
+   "detail": "freight_peer, ranked 272 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://landedgate.pages.dev",
+   "kind": "added",
+   "network": "https://landedgate.pages.dev/landedgate_desk",
+   "detail": "landedgate_desk, ranked 475 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://lucassesd.github.io",
+   "kind": "added",
+   "network": "https://lucassesd.github.io/clearmark-desk/clearmark_desk",
+   "detail": "clearmark_desk, ranked 435 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://my-way-in.onrender.com",
+   "kind": "added",
+   "network": "https://my-way-in.onrender.com/my_way_in",
+   "detail": "my_way_in, ranked 577 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://patok-coop.faizzz.web.id",
+   "kind": "added",
+   "network": "https://patok-coop.faizzz.web.id/patok_coop",
+   "detail": "patok_coop, ranked 462 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://patok-forest.faizzz.web.id",
+   "kind": "added",
+   "network": "https://patok-forest.faizzz.web.id/patok_forest",
+   "detail": "patok_forest, ranked 452 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://patok.faizzz.web.id",
+   "kind": "added",
+   "network": "https://patok.faizzz.web.id/patok_importer",
+   "detail": "patok_importer, ranked 610 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://qinshihuangtheconqueror.github.io",
+   "kind": "added",
+   "network": "https://qinshihuangtheconqueror.github.io/guardrail-agentic-web/guardrail_ci",
+   "detail": "guardrail_ci, ranked 436 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://rawcdn.githack.com",
+   "kind": "added",
+   "network": "https://rawcdn.githack.com/seed949/character-sheet-desk/main/character_sheet_desk",
+   "detail": "character_sheet_desk, ranked 677 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://recovery.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://recovery.like-you.workers.dev/recovery",
+   "detail": "recovery, ranked 468 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://riskrca-open.vercel.app",
+   "kind": "dropped",
+   "network": "https://riskrca-open.vercel.app/riskrca",
+   "detail": "the crawl could not read https://riskrca-open.vercel.app/agent-manifest.json: HTTP 402"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://routeweave-zac.pages.dev",
+   "kind": "added",
+   "network": "https://routeweave-zac.pages.dev/routeweave",
+   "detail": "routeweave, ranked 454 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://runweave-zac.pages.dev",
+   "kind": "added",
+   "network": "https://runweave-zac.pages.dev/runweave",
+   "detail": "runweave, ranked 478 of 759"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://seed949.github.io",
+   "kind": "permission-widened",
+   "network": "https://seed949.github.io/dramadesk/dramadesk",
+   "detail": "now contacts rawcdn.githack.com"
+  },
+  {
+   "date": "2026-12-29",
+   "origin": "https://wayfareroasis.org",
+   "kind": "added",
+   "network": "https://wayfareroasis.org/wayfarer_oasis",
+   "detail": "wayfarer_oasis, ranked 578 of 759"
+  },
   {
    "date": "2026-12-28",
    "origin": "https://alder-pine-returns.a-ryan-1.workers.dev",

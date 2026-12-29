@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/riskrca-open.vercel.app.xml</id>
   <title>Rayo: changes for https://riskrca-open.vercel.app</title>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/riskrca-open.vercel.app.xml"/>
   <link href="https://riskrca-open.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/riskrca-open.vercel.app.xml#2026-12-29-dropped-https://riskrca-open.vercel.app/riskrca</id>
+    <title>Dropped from Rayo: https://riskrca-open.vercel.app</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://riskrca-open.vercel.app/riskrca"/>
+    <summary>the crawl could not read https://riskrca-open.vercel.app/agent-manifest.json: HTTP 402</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/riskrca-open.vercel.app.xml#2026-12-28-permission-widened-https://riskrca-open.vercel.app/riskrca</id>
     <title>Can do more: https://riskrca-open.vercel.app</title>

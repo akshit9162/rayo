@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/rawcdn.githack.com.xml</id>
+  <title>Rayo: changes for https://rawcdn.githack.com</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/rawcdn.githack.com.xml"/>
+  <link href="https://rawcdn.githack.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/rawcdn.githack.com.xml#2026-12-29-added-https://rawcdn.githack.com/seed949/character-sheet-desk/main/character_sheet_desk</id>
+    <title>Added to Rayo: https://rawcdn.githack.com</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://rawcdn.githack.com/seed949/character-sheet-desk/main/character_sheet_desk"/>
+    <summary>character_sheet_desk, ranked 677 of 759</summary>
+  </entry>
+</feed>

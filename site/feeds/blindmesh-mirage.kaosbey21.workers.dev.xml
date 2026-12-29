@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/blindmesh-mirage.kaosbey21.workers.dev.xml</id>
   <title>Rayo: changes for https://blindmesh-mirage.kaosbey21.workers.dev</title>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/blindmesh-mirage.kaosbey21.workers.dev.xml"/>
   <link href="https://blindmesh-mirage.kaosbey21.workers.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/blindmesh-mirage.kaosbey21.workers.dev.xml#2026-12-29-dropped-https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers</id>
+    <title>Dropped from Rayo: https://blindmesh-mirage.kaosbey21.workers.dev</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers"/>
+    <summary>the crawl could not read https://blindmesh-mirage.kaosbey21.workers.dev/agent-manifest.json: HTTP 404</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/blindmesh-mirage.kaosbey21.workers.dev.xml#2026-12-18-added-https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers</id>
     <title>Added to Rayo: https://blindmesh-mirage.kaosbey21.workers.dev</title>

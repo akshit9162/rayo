@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/my-way-in.onrender.com.xml</id>
+  <title>Rayo: changes for https://my-way-in.onrender.com</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/my-way-in.onrender.com.xml"/>
+  <link href="https://my-way-in.onrender.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/my-way-in.onrender.com.xml#2026-12-29-added-https://my-way-in.onrender.com/my_way_in</id>
+    <title>Added to Rayo: https://my-way-in.onrender.com</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://my-way-in.onrender.com/my_way_in"/>
+    <summary>my_way_in, ranked 577 of 759</summary>
+  </entry>
+</feed>

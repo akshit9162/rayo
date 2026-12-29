@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/seed949.github.io.xml</id>
   <title>Rayo: changes for https://seed949.github.io</title>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/seed949.github.io.xml"/>
   <link href="https://seed949.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/seed949.github.io.xml#2026-12-29-permission-widened-https://seed949.github.io/dramadesk/dramadesk</id>
+    <title>Can do more: https://seed949.github.io</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://seed949.github.io/dramadesk/dramadesk"/>
+    <summary>now contacts rawcdn.githack.com</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/seed949.github.io.xml#2026-12-12-added-https://seed949.github.io/character-sheet-desk/character_sheet_desk</id>
     <title>Added to Rayo: https://seed949.github.io</title>
