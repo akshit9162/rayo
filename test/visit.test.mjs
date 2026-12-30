@@ -56,3 +56,25 @@ test("a bridge that names no module but acts from its own page is unread, with t
 test("bridgeAnswers: a script with a bad URL is an unreadable script, not a failed site", async () => {
   assert.equal(await bridgeAnswers(B + "a.html", at({ [B + "a.html"]: '<script src="http://["></script>' })), null);
 });
+
+test("readBridge: an import of named bindings counts only those exports' actions", async () => {
+  // Shape of tripmesh-agentic-web: the bridge imports one helper from the site's own action file,
+  // which also holds the site's private actions. Only the helper comes into the bridge.
+  const site = `export function getPublicDemoScope() { return { ok: true }; }
+export const SITE_ACTIONS = [
+  { name: "get_trip_state", effect: "read" },
+  { name: "update_private_vault", effect: "write" },
+];`;
+  const bridge = `import { getPublicDemoScope } from '../site-actions.js';
+const share=(r,name,run)=>r.register({name,effect:'read',callerOrigins:['*'],execute:run});
+export function registerActions(r){share(r,'get_public_demo_scope',()=>getPublicDemoScope());}`;
+  const files = { ...names("m.js"), [B + "m.js"]: bridge, "https://a.example/site-actions.js": site };
+  const got = await readBridge(B + "a.html", at(files));
+  assert.deepEqual(got.actions, [{ name: "get_public_demo_scope", effect: "read" }]);
+  assert.equal(got.publicCallers, true);
+  // Importing the list itself still counts what is in it.
+  const list = `import { SITE_ACTIONS } from '../site-actions.js';
+export function registerActions(r){for(const a of SITE_ACTIONS)r.register({...a,callerOrigins:['*']});}`;
+  const both = await readBridge(B + "a.html", at({ ...files, [B + "m.js"]: list }));
+  assert.deepEqual(both.actions.map((a) => a.name).sort(), ["get_trip_state", "update_private_vault"]);
+});

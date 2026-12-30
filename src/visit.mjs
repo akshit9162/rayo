@@ -94,21 +94,53 @@ export async function readBridge(bridgePageUrl, get) {
   const sources = [mod.text];
   // Re-exports, full URLs, import() and minified imports are not followed.
   const code = maskSource(mod.text);
-  const imports = new Set();
+  // Each imported file, with the names the bridge takes from it (null: the whole file).
+  const imports = new Map();
   let unread = /(?<![\w$.#])import\s*\(/.test(code);
   for (const m of code.matchAll(MODULE_REF)) {
     const end = m.index + m[0].length - 1;
     const ref = mod.text.slice(end - m[3].length, end); // The mask hides what a string says.
-    if (/^import\s/.test(m[1]) && /^\.{1,2}\//.test(ref)) imports.add(resolve(ref, mod.finalUrl));
-    else unread = true;
+    if (!/^import\s/.test(m[1]) || !/^\.{1,2}\//.test(ref)) {
+      unread = true;
+      continue;
+    }
+    const url = resolve(ref, mod.finalUrl);
+    const named = importedNames(m[0]);
+    const had = imports.get(url);
+    imports.set(url, had === null || named === null ? null : new Set([...(had ?? []), ...named]));
   }
   unread ||= imports.size > 6;
-  for (const imp of [...imports].slice(0, 6)) {
+  for (const [imp, named] of [...imports].slice(0, 6)) {
     const r = await get(imp);
-    if (r.ok && r.text) sources.push(r.text);
+    if (r.ok && r.text) sources.push(named ? exportsNamed(r.text, named) : r.text);
     else unread = true;
   }
   return { ...parseBridgeActions(sources), ...(unread && { unread }) };
+}
+
+/** The names an import statement binds, such as { a, b as c } gives a and b; null for default, namespace or bare imports. */
+function importedNames(statement) {
+  const m = /^\s*[;}]?\s*import\s*\{([^}]*)\}\s*from\b/.exec(statement);
+  if (!m) return null;
+  return m[1].split(",").map((part) => part.trim().split(/\s+as\s+/)[0]).filter(Boolean);
+}
+
+/**
+ * Only the exported declarations of the given names, so a helper imported from the site's own action file
+ * does not bring in the site's private actions. A name with no `export const|let|var|function|class`
+ * declaration (export { x } lists, re-exports) falls back to the whole file.
+ */
+function exportsNamed(text, names) {
+  const code = maskSource(text);
+  const starts = [...code.matchAll(/(?<![\w$.])export\s{1,300}(?:default\s{1,300})?(?:async\s{1,300})?(?:function\*?|class|const|let|var)\s{1,300}\*?\s{0,300}([A-Za-z_$][\w$]{0,300})/g)]
+    .map((m) => ({ name: m[1], at: m.index }));
+  const parts = [];
+  for (const name of names) {
+    const i = starts.findIndex((s) => s.name === name);
+    if (i === -1) return text;
+    parts.push(text.slice(starts[i].at, starts[i + 1]?.at ?? text.length));
+  }
+  return parts.join("\n");
 }
 
 function resolve(ref, base) {
