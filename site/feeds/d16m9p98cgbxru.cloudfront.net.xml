@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/d16m9p98cgbxru.cloudfront.net.xml</id>
   <title>Rayo: changes for https://d16m9p98cgbxru.cloudfront.net</title>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/d16m9p98cgbxru.cloudfront.net.xml"/>
   <link href="https://d16m9p98cgbxru.cloudfront.net"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/d16m9p98cgbxru.cloudfront.net.xml#2026-12-30-permission-widened-https://d16m9p98cgbxru.cloudfront.net/sponsor_desk</id>
+    <title>Can do more: https://d16m9p98cgbxru.cloudfront.net</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://d16m9p98cgbxru.cloudfront.net/sponsor_desk"/>
+    <summary>its changing actions are now open to any site</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/d16m9p98cgbxru.cloudfront.net.xml#2026-12-28-added-https://d16m9p98cgbxru.cloudfront.net/sponsor_desk</id>
     <title>Added to Rayo: https://d16m9p98cgbxru.cloudfront.net</title>

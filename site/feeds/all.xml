@@ -2,9 +2,380 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/all.xml</id>
   <title>Rayo: changes on the open agentic web</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/all.xml"/>
   <link href="https://akshit9162.github.io/rayo/"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://agent.zelvoraq.com/zelvoraq</id>
+    <title>Added to Rayo: https://agent.zelvoraq.com</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://agent.zelvoraq.com/zelvoraq"/>
+    <summary>zelvoraq, ranked 234 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://andrewyghub.github.io/verimesh-agentic-web/helios/helios_ecoaudit</id>
+    <title>Added to Rayo: https://andrewyghub.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://andrewyghub.github.io/verimesh-agentic-web/helios/helios_ecoaudit"/>
+    <summary>helios_ecoaudit, ranked 465 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/nordgrid_compute</id>
+    <title>Added to Rayo: https://andrewyghub.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/nordgrid_compute"/>
+    <summary>nordgrid_compute, ranked 466 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://andrewyghub.github.io/verimesh-agentic-web/verimesh_desk</id>
+    <title>Added to Rayo: https://andrewyghub.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://andrewyghub.github.io/verimesh-agentic-web/verimesh_desk"/>
+    <summary>verimesh_desk, ranked 553 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://civiclaunch-buildings.pages.dev/nyc_buildings_cafe_desk</id>
+    <title>Added to Rayo: https://civiclaunch-buildings.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://civiclaunch-buildings.pages.dev/nyc_buildings_cafe_desk"/>
+    <summary>nyc_buildings_cafe_desk, ranked 500 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://civiclaunch-fire.pages.dev/nyc_fire_cafe_desk</id>
+    <title>Added to Rayo: https://civiclaunch-fire.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://civiclaunch-fire.pages.dev/nyc_fire_cafe_desk"/>
+    <summary>nyc_fire_cafe_desk, ranked 749 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://civiclaunch-health.pages.dev/nyc_health_cafe_desk</id>
+    <title>Added to Rayo: https://civiclaunch-health.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://civiclaunch-health.pages.dev/nyc_health_cafe_desk"/>
+    <summary>nyc_health_cafe_desk, ranked 750 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://civiclaunch-zoning.pages.dev/nyc_zoning_cafe_desk</id>
+    <title>Added to Rayo: https://civiclaunch-zoning.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://civiclaunch-zoning.pages.dev/nyc_zoning_cafe_desk"/>
+    <summary>nyc_zoning_cafe_desk, ranked 751 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://civiclaunch.pages.dev/civiclaunch_planner</id>
+    <title>Added to Rayo: https://civiclaunch.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://civiclaunch.pages.dev/civiclaunch_planner"/>
+    <summary>civiclaunch_planner, ranked 505 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-permission-widened-https://creator-studio-pi-three.vercel.app/cutline_studio</id>
+    <title>Can do more: https://creator-studio-pi-three.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://creator-studio-pi-three.vercel.app/cutline_studio"/>
+    <summary>now contacts cutline-brand-desk.vercel.app</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://credence.davidpacheco.me/louver</id>
+    <title>Added to Rayo: https://credence.davidpacheco.me</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://credence.davidpacheco.me/louver"/>
+    <summary>louver, ranked 235 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://cutline-brand-desk.vercel.app/brand_desk</id>
+    <title>Added to Rayo: https://cutline-brand-desk.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://cutline-brand-desk.vercel.app/brand_desk"/>
+    <summary>brand_desk, ranked 630 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-permission-widened-https://d16m9p98cgbxru.cloudfront.net/sponsor_desk</id>
+    <title>Can do more: https://d16m9p98cgbxru.cloudfront.net</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://d16m9p98cgbxru.cloudfront.net/sponsor_desk"/>
+    <summary>its changing actions are now open to any site</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://fieldcraft-optical.pages.dev/fieldcraft</id>
+    <title>Added to Rayo: https://fieldcraft-optical.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://fieldcraft-optical.pages.dev/fieldcraft"/>
+    <summary>fieldcraft, ranked 647 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://fpga-sim.scriptorium.cc/fpga_lab</id>
+    <title>Added to Rayo: https://fpga-sim.scriptorium.cc</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://fpga-sim.scriptorium.cc/fpga_lab"/>
+    <summary>fpga_lab, ranked 508 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/hanoi_eats</id>
+    <title>Added to Rayo: https://hanoi-eats.hanoi-trip-agentic-web.workers.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/hanoi_eats"/>
+    <summary>hanoi_eats, ranked 100 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://hanoi-events.hanoi-trip-agentic-web.workers.dev/hanoi_events</id>
+    <title>Added to Rayo: https://hanoi-events.hanoi-trip-agentic-web.workers.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://hanoi-events.hanoi-trip-agentic-web.workers.dev/hanoi_events"/>
+    <summary>hanoi_events, ranked 474 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps</id>
+    <title>Added to Rayo: https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps"/>
+    <summary>hanoi_footsteps, ranked 612 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays</id>
+    <title>Added to Rayo: https://hanoi-stays.hanoi-trip-agentic-web.workers.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays"/>
+    <summary>hanoi_stays, ranked 613 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/hanoi_directory</id>
+    <title>Added to Rayo: https://hanoi-trip.hanoi-trip-agentic-web.workers.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/hanoi_directory"/>
+    <summary>hanoi_directory, ranked 251 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://harborquote-peer.pages.dev/harborquote</id>
+    <title>Added to Rayo: https://harborquote-peer.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://harborquote-peer.pages.dev/harborquote"/>
+    <summary>harborquote, ranked 486 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://harshavardhankotu.github.io/merchant-proof/merchant_proof</id>
+    <title>Added to Rayo: https://harshavardhankotu.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://harshavardhankotu.github.io/merchant-proof/merchant_proof"/>
+    <summary>merchant_proof, ranked 455 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://kalam-copy-demo.vercel.app/kalam</id>
+    <title>Added to Rayo: https://kalam-copy-demo.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://kalam-copy-demo.vercel.app/kalam"/>
+    <summary>kalam, ranked 718 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://keyrook-labs.github.io/beacongrid/beacongrid</id>
+    <title>Added to Rayo: https://keyrook-labs.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://keyrook-labs.github.io/beacongrid/beacongrid"/>
+    <summary>beacongrid, ranked 457 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://keyrook-labs.github.io/portdesk/portdesk</id>
+    <title>Added to Rayo: https://keyrook-labs.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://keyrook-labs.github.io/portdesk/portdesk"/>
+    <summary>portdesk, ranked 458 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://louver.davidpacheco.me/louver</id>
+    <title>Added to Rayo: https://louver.davidpacheco.me</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://louver.davidpacheco.me/louver"/>
+    <summary>louver, ranked 236 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://mergebrief.vercel.app/mergebrief</id>
+    <title>Added to Rayo: https://mergebrief.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://mergebrief.vercel.app/mergebrief"/>
+    <summary>mergebrief, ranked 460 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://moorod.github.io/grantpilot-desk/grantpilot_desk</id>
+    <title>Added to Rayo: https://moorod.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://moorod.github.io/grantpilot-desk/grantpilot_desk"/>
+    <summary>grantpilot_desk, ranked 461 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ninety-minutes-nyc.pages.dev/ninety_minutes</id>
+    <title>Added to Rayo: https://ninety-minutes-nyc.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ninety-minutes-nyc.pages.dev/ninety_minutes"/>
+    <summary>ninety_minutes, ranked 117 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://northpine-studio-demo.vercel.app/northpine</id>
+    <title>Added to Rayo: https://northpine-studio-demo.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://northpine-studio-demo.vercel.app/northpine"/>
+    <summary>northpine, ranked 719 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ohl-hours-wallet.pages.dev/hours_wallet</id>
+    <title>Added to Rayo: https://ohl-hours-wallet.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ohl-hours-wallet.pages.dev/hours_wallet"/>
+    <summary>hours_wallet, ranked 654 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ohl-juniper-coverage.pages.dev/juniper_coverage</id>
+    <title>Added to Rayo: https://ohl-juniper-coverage.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ohl-juniper-coverage.pages.dev/juniper_coverage"/>
+    <summary>juniper_coverage, ranked 649 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ohl-riverbend-health.pages.dev/riverbend_health</id>
+    <title>Added to Rayo: https://ohl-riverbend-health.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ohl-riverbend-health.pages.dev/riverbend_health"/>
+    <summary>riverbend_health, ranked 650 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ohl-tri-river-food.pages.dev/northgate_pantry</id>
+    <title>Added to Rayo: https://ohl-tri-river-food.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ohl-tri-river-food.pages.dev/northgate_pantry"/>
+    <summary>northgate_pantry, ranked 651 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ohl-tri-river-food.pages.dev/riverside_kitchen</id>
+    <title>Added to Rayo: https://ohl-tri-river-food.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ohl-tri-river-food.pages.dev/riverside_kitchen"/>
+    <summary>riverside_kitchen, ranked 652 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://ohl-tri-river-food.pages.dev/tri_river_food</id>
+    <title>Added to Rayo: https://ohl-tri-river-food.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://ohl-tri-river-food.pages.dev/tri_river_food"/>
+    <summary>tri_river_food, ranked 653 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://openbrief-desk.vercel.app/brief_desk</id>
+    <title>Added to Rayo: https://openbrief-desk.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://openbrief-desk.vercel.app/brief_desk"/>
+    <summary>brief_desk, ranked 631 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://poorboyai.com/agents/poorboyai</id>
+    <title>Added to Rayo: https://poorboyai.com</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://poorboyai.com/agents/poorboyai"/>
+    <summary>poorboyai, ranked 510 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://pqc.r7ai.xyz/agentic/pqc_radar_peer</id>
+    <title>Added to Rayo: https://pqc.r7ai.xyz</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://pqc.r7ai.xyz/agentic/pqc_radar_peer"/>
+    <summary>pqc_radar_peer, ranked 467 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://r7ai.xyz/agentic/r7_trust_mesh</id>
+    <title>Added to Rayo: https://r7ai.xyz</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://r7ai.xyz/agentic/r7_trust_mesh"/>
+    <summary>r7_trust_mesh, ranked 468 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://slow-shuffle-nyc.pages.dev/slow_shuffle</id>
+    <title>Added to Rayo: https://slow-shuffle-nyc.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://slow-shuffle-nyc.pages.dev/slow_shuffle"/>
+    <summary>slow_shuffle, ranked 512 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://spine-tack-crumb-nyc.pages.dev/spine_tack_crumb</id>
+    <title>Added to Rayo: https://spine-tack-crumb-nyc.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://spine-tack-crumb-nyc.pages.dev/spine_tack_crumb"/>
+    <summary>spine_tack_crumb, ranked 513 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://still-serving-nyc.pages.dev/still_serving</id>
+    <title>Added to Rayo: https://still-serving-nyc.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://still-serving-nyc.pages.dev/still_serving"/>
+    <summary>still_serving, ranked 710 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://symbiomesh-freight.vercel.app/verdehaul_green_freight</id>
+    <title>Added to Rayo: https://symbiomesh-freight.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://symbiomesh-freight.vercel.app/verdehaul_green_freight"/>
+    <summary>verdehaul_green_freight, ranked 49 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger</id>
+    <title>Added to Rayo: https://symbiomesh-plant.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger"/>
+    <summary>andespack_byproduct_ledger, ranked 249 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub</id>
+    <title>Added to Rayo: https://symbiomesh-valorizer.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub"/>
+    <summary>circlab_valorizer_hub, ranked 250 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://the-understudy-nyc.pages.dev/the_understudy</id>
+    <title>Added to Rayo: https://the-understudy-nyc.pages.dev</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://the-understudy-nyc.pages.dev/the_understudy"/>
+    <summary>the_understudy, ranked 711 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://vision-blood-eastside.vercel.app/eastside_blood</id>
+    <title>Added to Rayo: https://vision-blood-eastside.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://vision-blood-eastside.vercel.app/eastside_blood"/>
+    <summary>eastside_blood, ranked 550 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://vision-blood-lakeside.vercel.app/lakeside_blood</id>
+    <title>Added to Rayo: https://vision-blood-lakeside.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://vision-blood-lakeside.vercel.app/lakeside_blood"/>
+    <summary>lakeside_blood, ranked 551 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://vision-blood-northgate.vercel.app/northgate_blood</id>
+    <title>Added to Rayo: https://vision-blood-northgate.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://vision-blood-northgate.vercel.app/northgate_blood"/>
+    <summary>northgate_blood, ranked 779 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://vision-blood-register.vercel.app/register_blood</id>
+    <title>Added to Rayo: https://vision-blood-register.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://vision-blood-register.vercel.app/register_blood"/>
+    <summary>register_blood, ranked 777 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://vision-blood-riverside.vercel.app/riverside_blood</id>
+    <title>Added to Rayo: https://vision-blood-riverside.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://vision-blood-riverside.vercel.app/riverside_blood"/>
+    <summary>riverside_blood, ranked 778 of 810</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-30-added-https://voxvow.github.io/voxvow_creator</id>
+    <title>Added to Rayo: https://voxvow.github.io</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://voxvow.github.io/voxvow_creator"/>
+    <summary>voxvow_creator, ranked 463 of 810</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-29-added-https://a-hundred.like-you.workers.dev/hundred</id>
     <title>Added to Rayo: https://a-hundred.like-you.workers.dev</title>
@@ -1033,376 +1404,5 @@
     <updated>2026-12-24T00:00:00Z</updated>
     <link href="https://bluecab-lost.vercel.app/bluecab_desk"/>
     <summary>bluecab_desk, ranked 345 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://broomwagon.pages.dev/broomwagon</id>
-    <title>Added to Rayo: https://broomwagon.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://broomwagon.pages.dev/broomwagon"/>
-    <summary>broomwagon, ranked 171 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://calder-airport-lost.vercel.app/calder_airport_desk</id>
-    <title>Added to Rayo: https://calder-airport-lost.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://calder-airport-lost.vercel.app/calder_airport_desk"/>
-    <summary>calder_airport_desk, ranked 553 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://calder-metro-lost.vercel.app/calder_metro_desk</id>
-    <title>Added to Rayo: https://calder-metro-lost.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://calder-metro-lost.vercel.app/calder_metro_desk"/>
-    <summary>calder_metro_desk, ranked 554 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://cbam-rules-oracle.vercel.app/cbam_rules_oracle</id>
-    <title>Added to Rayo: https://cbam-rules-oracle.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://cbam-rules-oracle.vercel.app/cbam_rules_oracle"/>
-    <summary>cbam_rules_oracle, ranked 337 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk</id>
-    <title>Added to Rayo: https://cdn.statically.io</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://cdn.statically.io/gh/seed949/character-sheet-desk@main/character_sheet_desk"/>
-    <summary>character_sheet_desk, ranked 535 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://check-before-you-pay.vercel.app/before_you_pay</id>
-    <title>Added to Rayo: https://check-before-you-pay.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://check-before-you-pay.vercel.app/before_you_pay"/>
-    <summary>before_you_pay, ranked 348 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-permission-widened-https://claimlens-web.github.io/claimlens</id>
-    <title>Can do more: https://claimlens-web.github.io</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://claimlens-web.github.io/claimlens"/>
-    <summary>now contacts montbaga.github.io</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://fairdrop.zerobots.network/fair_drop</id>
-    <title>Added to Rayo: https://fairdrop.zerobots.network</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://fairdrop.zerobots.network/fair_drop"/>
-    <summary>fair_drop, ranked 601 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://fernhollow-bank-demo.pages.dev/fernhollow_bank</id>
-    <title>Added to Rayo: https://fernhollow-bank-demo.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://fernhollow-bank-demo.pages.dev/fernhollow_bank"/>
-    <summary>fernhollow_bank, ranked 248 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://first-hour-help.pages.dev/first_hour</id>
-    <title>Added to Rayo: https://first-hour-help.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://first-hour-help.pages.dev/first_hour"/>
-    <summary>first_hour, ranked 382 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://fjordmetal-mill.vercel.app/fjordmetal_mill</id>
-    <title>Added to Rayo: https://fjordmetal-mill.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://fjordmetal-mill.vercel.app/fjordmetal_mill"/>
-    <summary>fjordmetal_mill, ranked 338 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://gek1t.github.io/creditbridge/creditbridge_workbench</id>
-    <title>Added to Rayo: https://gek1t.github.io</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://gek1t.github.io/creditbridge/creditbridge_workbench"/>
-    <summary>creditbridge_workbench, ranked 350 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://hk-cognizant-agenticweb.fly.dev/lh/like_her</id>
-    <title>Added to Rayo: https://hk-cognizant-agenticweb.fly.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://hk-cognizant-agenticweb.fly.dev/lh/like_her"/>
-    <summary>like_her, ranked 475 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://hk-cognizant-agenticweb.fly.dev/source_checker</id>
-    <title>Added to Rayo: https://hk-cognizant-agenticweb.fly.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://hk-cognizant-agenticweb.fly.dev/source_checker"/>
-    <summary>source_checker, ranked 476 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://jp.guildstreet.site/jp_agent</id>
-    <title>Added to Rayo: https://jp.guildstreet.site</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://jp.guildstreet.site/jp_agent"/>
-    <summary>jp_agent, ranked 556 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://kettle-ghat-50.pages.dev/kettle_ghat_50</id>
-    <title>Added to Rayo: https://kettle-ghat-50.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://kettle-ghat-50.pages.dev/kettle_ghat_50"/>
-    <summary>kettle_ghat_50, ranked 279 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://lostline.vercel.app/lostline</id>
-    <title>Added to Rayo: https://lostline.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://lostline.vercel.app/lostline"/>
-    <summary>lostline, ranked 477 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://mendby.pages.dev/mendby</id>
-    <title>Added to Rayo: https://mendby.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://mendby.pages.dev/mendby"/>
-    <summary>mendby, ranked 384 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://mina.guildstreet.site/mina_agent</id>
-    <title>Added to Rayo: https://mina.guildstreet.site</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://mina.guildstreet.site/mina_agent"/>
-    <summary>mina_agent, ranked 557 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://mrabhigyan.github.io/verdict-sla/verdict_sla</id>
-    <title>Added to Rayo: https://mrabhigyan.github.io</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://mrabhigyan.github.io/verdict-sla/verdict_sla"/>
-    <summary>verdict_sla, ranked 352 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-check-fixed-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
-    <title>Check fixed: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle"/>
-    <summary>manifest passes again</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-check-fixed-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
-    <title>Check fixed: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle"/>
-    <summary>definition passes again</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-check-fixed-https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle</id>
-    <title>Check fixed: https://mzigo-oracle-mcp.pnzamuwe.workers.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://mzigo-oracle-mcp.pnzamuwe.workers.dev/mzigo_oracle"/>
-    <summary>cors passes again</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://news.packetwraith.site/agent_news</id>
-    <title>Added to Rayo: https://news.packetwraith.site</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://news.packetwraith.site/agent_news"/>
-    <summary>agent_news, ranked 460 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-dropped-https://news.packetwraith.site/altera_news</id>
-    <title>Dropped from Rayo: https://news.packetwraith.site</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://news.packetwraith.site/altera_news"/>
-    <summary>no longer linked from any crawled site or seed</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://nilgai-coast-113.pages.dev/nilgai_coast_113</id>
-    <title>Added to Rayo: https://nilgai-coast-113.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://nilgai-coast-113.pages.dev/nilgai_coast_113"/>
-    <summary>nilgai_coast_113, ranked 546 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://northbridge-registrar.vercel.app/northbridge_registrar</id>
-    <title>Added to Rayo: https://northbridge-registrar.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://northbridge-registrar.vercel.app/northbridge_registrar"/>
-    <summary>northbridge_registrar, ranked 291 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://oja-corner-demo.theguynextdoor0210.workers.dev/oja_corner</id>
-    <title>Added to Rayo: https://oja-corner-demo.theguynextdoor0210.workers.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://oja-corner-demo.theguynextdoor0210.workers.dev/oja_corner"/>
-    <summary>oja_corner, ranked 481 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://opencbam-studio.vercel.app/opencbam_studio</id>
-    <title>Added to Rayo: https://opencbam-studio.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://opencbam-studio.vercel.app/opencbam_studio"/>
-    <summary>opencbam_studio, ranked 354 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://payrail-oracle.vercel.app/payrail_oracle</id>
-    <title>Added to Rayo: https://payrail-oracle.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://payrail-oracle.vercel.app/payrail_oracle"/>
-    <summary>payrail_oracle, ranked 293 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://pennyreed-demo.pages.dev/pennyreed</id>
-    <title>Added to Rayo: https://pennyreed-demo.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://pennyreed-demo.pages.dev/pennyreed"/>
-    <summary>pennyreed, ranked 542 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-check-fixed-https://porden-merchant.vercel.app/merchant</id>
-    <title>Check fixed: https://porden-merchant.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://porden-merchant.vercel.app/merchant"/>
-    <summary>safety passes again</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://pythonzjw.github.io/meetup-weave/meetup_weave</id>
-    <title>Added to Rayo: https://pythonzjw.github.io</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://pythonzjw.github.io/meetup-weave/meetup_weave"/>
-    <summary>meetup_weave, ranked 356 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-dropped-https://remix-study-ai-3195.ai.studio/Study_AI_Tutor_Network</id>
-    <title>Dropped from Rayo: https://remix-study-ai-3195.ai.studio</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://remix-study-ai-3195.ai.studio/Study_AI_Tutor_Network"/>
-    <summary>the crawl could not read https://remix-study-ai-3195.ai.studio/agent-manifest.json: HTTP 404</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://riverside-stadium-lost.vercel.app/riverside_stadium_desk</id>
-    <title>Added to Rayo: https://riverside-stadium-lost.vercel.app</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://riverside-stadium-lost.vercel.app/riverside_stadium_desk"/>
-    <summary>riverside_stadium_desk, ranked 555 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://sample-larkspur.pages.dev/larkspur_repairs</id>
-    <title>Added to Rayo: https://sample-larkspur.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://sample-larkspur.pages.dev/larkspur_repairs"/>
-    <summary>larkspur_repairs, ranked 454 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://sample-tenant-door.pages.dev/door_times</id>
-    <title>Added to Rayo: https://sample-tenant-door.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://sample-tenant-door.pages.dev/door_times"/>
-    <summary>door_times, ranked 480 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://sample-thriftwell.pages.dev/thriftwell_repairs</id>
-    <title>Added to Rayo: https://sample-thriftwell.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://sample-thriftwell.pages.dev/thriftwell_repairs"/>
-    <summary>thriftwell_repairs, ranked 591 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab</id>
-    <title>Added to Rayo: https://schultzenator.github.io</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab"/>
-    <summary>dispatch_lab, ranked 357 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://shine-your-eye.theguynextdoor0210.workers.dev/shine_your_eye</id>
-    <title>Added to Rayo: https://shine-your-eye.theguynextdoor0210.workers.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://shine-your-eye.theguynextdoor0210.workers.dev/shine_your_eye"/>
-    <summary>shine_your_eye, ranked 377 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-permission-widened-https://somali-opportunity-network.pages.dev/somali_opportunity_network</id>
-    <title>Can do more: https://somali-opportunity-network.pages.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://somali-opportunity-network.pages.dev/somali_opportunity_network"/>
-    <summary>new action that changes things: save_opportunity; its changing actions are now open to any site</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://study-ai-3195.ai.studio/Study_AI_Tutor_Network</id>
-    <title>Added to Rayo: https://study-ai-3195.ai.studio</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://study-ai-3195.ai.studio/Study_AI_Tutor_Network"/>
-    <summary>Study_AI_Tutor_Network, ranked 165 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://tomas.guildstreet.site/tomas_agent</id>
-    <title>Added to Rayo: https://tomas.guildstreet.site</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://tomas.guildstreet.site/tomas_agent"/>
-    <summary>tomas_agent, ranked 558 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard</id>
-    <title>Added to Rayo: https://wispy-smoke-159a.nachotorres1996.workers.dev</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard"/>
-    <summary>queryguard, ranked 503 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-24-added-https://zerobots.network/agentic/zerobots</id>
-    <title>Added to Rayo: https://zerobots.network</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link href="https://zerobots.network/agentic/zerobots"/>
-    <summary>zerobots, ranked 470 of 607</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-check-fixed-https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app/A1_NEET_Mastery_CBT_Network</id>
-    <title>Check fixed: https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app/A1_NEET_Mastery_CBT_Network"/>
-    <summary>definition passes again</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-check-fixed-https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network</id>
-    <title>Check fixed: https://a1-neet-mastery-cbt.ai.studio</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network"/>
-    <summary>definition passes again</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-added-https://al-limite-agent.vercel.app/al_limite_guide</id>
-    <title>Added to Rayo: https://al-limite-agent.vercel.app</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://al-limite-agent.vercel.app/al_limite_guide"/>
-    <summary>al_limite_guide, ranked 276 of 568</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-added-https://bechna-agentic.pages.dev/bechna_mesh</id>
-    <title>Added to Rayo: https://bechna-agentic.pages.dev</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://bechna-agentic.pages.dev/bechna_mesh"/>
-    <summary>bechna_mesh, ranked 367 of 568</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-added-https://claimlens-web.github.io/claimlens</id>
-    <title>Added to Rayo: https://claimlens-web.github.io</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://claimlens-web.github.io/claimlens"/>
-    <summary>claimlens, ranked 330 of 568</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-added-https://creator-studio-pi-three.vercel.app/cutline_studio</id>
-    <title>Added to Rayo: https://creator-studio-pi-three.vercel.app</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://creator-studio-pi-three.vercel.app/cutline_studio"/>
-    <summary>cutline_studio, ranked 403 of 568</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-added-https://labcommons-facility.rajathgadagkar.workers.dev/helios_core_facility</id>
-    <title>Added to Rayo: https://labcommons-facility.rajathgadagkar.workers.dev</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://labcommons-facility.rajathgadagkar.workers.dev/helios_core_facility"/>
-    <summary>helios_core_facility, ranked 363 of 568</summary>
-  </entry>
-  <entry>
-    <id>https://akshit9162.github.io/rayo/feeds/all.xml#2026-12-23-added-https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom</id>
-    <title>Added to Rayo: https://labcommons-stockroom.rajathgadagkar.workers.dev</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link href="https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom"/>
-    <summary>vanguard_biosafety_stockroom, ranked 364 of 568</summary>
   </entry>
 </feed>

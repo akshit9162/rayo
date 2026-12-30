@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/kalam-copy-demo.vercel.app.xml</id>
+  <title>Rayo: changes for https://kalam-copy-demo.vercel.app</title>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/kalam-copy-demo.vercel.app.xml"/>
+  <link href="https://kalam-copy-demo.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/kalam-copy-demo.vercel.app.xml#2026-12-30-added-https://kalam-copy-demo.vercel.app/kalam</id>
+    <title>Added to Rayo: https://kalam-copy-demo.vercel.app</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://kalam-copy-demo.vercel.app/kalam"/>
+    <summary>kalam, ranked 718 of 810</summary>
+  </entry>
+</feed>

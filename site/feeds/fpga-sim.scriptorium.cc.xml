@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/fpga-sim.scriptorium.cc.xml</id>
+  <title>Rayo: changes for https://fpga-sim.scriptorium.cc</title>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/fpga-sim.scriptorium.cc.xml"/>
+  <link href="https://fpga-sim.scriptorium.cc"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/fpga-sim.scriptorium.cc.xml#2026-12-30-added-https://fpga-sim.scriptorium.cc/fpga_lab</id>
+    <title>Added to Rayo: https://fpga-sim.scriptorium.cc</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://fpga-sim.scriptorium.cc/fpga_lab"/>
+    <summary>fpga_lab, ranked 508 of 810</summary>
+  </entry>
+</feed>

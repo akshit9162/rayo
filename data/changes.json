@@ -1,6 +1,377 @@
 {
- "updated": "2026-12-29T11:09:31.097Z",
+ "updated": "2026-12-30T10:52:21.310Z",
  "events": [
+  {
+   "date": "2026-12-30",
+   "origin": "https://agent.zelvoraq.com",
+   "kind": "added",
+   "network": "https://agent.zelvoraq.com/zelvoraq",
+   "detail": "zelvoraq, ranked 234 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://andrewyghub.github.io",
+   "kind": "added",
+   "network": "https://andrewyghub.github.io/verimesh-agentic-web/helios/helios_ecoaudit",
+   "detail": "helios_ecoaudit, ranked 465 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://andrewyghub.github.io",
+   "kind": "added",
+   "network": "https://andrewyghub.github.io/verimesh-agentic-web/nordgrid/nordgrid_compute",
+   "detail": "nordgrid_compute, ranked 466 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://andrewyghub.github.io",
+   "kind": "added",
+   "network": "https://andrewyghub.github.io/verimesh-agentic-web/verimesh_desk",
+   "detail": "verimesh_desk, ranked 553 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://civiclaunch-buildings.pages.dev",
+   "kind": "added",
+   "network": "https://civiclaunch-buildings.pages.dev/nyc_buildings_cafe_desk",
+   "detail": "nyc_buildings_cafe_desk, ranked 500 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://civiclaunch-fire.pages.dev",
+   "kind": "added",
+   "network": "https://civiclaunch-fire.pages.dev/nyc_fire_cafe_desk",
+   "detail": "nyc_fire_cafe_desk, ranked 749 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://civiclaunch-health.pages.dev",
+   "kind": "added",
+   "network": "https://civiclaunch-health.pages.dev/nyc_health_cafe_desk",
+   "detail": "nyc_health_cafe_desk, ranked 750 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://civiclaunch-zoning.pages.dev",
+   "kind": "added",
+   "network": "https://civiclaunch-zoning.pages.dev/nyc_zoning_cafe_desk",
+   "detail": "nyc_zoning_cafe_desk, ranked 751 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://civiclaunch.pages.dev",
+   "kind": "added",
+   "network": "https://civiclaunch.pages.dev/civiclaunch_planner",
+   "detail": "civiclaunch_planner, ranked 505 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://creator-studio-pi-three.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+   "detail": "now contacts cutline-brand-desk.vercel.app"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://credence.davidpacheco.me",
+   "kind": "added",
+   "network": "https://credence.davidpacheco.me/louver",
+   "detail": "louver, ranked 235 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://cutline-brand-desk.vercel.app",
+   "kind": "added",
+   "network": "https://cutline-brand-desk.vercel.app/brand_desk",
+   "detail": "brand_desk, ranked 630 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://d16m9p98cgbxru.cloudfront.net",
+   "kind": "permission-widened",
+   "network": "https://d16m9p98cgbxru.cloudfront.net/sponsor_desk",
+   "detail": "its changing actions are now open to any site"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://fieldcraft-optical.pages.dev",
+   "kind": "added",
+   "network": "https://fieldcraft-optical.pages.dev/fieldcraft",
+   "detail": "fieldcraft, ranked 647 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://fpga-sim.scriptorium.cc",
+   "kind": "added",
+   "network": "https://fpga-sim.scriptorium.cc/fpga_lab",
+   "detail": "fpga_lab, ranked 508 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://hanoi-eats.hanoi-trip-agentic-web.workers.dev",
+   "kind": "added",
+   "network": "https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/hanoi_eats",
+   "detail": "hanoi_eats, ranked 100 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev",
+   "kind": "added",
+   "network": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev/hanoi_events",
+   "detail": "hanoi_events, ranked 474 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev",
+   "kind": "added",
+   "network": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps",
+   "detail": "hanoi_footsteps, ranked 612 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev",
+   "kind": "added",
+   "network": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays",
+   "detail": "hanoi_stays, ranked 613 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://hanoi-trip.hanoi-trip-agentic-web.workers.dev",
+   "kind": "added",
+   "network": "https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/hanoi_directory",
+   "detail": "hanoi_directory, ranked 251 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://harborquote-peer.pages.dev",
+   "kind": "added",
+   "network": "https://harborquote-peer.pages.dev/harborquote",
+   "detail": "harborquote, ranked 486 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://harshavardhankotu.github.io",
+   "kind": "added",
+   "network": "https://harshavardhankotu.github.io/merchant-proof/merchant_proof",
+   "detail": "merchant_proof, ranked 455 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://kalam-copy-demo.vercel.app",
+   "kind": "added",
+   "network": "https://kalam-copy-demo.vercel.app/kalam",
+   "detail": "kalam, ranked 718 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://keyrook-labs.github.io",
+   "kind": "added",
+   "network": "https://keyrook-labs.github.io/beacongrid/beacongrid",
+   "detail": "beacongrid, ranked 457 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://keyrook-labs.github.io",
+   "kind": "added",
+   "network": "https://keyrook-labs.github.io/portdesk/portdesk",
+   "detail": "portdesk, ranked 458 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://louver.davidpacheco.me",
+   "kind": "added",
+   "network": "https://louver.davidpacheco.me/louver",
+   "detail": "louver, ranked 236 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://mergebrief.vercel.app",
+   "kind": "added",
+   "network": "https://mergebrief.vercel.app/mergebrief",
+   "detail": "mergebrief, ranked 460 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://moorod.github.io",
+   "kind": "added",
+   "network": "https://moorod.github.io/grantpilot-desk/grantpilot_desk",
+   "detail": "grantpilot_desk, ranked 461 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ninety-minutes-nyc.pages.dev",
+   "kind": "added",
+   "network": "https://ninety-minutes-nyc.pages.dev/ninety_minutes",
+   "detail": "ninety_minutes, ranked 117 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://northpine-studio-demo.vercel.app",
+   "kind": "added",
+   "network": "https://northpine-studio-demo.vercel.app/northpine",
+   "detail": "northpine, ranked 719 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ohl-hours-wallet.pages.dev",
+   "kind": "added",
+   "network": "https://ohl-hours-wallet.pages.dev/hours_wallet",
+   "detail": "hours_wallet, ranked 654 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ohl-juniper-coverage.pages.dev",
+   "kind": "added",
+   "network": "https://ohl-juniper-coverage.pages.dev/juniper_coverage",
+   "detail": "juniper_coverage, ranked 649 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ohl-riverbend-health.pages.dev",
+   "kind": "added",
+   "network": "https://ohl-riverbend-health.pages.dev/riverbend_health",
+   "detail": "riverbend_health, ranked 650 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ohl-tri-river-food.pages.dev",
+   "kind": "added",
+   "network": "https://ohl-tri-river-food.pages.dev/northgate_pantry",
+   "detail": "northgate_pantry, ranked 651 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ohl-tri-river-food.pages.dev",
+   "kind": "added",
+   "network": "https://ohl-tri-river-food.pages.dev/riverside_kitchen",
+   "detail": "riverside_kitchen, ranked 652 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://ohl-tri-river-food.pages.dev",
+   "kind": "added",
+   "network": "https://ohl-tri-river-food.pages.dev/tri_river_food",
+   "detail": "tri_river_food, ranked 653 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://openbrief-desk.vercel.app",
+   "kind": "added",
+   "network": "https://openbrief-desk.vercel.app/brief_desk",
+   "detail": "brief_desk, ranked 631 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://poorboyai.com",
+   "kind": "added",
+   "network": "https://poorboyai.com/agents/poorboyai",
+   "detail": "poorboyai, ranked 510 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://pqc.r7ai.xyz",
+   "kind": "added",
+   "network": "https://pqc.r7ai.xyz/agentic/pqc_radar_peer",
+   "detail": "pqc_radar_peer, ranked 467 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://r7ai.xyz",
+   "kind": "added",
+   "network": "https://r7ai.xyz/agentic/r7_trust_mesh",
+   "detail": "r7_trust_mesh, ranked 468 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://slow-shuffle-nyc.pages.dev",
+   "kind": "added",
+   "network": "https://slow-shuffle-nyc.pages.dev/slow_shuffle",
+   "detail": "slow_shuffle, ranked 512 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://spine-tack-crumb-nyc.pages.dev",
+   "kind": "added",
+   "network": "https://spine-tack-crumb-nyc.pages.dev/spine_tack_crumb",
+   "detail": "spine_tack_crumb, ranked 513 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://still-serving-nyc.pages.dev",
+   "kind": "added",
+   "network": "https://still-serving-nyc.pages.dev/still_serving",
+   "detail": "still_serving, ranked 710 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://symbiomesh-freight.vercel.app",
+   "kind": "added",
+   "network": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight",
+   "detail": "verdehaul_green_freight, ranked 49 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://symbiomesh-plant.vercel.app",
+   "kind": "added",
+   "network": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger",
+   "detail": "andespack_byproduct_ledger, ranked 249 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://symbiomesh-valorizer.vercel.app",
+   "kind": "added",
+   "network": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub",
+   "detail": "circlab_valorizer_hub, ranked 250 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://the-understudy-nyc.pages.dev",
+   "kind": "added",
+   "network": "https://the-understudy-nyc.pages.dev/the_understudy",
+   "detail": "the_understudy, ranked 711 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://vision-blood-eastside.vercel.app",
+   "kind": "added",
+   "network": "https://vision-blood-eastside.vercel.app/eastside_blood",
+   "detail": "eastside_blood, ranked 550 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://vision-blood-lakeside.vercel.app",
+   "kind": "added",
+   "network": "https://vision-blood-lakeside.vercel.app/lakeside_blood",
+   "detail": "lakeside_blood, ranked 551 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://vision-blood-northgate.vercel.app",
+   "kind": "added",
+   "network": "https://vision-blood-northgate.vercel.app/northgate_blood",
+   "detail": "northgate_blood, ranked 779 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://vision-blood-register.vercel.app",
+   "kind": "added",
+   "network": "https://vision-blood-register.vercel.app/register_blood",
+   "detail": "register_blood, ranked 777 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://vision-blood-riverside.vercel.app",
+   "kind": "added",
+   "network": "https://vision-blood-riverside.vercel.app/riverside_blood",
+   "detail": "riverside_blood, ranked 778 of 810"
+  },
+  {
+   "date": "2026-12-30",
+   "origin": "https://voxvow.github.io",
+   "kind": "added",
+   "network": "https://voxvow.github.io/voxvow_creator",
+   "detail": "voxvow_creator, ranked 463 of 810"
+  },
   {
    "date": "2026-12-29",
    "origin": "https://a-hundred.like-you.workers.dev",
