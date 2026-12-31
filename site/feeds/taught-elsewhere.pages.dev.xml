@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/taught-elsewhere.pages.dev.xml</id>
+  <title>Rayo: changes for https://taught-elsewhere.pages.dev</title>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/taught-elsewhere.pages.dev.xml"/>
+  <link href="https://taught-elsewhere.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/taught-elsewhere.pages.dev.xml#2026-12-31-added-https://taught-elsewhere.pages.dev/reading_room</id>
+    <title>Added to Rayo: https://taught-elsewhere.pages.dev</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://taught-elsewhere.pages.dev/reading_room"/>
+    <summary>reading_room, ranked 725 of 924</summary>
+  </entry>
+</feed>

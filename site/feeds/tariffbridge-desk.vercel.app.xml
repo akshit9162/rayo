@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/tariffbridge-desk.vercel.app.xml</id>
+  <title>Rayo: changes for https://tariffbridge-desk.vercel.app</title>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/tariffbridge-desk.vercel.app.xml"/>
+  <link href="https://tariffbridge-desk.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/tariffbridge-desk.vercel.app.xml#2026-12-31-added-https://tariffbridge-desk.vercel.app/tariff_bridge</id>
+    <title>Added to Rayo: https://tariffbridge-desk.vercel.app</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://tariffbridge-desk.vercel.app/tariff_bridge"/>
+    <summary>tariff_bridge, ranked 481 of 924</summary>
+  </entry>
+</feed>

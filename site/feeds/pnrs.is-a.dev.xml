@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml</id>
+  <title>Rayo: changes for https://pnrs.is-a.dev</title>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml"/>
+  <link href="https://pnrs.is-a.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml#2026-12-31-added-https://pnrs.is-a.dev/alpine/alpinetrail_guide</id>
+    <title>Added to Rayo: https://pnrs.is-a.dev</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://pnrs.is-a.dev/alpine/alpinetrail_guide"/>
+    <summary>alpinetrail_guide, ranked 111 of 924</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml#2026-12-31-added-https://pnrs.is-a.dev/insurance/travelshield_underwriter</id>
+    <title>Added to Rayo: https://pnrs.is-a.dev</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://pnrs.is-a.dev/insurance/travelshield_underwriter"/>
+    <summary>travelshield_underwriter, ranked 112 of 924</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml#2026-12-31-added-https://pnrs.is-a.dev/luggage/luggagefly_courier</id>
+    <title>Added to Rayo: https://pnrs.is-a.dev</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://pnrs.is-a.dev/luggage/luggagefly_courier"/>
+    <summary>luggagefly_courier, ranked 113 of 924</summary>
+  </entry>
+</feed>

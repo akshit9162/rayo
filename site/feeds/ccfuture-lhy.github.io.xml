@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/ccfuture-lhy.github.io.xml</id>
+  <title>Rayo: changes for https://ccfuture-lhy.github.io</title>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/ccfuture-lhy.github.io.xml"/>
+  <link href="https://ccfuture-lhy.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ccfuture-lhy.github.io.xml#2026-12-31-added-https://ccfuture-lhy.github.io/landed-desk/landed_desk</id>
+    <title>Added to Rayo: https://ccfuture-lhy.github.io</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://ccfuture-lhy.github.io/landed-desk/landed_desk"/>
+    <summary>landed_desk, ranked 476 of 924</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ccfuture-lhy.github.io.xml#2026-12-31-added-https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse</id>
+    <title>Added to Rayo: https://ccfuture-lhy.github.io</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse"/>
+    <summary>tariff_pulse, ranked 450 of 924</summary>
+  </entry>
+</feed>

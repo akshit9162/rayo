@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/reproweb-agent.vercel.app.xml</id>
+  <title>Rayo: changes for https://reproweb-agent.vercel.app</title>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/reproweb-agent.vercel.app.xml"/>
+  <link href="https://reproweb-agent.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/reproweb-agent.vercel.app.xml#2026-12-31-added-https://reproweb-agent.vercel.app/peers/remediation-advisor/remediation_advisor</id>
+    <title>Added to Rayo: https://reproweb-agent.vercel.app</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://reproweb-agent.vercel.app/peers/remediation-advisor/remediation_advisor"/>
+    <summary>remediation_advisor, ranked 732 of 924</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/reproweb-agent.vercel.app.xml#2026-12-31-added-https://reproweb-agent.vercel.app/reproweb</id>
+    <title>Added to Rayo: https://reproweb-agent.vercel.app</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://reproweb-agent.vercel.app/reproweb"/>
+    <summary>reproweb, ranked 703 of 924</summary>
+  </entry>
+</feed>

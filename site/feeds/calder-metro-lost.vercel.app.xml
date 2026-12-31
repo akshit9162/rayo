@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/calder-metro-lost.vercel.app.xml</id>
   <title>Rayo: changes for https://calder-metro-lost.vercel.app</title>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/calder-metro-lost.vercel.app.xml"/>
   <link href="https://calder-metro-lost.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/calder-metro-lost.vercel.app.xml#2026-12-31-permission-widened-https://calder-metro-lost.vercel.app/calder_metro_desk</id>
+    <title>Can do more: https://calder-metro-lost.vercel.app</title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://calder-metro-lost.vercel.app/calder_metro_desk"/>
+    <summary>its shared actions can be read again: cannot-undo actions claim_item</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/calder-metro-lost.vercel.app.xml#2026-12-24-added-https://calder-metro-lost.vercel.app/calder_metro_desk</id>
     <title>Added to Rayo: https://calder-metro-lost.vercel.app</title>

@@ -1,6 +1,832 @@
 {
- "updated": "2026-12-30T10:52:21.310Z",
+ "updated": "2026-12-31T11:06:34.453Z",
  "events": [
+  {
+   "date": "2026-12-31",
+   "origin": "https://bavaria-1889-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://bavaria-1889-schoolbook.pages.dev/bavaria_1889",
+   "detail": "bavaria_1889, ranked 717 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://bell-and-daughters.prairie-shops.workers.dev",
+   "kind": "added",
+   "network": "https://bell-and-daughters.prairie-shops.workers.dev/bell_counter",
+   "detail": "bell_counter, ranked 359 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://bengal-1896-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://bengal-1896-schoolbook.pages.dev/bengal_1896",
+   "detail": "bengal_1896, ranked 718 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://bluecab-lost.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://bluecab-lost.vercel.app/bluecab_desk",
+   "detail": "its shared actions can be read again: cannot-undo actions claim_item"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://calder-airport-lost.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://calder-airport-lost.vercel.app/calder_airport_desk",
+   "detail": "its shared actions can be read again: cannot-undo actions claim_item"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://calder-metro-lost.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://calder-metro-lost.vercel.app/calder_metro_desk",
+   "detail": "its shared actions can be read again: cannot-undo actions claim_item"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://caremesh-clinic-dusky.vercel.app",
+   "kind": "added",
+   "network": "https://caremesh-clinic-dusky.vercel.app/caremesh_clinic",
+   "detail": "caremesh_clinic, ranked 656 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://ccfuture-lhy.github.io",
+   "kind": "added",
+   "network": "https://ccfuture-lhy.github.io/landed-desk/landed_desk",
+   "detail": "landed_desk, ranked 476 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://ccfuture-lhy.github.io",
+   "kind": "added",
+   "network": "https://ccfuture-lhy.github.io/tariff-pulse/tariff_pulse",
+   "detail": "tariff_pulse, ranked 450 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://clearport-customs-desk.pinnaclefi-app.workers.dev",
+   "kind": "added",
+   "network": "https://clearport-customs-desk.pinnaclefi-app.workers.dev/clearport_desk",
+   "detail": "clearport_desk, ranked 360 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://cottonwood-foods.prairie-shops.workers.dev",
+   "kind": "added",
+   "network": "https://cottonwood-foods.prairie-shops.workers.dev/cottonwood_counter",
+   "detail": "cottonwood_counter, ranked 785 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://duty-rules-oracle-desk.vercel.app",
+   "kind": "added",
+   "network": "https://duty-rules-oracle-desk.vercel.app/duty_rules_oracle",
+   "detail": "duty_rules_oracle, ranked 451 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://england-1911-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://england-1911-schoolbook.pages.dev/england_1911",
+   "detail": "england_1911, ranked 891 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://fieldsense-mesh-agronomy.pages.dev",
+   "kind": "added",
+   "network": "https://fieldsense-mesh-agronomy.pages.dev/agronomy_peer",
+   "detail": "agronomy_peer, ranked 520 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://fieldsense-mesh-coop.pages.dev",
+   "kind": "added",
+   "network": "https://fieldsense-mesh-coop.pages.dev/coop_peer",
+   "detail": "coop_peer, ranked 282 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://fieldsense-mesh-hub.pages.dev",
+   "kind": "added",
+   "network": "https://fieldsense-mesh-hub.pages.dev/fieldsense_hub",
+   "detail": "fieldsense_hub, ranked 682 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://fieldsense-mesh-outbreak.pages.dev",
+   "kind": "added",
+   "network": "https://fieldsense-mesh-outbreak.pages.dev/outbreak_peer",
+   "detail": "outbreak_peer, ranked 283 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://france-1913-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://france-1913-schoolbook.pages.dev/france_1913",
+   "detail": "france_1913, ranked 719 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://harborcare-pharmacy.vercel.app",
+   "kind": "added",
+   "network": "https://harborcare-pharmacy.vercel.app/harborcare_pharmacy",
+   "detail": "harborcare_pharmacy, ranked 202 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://ireland-1910-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://ireland-1910-schoolbook.pages.dev/ireland_1910",
+   "detail": "ireland_1910, ranked 892 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://kkhomej33-netizen.github.io",
+   "kind": "added",
+   "network": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/noctua_opengtm_hub",
+   "detail": "noctua_opengtm_hub, ranked 233 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://kkhomej33-netizen.github.io",
+   "kind": "added",
+   "network": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/nodes/app-pulse/noctua_app_pulse",
+   "detail": "noctua_app_pulse, ranked 231 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://kkhomej33-netizen.github.io",
+   "kind": "added",
+   "network": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/nodes/hiring-oracle/noctua_hiring_oracle",
+   "detail": "noctua_hiring_oracle, ranked 474 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://kkhomej33-netizen.github.io",
+   "kind": "added",
+   "network": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/nodes/store-radar/noctua_store_radar",
+   "detail": "noctua_store_radar, ranked 475 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://mexico-1922-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://mexico-1922-schoolbook.pages.dev/mexico_1922",
+   "detail": "mexico_1922, ranked 721 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://nachont.github.io",
+   "kind": "added",
+   "network": "https://nachont.github.io/queryguard-agentic/queryguard",
+   "detail": "queryguard, ranked 658 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://ontario-1910-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://ontario-1910-schoolbook.pages.dev/ontario_1910",
+   "detail": "ontario_1910, ranked 893 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-abbeyriver.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-abbeyriver.somarajuramprasadie.workers.dev/abbeyriver_desk",
+   "detail": "abbeyriver_desk, ranked 288 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-ballinacurra.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-ballinacurra.somarajuramprasadie.workers.dev/ballinacurra_desk",
+   "detail": "ballinacurra_desk, ranked 771 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-curragower.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-curragower.somarajuramprasadie.workers.dev/curragower_desk",
+   "detail": "curragower_desk, ranked 772 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-danforth.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-danforth.somarajuramprasadie.workers.dev/danforth_desk",
+   "detail": "danforth_desk, ranked 773 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-kirkstall.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-kirkstall.somarajuramprasadie.workers.dev/kirkstall_desk",
+   "detail": "kirkstall_desk, ranked 774 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-mungretgate.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-mungretgate.somarajuramprasadie.workers.dev/mungretgate_desk",
+   "detail": "mungretgate_desk, ranked 775 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist-riverway.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist-riverway.somarajuramprasadie.workers.dev/riverway_desk",
+   "detail": "riverway_desk, ranked 776 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://openlist.somarajuramprasadie.workers.dev",
+   "kind": "added",
+   "network": "https://openlist.somarajuramprasadie.workers.dev/openlist_guide",
+   "detail": "openlist_guide, ranked 534 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-australia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-australia.vercel.app/australia_desk",
+   "detail": "australia_desk, ranked 573 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-china.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-china.vercel.app/china_desk",
+   "detail": "china_desk, ranked 574 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-egypt.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-egypt.vercel.app/egypt_desk",
+   "detail": "egypt_desk, ranked 831 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-ethiopia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-ethiopia.vercel.app/ethiopia_desk",
+   "detail": "ethiopia_desk, ranked 832 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-finland.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-finland.vercel.app/finland_desk",
+   "detail": "finland_desk, ranked 833 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-georgia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-georgia.vercel.app/georgia_desk",
+   "detail": "georgia_desk, ranked 834 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-ghana.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-ghana.vercel.app/ghana_desk",
+   "detail": "ghana_desk, ranked 835 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-hong-kong.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-hong-kong.vercel.app/hong_kong_desk",
+   "detail": "hong_kong_desk, ranked 836 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-iceland.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-iceland.vercel.app/iceland_desk",
+   "detail": "iceland_desk, ranked 837 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-india.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-india.vercel.app/india_desk",
+   "detail": "india_desk, ranked 838 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-indonesia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-indonesia.vercel.app/indonesia_desk",
+   "detail": "indonesia_desk, ranked 839 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-ireland.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-ireland.vercel.app/ireland_desk",
+   "detail": "ireland_desk, ranked 840 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-italy.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-italy.vercel.app/italy_desk",
+   "detail": "italy_desk, ranked 841 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-japan.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-japan.vercel.app/japan_desk",
+   "detail": "japan_desk, ranked 842 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-kenya.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-kenya.vercel.app/kenya_desk",
+   "detail": "kenya_desk, ranked 843 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-malaysia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-malaysia.vercel.app/malaysia_desk",
+   "detail": "malaysia_desk, ranked 844 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-mauritius.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-mauritius.vercel.app/mauritius_desk",
+   "detail": "mauritius_desk, ranked 845 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-mexico.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-mexico.vercel.app/mexico_desk",
+   "detail": "mexico_desk, ranked 846 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-morocco.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-morocco.vercel.app/morocco_desk",
+   "detail": "morocco_desk, ranked 847 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-new-zealand.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-new-zealand.vercel.app/new_zealand_desk",
+   "detail": "new_zealand_desk, ranked 848 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-nigeria.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-nigeria.vercel.app/nigeria_desk",
+   "detail": "nigeria_desk, ranked 849 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-philippines.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-philippines.vercel.app/philippines_desk",
+   "detail": "philippines_desk, ranked 850 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-poland.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-poland.vercel.app/poland_desk",
+   "detail": "poland_desk, ranked 851 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-qatar.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-qatar.vercel.app/qatar_desk",
+   "detail": "qatar_desk, ranked 852 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-rwanda.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-rwanda.vercel.app/rwanda_desk",
+   "detail": "rwanda_desk, ranked 853 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-saudi-arabia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-saudi-arabia.vercel.app/saudi_arabia_desk",
+   "detail": "saudi_arabia_desk, ranked 854 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-senegal.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-senegal.vercel.app/senegal_desk",
+   "detail": "senegal_desk, ranked 855 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-singapore.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-singapore.vercel.app/singapore_desk",
+   "detail": "singapore_desk, ranked 856 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-south-africa.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-south-africa.vercel.app/south_africa_desk",
+   "detail": "south_africa_desk, ranked 857 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-south-korea.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-south-korea.vercel.app/south_korea_desk",
+   "detail": "south_korea_desk, ranked 858 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-switzerland.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-switzerland.vercel.app/switzerland_desk",
+   "detail": "switzerland_desk, ranked 859 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-taiwan.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-taiwan.vercel.app/taiwan_desk",
+   "detail": "taiwan_desk, ranked 860 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-tanzania.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-tanzania.vercel.app/tanzania_desk",
+   "detail": "tanzania_desk, ranked 861 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-thailand.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-thailand.vercel.app/thailand_desk",
+   "detail": "thailand_desk, ranked 862 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-tunisia.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-tunisia.vercel.app/tunisia_desk",
+   "detail": "tunisia_desk, ranked 863 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-turkiye.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-turkiye.vercel.app/turkiye_desk",
+   "detail": "turkiye_desk, ranked 864 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-uae.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-uae.vercel.app/uae_desk",
+   "detail": "uae_desk, ranked 865 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-united-kingdom.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-united-kingdom.vercel.app/united_kingdom_desk",
+   "detail": "united_kingdom_desk, ranked 866 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-united-states.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-united-states.vercel.app/united_states_desk",
+   "detail": "united_states_desk, ranked 867 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot-vietnam.vercel.app",
+   "kind": "added",
+   "network": "https://packornot-vietnam.vercel.app/vietnam_desk",
+   "detail": "vietnam_desk, ranked 868 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://packornot.vercel.app",
+   "kind": "added",
+   "network": "https://packornot.vercel.app/bag_check",
+   "detail": "bag_check, ranked 702 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://paper-stock-finder.pages.dev",
+   "kind": "added",
+   "network": "https://paper-stock-finder.pages.dev/paper_stock_finder",
+   "detail": "paper_stock_finder, ranked 684 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://plum-hollow.prairie-shops.workers.dev",
+   "kind": "added",
+   "network": "https://plum-hollow.prairie-shops.workers.dev/plum_counter",
+   "detail": "plum_counter, ranked 787 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://pnrs.is-a.dev",
+   "kind": "added",
+   "network": "https://pnrs.is-a.dev/alpine/alpinetrail_guide",
+   "detail": "alpinetrail_guide, ranked 111 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://pnrs.is-a.dev",
+   "kind": "added",
+   "network": "https://pnrs.is-a.dev/insurance/travelshield_underwriter",
+   "detail": "travelshield_underwriter, ranked 112 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://pnrs.is-a.dev",
+   "kind": "added",
+   "network": "https://pnrs.is-a.dev/luggage/luggagefly_courier",
+   "detail": "luggagefly_courier, ranked 113 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://quebec-1916-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://quebec-1916-schoolbook.pages.dev/quebec_1916",
+   "detail": "quebec_1916, ranked 722 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-berlin.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-berlin.pages.dev/berlin_desk",
+   "detail": "berlin_desk, ranked 723 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-chicago.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-chicago.pages.dev/chicago_desk",
+   "detail": "chicago_desk, ranked 894 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-copenhagen.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-copenhagen.pages.dev/copenhagen_desk",
+   "detail": "copenhagen_desk, ranked 895 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-fort-worth.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-fort-worth.pages.dev/fort_worth_desk",
+   "detail": "fort_worth_desk, ranked 896 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-lisbon.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-lisbon.pages.dev/lisbon_desk",
+   "detail": "lisbon_desk, ranked 897 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-london.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-london.pages.dev/london_desk",
+   "detail": "london_desk, ranked 898 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-los-angeles.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-los-angeles.pages.dev/los_angeles_desk",
+   "detail": "los_angeles_desk, ranked 899 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-madrid.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-madrid.pages.dev/madrid_desk",
+   "detail": "madrid_desk, ranked 900 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-milan.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-milan.pages.dev/milan_desk",
+   "detail": "milan_desk, ranked 901 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-naples.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-naples.pages.dev/naples_desk",
+   "detail": "naples_desk, ranked 902 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-new-haven.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-new-haven.pages.dev/new_haven_desk",
+   "detail": "new_haven_desk, ranked 903 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-new-york-frick.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-new-york-frick.pages.dev/new_york_frick_desk",
+   "detail": "new_york_frick_desk, ranked 904 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-new-york-met.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-new-york-met.pages.dev/new_york_met_desk",
+   "detail": "new_york_met_desk, ranked 905 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-paris.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-paris.pages.dev/paris_desk",
+   "detail": "paris_desk, ranked 906 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-pisa.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-pisa.pages.dev/pisa_desk",
+   "detail": "pisa_desk, ranked 907 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-portland.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-portland.pages.dev/portland_desk",
+   "detail": "portland_desk, ranked 908 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-raleigh.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-raleigh.pages.dev/raleigh_desk",
+   "detail": "raleigh_desk, ranked 909 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-rotterdam.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-rotterdam.pages.dev/rotterdam_desk",
+   "detail": "rotterdam_desk, ranked 910 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-siena.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-siena.pages.dev/siena_desk",
+   "detail": "siena_desk, ranked 911 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-venice.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-venice.pages.dev/venice_desk",
+   "detail": "venice_desk, ranked 912 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined-washington.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined-washington.pages.dev/washington_desk",
+   "detail": "washington_desk, ranked 913 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://rejoined.pages.dev",
+   "kind": "added",
+   "network": "https://rejoined.pages.dev/restoration_studio",
+   "detail": "restoration_studio, ranked 724 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://reproweb-agent.vercel.app",
+   "kind": "added",
+   "network": "https://reproweb-agent.vercel.app/peers/remediation-advisor/remediation_advisor",
+   "detail": "remediation_advisor, ranked 732 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://reproweb-agent.vercel.app",
+   "kind": "added",
+   "network": "https://reproweb-agent.vercel.app/reproweb",
+   "detail": "reproweb, ranked 703 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://riverside-stadium-lost.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://riverside-stadium-lost.vercel.app/riverside_stadium_desk",
+   "detail": "its shared actions can be read again: cannot-undo actions claim_item"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://same-truck.prairie-shops.workers.dev",
+   "kind": "added",
+   "network": "https://same-truck.prairie-shops.workers.dev/same_truck",
+   "detail": "same_truck, ranked 564 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://tansy-corner.prairie-shops.workers.dev",
+   "kind": "added",
+   "network": "https://tansy-corner.prairie-shops.workers.dev/tansy_counter",
+   "detail": "tansy_counter, ranked 789 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://tariffbeacon-rules-peer.pinnaclefi-app.workers.dev",
+   "kind": "added",
+   "network": "https://tariffbeacon-rules-peer.pinnaclefi-app.workers.dev/tariff_beacon",
+   "detail": "tariff_beacon, ranked 184 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://tariffbridge-desk.vercel.app",
+   "kind": "added",
+   "network": "https://tariffbridge-desk.vercel.app/tariff_bridge",
+   "detail": "tariff_bridge, ranked 481 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://taught-elsewhere.pages.dev",
+   "kind": "added",
+   "network": "https://taught-elsewhere.pages.dev/reading_room",
+   "detail": "reading_room, ranked 725 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://trust-hub-llm.2738777.workers.dev",
+   "kind": "added",
+   "network": "https://trust-hub-llm.2738777.workers.dev/courier_desk_tampered/courier_desk_tampered",
+   "detail": "courier_desk_tampered, ranked 756 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://trust-hub-llm.2738777.workers.dev",
+   "kind": "added",
+   "network": "https://trust-hub-llm.2738777.workers.dev/courier_desk/courier_desk",
+   "detail": "courier_desk, ranked 757 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://usa-1922-schoolbook.pages.dev",
+   "kind": "added",
+   "network": "https://usa-1922-schoolbook.pages.dev/usa_1922",
+   "detail": "usa_1922, ranked 914 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://verdict-closing-1096516352309.us-east4.run.app",
+   "kind": "added",
+   "network": "https://verdict-closing-1096516352309.us-east4.run.app/agent/verdict_closing_desk",
+   "detail": "verdict_closing_desk, ranked 570 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://verdict-insurer-1096516352309.us-east4.run.app",
+   "kind": "added",
+   "network": "https://verdict-insurer-1096516352309.us-east4.run.app/hazard_insurance_desk",
+   "detail": "hazard_insurance_desk, ranked 83 of 924"
+  },
+  {
+   "date": "2026-12-31",
+   "origin": "https://verdict-title-1096516352309.us-east4.run.app",
+   "kind": "added",
+   "network": "https://verdict-title-1096516352309.us-east4.run.app/title_escrow_desk",
+   "detail": "title_escrow_desk, ranked 744 of 924"
+  },
   {
    "date": "2026-12-30",
    "origin": "https://agent.zelvoraq.com",
