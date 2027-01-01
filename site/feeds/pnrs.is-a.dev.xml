@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml</id>
   <title>Rayo: changes for https://pnrs.is-a.dev</title>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml"/>
   <link href="https://pnrs.is-a.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml#2027-01-01-permission-widened-https://pnrs.is-a.dev/tripsteward/tripsteward_concierge</id>
+    <title>Can do more: https://pnrs.is-a.dev</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link href="https://pnrs.is-a.dev/tripsteward/tripsteward_concierge"/>
+    <summary>now contacts agent-atlas-phi.vercel.app, ashurahen123.github.io, flightrights-desk.bedir-ai.workers.dev, lingo-bridge-271272218381.us-central1.run.app, montbaga.github.io, promptbiblejp.github.io</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/pnrs.is-a.dev.xml#2026-12-31-added-https://pnrs.is-a.dev/alpine/alpinetrail_guide</id>
     <title>Added to Rayo: https://pnrs.is-a.dev</title>

@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/symbiomesh-freight.vercel.app.xml</id>
   <title>Rayo: changes for https://symbiomesh-freight.vercel.app</title>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/symbiomesh-freight.vercel.app.xml"/>
   <link href="https://symbiomesh-freight.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/symbiomesh-freight.vercel.app.xml#2027-01-01-permission-widened-https://symbiomesh-freight.vercel.app/verdehaul_green_freight</id>
+    <title>Can do more: https://symbiomesh-freight.vercel.app</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link href="https://symbiomesh-freight.vercel.app/verdehaul_green_freight"/>
+    <summary>now contacts foxapis.com, gridshift-desk-262249810904.us-central1.run.app</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/symbiomesh-freight.vercel.app.xml#2026-12-30-added-https://symbiomesh-freight.vercel.app/verdehaul_green_freight</id>
     <title>Added to Rayo: https://symbiomesh-freight.vercel.app</title>

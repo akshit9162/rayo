@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/credence.davidpacheco.me.xml</id>
   <title>Rayo: changes for https://credence.davidpacheco.me</title>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/credence.davidpacheco.me.xml"/>
   <link href="https://credence.davidpacheco.me"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/credence.davidpacheco.me.xml#2027-01-01-permission-widened-https://credence.davidpacheco.me/credence</id>
+    <title>Can do more: https://credence.davidpacheco.me</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link href="https://credence.davidpacheco.me/credence"/>
+    <summary>now contacts agent-atlas-phi.vercel.app, ninety-minutes-nyc.pages.dev, still-serving-nyc.pages.dev, the-understudy-nyc.pages.dev</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/credence.davidpacheco.me.xml#2027-01-01-permission-widened-https://credence.davidpacheco.me/louver</id>
+    <title>Can do more: https://credence.davidpacheco.me</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link href="https://credence.davidpacheco.me/louver"/>
+    <summary>now contacts agent-atlas-phi.vercel.app, ninety-minutes-nyc.pages.dev, still-serving-nyc.pages.dev, the-understudy-nyc.pages.dev</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/credence.davidpacheco.me.xml#2026-12-30-added-https://credence.davidpacheco.me/louver</id>
     <title>Added to Rayo: https://credence.davidpacheco.me</title>

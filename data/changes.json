@@ -1,6 +1,314 @@
 {
- "updated": "2026-12-31T11:06:34.453Z",
+ "updated": "2027-01-01T11:13:24.689Z",
  "events": [
+  {
+   "date": "2027-01-01",
+   "origin": "https://2738777-ai.github.io",
+   "kind": "permission-widened",
+   "network": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
+   "detail": "new cannot-undo action: order_cakes; now contacts montbaga.github.io; its changing actions are now open to any site"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://ablepath-commons.pages.dev",
+   "kind": "added",
+   "network": "https://ablepath-commons.pages.dev/ablepath_commons",
+   "detail": "ablepath_commons, ranked 647 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://ablepath-fund.pages.dev",
+   "kind": "added",
+   "network": "https://ablepath-fund.pages.dev/ablepath_fund",
+   "detail": "ablepath_fund, ranked 738 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://ablepath-hr.pages.dev",
+   "kind": "added",
+   "network": "https://ablepath-hr.pages.dev/ablepath_hr",
+   "detail": "ablepath_hr, ranked 703 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://ablepath-vault.pages.dev",
+   "kind": "added",
+   "network": "https://ablepath-vault.pages.dev/ablepath_vault",
+   "detail": "ablepath_vault, ranked 607 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agent-gate-five.vercel.app",
+   "kind": "added",
+   "network": "https://agent-gate-five.vercel.app/agentgate_auditor",
+   "detail": "agentgate_auditor, ranked 500 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agentic-dictionary.amaphupho.co.za",
+   "kind": "added",
+   "network": "https://agentic-dictionary.amaphupho.co.za/dream_symbol_lexicon",
+   "detail": "dream_symbol_lexicon, ranked 538 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agentic-paper-verifier.pages.dev",
+   "kind": "added",
+   "network": "https://agentic-paper-verifier.pages.dev/paper_verifier",
+   "detail": "paper_verifier, ranked 945 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agentic.amaphupho.co.za",
+   "kind": "added",
+   "network": "https://agentic.amaphupho.co.za/agentic/amaphupho",
+   "detail": "amaphupho, ranked 705 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agentquest-agentic-web.pages.dev",
+   "kind": "added",
+   "network": "https://agentquest-agentic-web.pages.dev/agentquest_passport",
+   "detail": "agentquest_passport, ranked 706 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://apv-methods-critic.pages.dev",
+   "kind": "added",
+   "network": "https://apv-methods-critic.pages.dev/methods_critic",
+   "detail": "methods_critic, ranked 737 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://ashurahen123.github.io",
+   "kind": "added",
+   "network": "https://ashurahen123.github.io/allergylens-desk/allergylens_desk",
+   "detail": "allergylens_desk, ranked 364 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://broomwagon.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://broomwagon.pages.dev/broomwagon",
+   "detail": "now contacts ask-the-house.vercel.app"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://chemformula-12-368646961693.asia-southeast1.run.app",
+   "kind": "added",
+   "network": "https://chemformula-12-368646961693.asia-southeast1.run.app/ChemFormula_12_STEM_Network",
+   "detail": "ChemFormula_12_STEM_Network, ranked 292 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://civic-bridge-bank-fraud-desk.vercel.app",
+   "kind": "added",
+   "network": "https://civic-bridge-bank-fraud-desk.vercel.app/bank_fraud_desk",
+   "detail": "bank_fraud_desk, ranked 496 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://civic-bridge-cybercrime-desk.vercel.app",
+   "kind": "added",
+   "network": "https://civic-bridge-cybercrime-desk.vercel.app/cybercrime_desk",
+   "detail": "cybercrime_desk, ranked 824 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://civic-bridge-fawn.vercel.app",
+   "kind": "added",
+   "network": "https://civic-bridge-fawn.vercel.app/civic_bridge",
+   "detail": "civic_bridge, ranked 684 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://civic-bridge-general-police-desk.vercel.app",
+   "kind": "added",
+   "network": "https://civic-bridge-general-police-desk.vercel.app/general_police_desk",
+   "detail": "general_police_desk, ranked 682 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://coldrelay-desk.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "detail": "now contacts recalldesk-webin.pages.dev"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://credence.davidpacheco.me",
+   "kind": "permission-widened",
+   "network": "https://credence.davidpacheco.me/credence",
+   "detail": "now contacts agent-atlas-phi.vercel.app, ninety-minutes-nyc.pages.dev, still-serving-nyc.pages.dev, the-understudy-nyc.pages.dev"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://credence.davidpacheco.me",
+   "kind": "permission-widened",
+   "network": "https://credence.davidpacheco.me/louver",
+   "detail": "now contacts agent-atlas-phi.vercel.app, ninety-minutes-nyc.pages.dev, still-serving-nyc.pages.dev, the-understudy-nyc.pages.dev"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://faint-signal.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://faint-signal.vercel.app/faint_signal",
+   "detail": "now contacts ngominhtam1998.github.io, taffy92.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://fineprint-desk.pages.dev",
+   "kind": "added",
+   "network": "https://fineprint-desk.pages.dev/fineprint_desk",
+   "detail": "fineprint_desk, ranked 545 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://glassbox.kittenlabs.dev",
+   "kind": "permission-widened",
+   "network": "https://glassbox.kittenlabs.dev/glassbox_auditor",
+   "detail": "now contacts agent-atlas-phi.vercel.app, factgate.vercel.app, kaushik-srinivasan.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://kangmin-dev.github.io",
+   "kind": "added",
+   "network": "https://kangmin-dev.github.io/crosscart-agentic-web/handok_craft",
+   "detail": "handok_craft, ranked 502 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://liren1011.github.io",
+   "kind": "added",
+   "network": "https://liren1011.github.io/subshield-desk/subshield_desk",
+   "detail": "subshield_desk, ranked 503 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://louver.davidpacheco.me",
+   "kind": "permission-widened",
+   "network": "https://louver.davidpacheco.me/louver",
+   "detail": "now contacts agent-atlas-phi.vercel.app, ninety-minutes-nyc.pages.dev, still-serving-nyc.pages.dev, the-understudy-nyc.pages.dev"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://mathlab-12-368646961693.asia-southeast1.run.app",
+   "kind": "added",
+   "network": "https://mathlab-12-368646961693.asia-southeast1.run.app/MathLab_12_STEM_Network",
+   "detail": "MathLab_12_STEM_Network, ranked 294 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://methakon.github.io",
+   "kind": "added",
+   "network": "https://methakon.github.io/agentic-quant/quant_desk",
+   "detail": "quant_desk, ranked 504 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://only-these-seconds.web.app",
+   "kind": "added",
+   "network": "https://only-these-seconds.web.app/narrator_vault",
+   "detail": "narrator_vault, ranked 686 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://openbrief-desk.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://openbrief-desk.vercel.app/brief_desk",
+   "detail": "now contacts montbaga.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://pnrs.is-a.dev",
+   "kind": "permission-widened",
+   "network": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+   "detail": "now contacts agent-atlas-phi.vercel.app, ashurahen123.github.io, flightrights-desk.bedir-ai.workers.dev, lingo-bridge-271272218381.us-central1.run.app, montbaga.github.io, promptbiblejp.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://recalldesk-webin.pages.dev",
+   "kind": "added",
+   "network": "https://recalldesk-webin.pages.dev/recall_desk",
+   "detail": "recall_desk, ranked 702 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://revoka.revokaopenagent.workers.dev",
+   "kind": "added",
+   "network": "https://revoka.revokaopenagent.workers.dev/revoka",
+   "detail": "revoka, ranked 296 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://same-truck.prairie-shops.workers.dev",
+   "kind": "permission-widened",
+   "network": "https://same-truck.prairie-shops.workers.dev/same_truck",
+   "detail": "now contacts ashurahen123.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://scenerelay.vercel.app",
+   "kind": "added",
+   "network": "https://scenerelay.vercel.app/scene_network",
+   "detail": "scene_network, ranked 727 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://symbiomesh-freight.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight",
+   "detail": "now contacts foxapis.com, gridshift-desk-262249810904.us-central1.run.app"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://symbiomesh-plant.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger",
+   "detail": "now contacts agent-atlas-phi.vercel.app, foxapis.com, gridshift-desk-262249810904.us-central1.run.app, montbaga.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://symbiomesh-valorizer.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub",
+   "detail": "now contacts gridshift-desk-262249810904.us-central1.run.app, montbaga.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://tally-shop-one.vercel.app",
+   "kind": "added",
+   "network": "https://tally-shop-one.vercel.app/tally",
+   "detail": "tally, ranked 505 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://vermillion-sawine-952fb0.netlify.app",
+   "kind": "added",
+   "network": "https://vermillion-sawine-952fb0.netlify.app/euroduty_ship",
+   "detail": "euroduty_ship, ranked 534 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://vision-blood-lakeside.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://vision-blood-lakeside.vercel.app/lakeside_blood",
+   "detail": "now contacts montbaga.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://vision-blood-northgate.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://vision-blood-northgate.vercel.app/northgate_blood",
+   "detail": "now contacts montbaga.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://yusufnik.github.io",
+   "kind": "added",
+   "network": "https://yusufnik.github.io/only-these-seconds/harborlight_studio",
+   "detail": "harborlight_studio, ranked 681 of 952"
+  },
   {
    "date": "2026-12-31",
    "origin": "https://bavaria-1889-schoolbook.pages.dev",
