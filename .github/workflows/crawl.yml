@@ -68,7 +68,7 @@ jobs:
           status=0
           node bin/outreach.mjs --upstream "$RUNNER_TEMP/upstream" --send 15 || status=$?
           git add data/outreach.json
-          git diff --cached --quiet || { git commit -m "Outreach $(date -u +%F)" && git pull --rebase -q && git push; }
+          git diff --cached --quiet || { git commit -m "Outreach $(date -u +%F)" && git pull --rebase --autostash -q && git push; }
           exit $status
 
   build:
