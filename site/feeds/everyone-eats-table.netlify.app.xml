@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/everyone-eats-table.netlify.app.xml</id>
+  <title>Rayo: changes for https://everyone-eats-table.netlify.app</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/everyone-eats-table.netlify.app.xml"/>
+  <link href="https://everyone-eats-table.netlify.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/everyone-eats-table.netlify.app.xml#2027-01-01-added-https://everyone-eats-table.netlify.app/everyone_eats</id>
+    <title>Added to Rayo: https://everyone-eats-table.netlify.app</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link href="https://everyone-eats-table.netlify.app/everyone_eats"/>
+    <summary>everyone_eats, ranked 562 of 982</summary>
+  </entry>
+</feed>

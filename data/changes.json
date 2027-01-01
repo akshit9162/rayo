@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:13:24.689Z",
+ "updated": "2027-01-01T12:18:52.299Z",
  "events": [
   {
    "date": "2027-01-01",
@@ -45,6 +45,13 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://agenthub-ai-phi.vercel.app",
+   "kind": "added",
+   "network": "https://agenthub-ai-phi.vercel.app/agenthub",
+   "detail": "agenthub, ranked 502 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://agentic-dictionary.amaphupho.co.za",
    "kind": "added",
    "network": "https://agentic-dictionary.amaphupho.co.za/dream_symbol_lexicon",
@@ -59,6 +66,13 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://agentic-web-entries.vercel.app",
+   "kind": "added",
+   "network": "https://agentic-web-entries.vercel.app/first-day-yours/first_day_yours",
+   "detail": "first_day_yours, ranked 503 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://agentic.amaphupho.co.za",
    "kind": "added",
    "network": "https://agentic.amaphupho.co.za/agentic/amaphupho",
@@ -66,10 +80,52 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://agentlens-murex.vercel.app",
+   "kind": "added",
+   "network": "https://agentlens-murex.vercel.app/agentlens_mesh",
+   "detail": "agentlens_mesh, ranked 504 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://agentquest-agentic-web.pages.dev",
    "kind": "added",
    "network": "https://agentquest-agentic-web.pages.dev/agentquest_passport",
    "detail": "agentquest_passport, ranked 706 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agentroot.yuulur.workers.dev",
+   "kind": "added",
+   "network": "https://agentroot.yuulur.workers.dev/agentroot",
+   "detail": "agentroot, ranked 555 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://agenttrust-desk.vercel.app",
+   "kind": "added",
+   "network": "https://agenttrust-desk.vercel.app/agenttrust_desk",
+   "detail": "agenttrust_desk, ranked 973 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://akshit9162.github.io",
+   "kind": "permission-widened",
+   "network": "https://akshit9162.github.io/rayo/rayo",
+   "detail": "now contacts montbaga.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://andipangeranm142.github.io",
+   "kind": "added",
+   "network": "https://andipangeranm142.github.io/evidence-desk/evidence_desk",
+   "detail": "evidence_desk, ranked 609 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://anilkumarworkhard.github.io",
+   "kind": "added",
+   "network": "https://anilkumarworkhard.github.io/web_application_frontend/hackathons/agent-contract-lab/contract_lab",
+   "detail": "contract_lab, ranked 705 of 982"
   },
   {
    "date": "2027-01-01",
@@ -87,6 +143,13 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://aya71404.github.io",
+   "kind": "added",
+   "network": "https://aya71404.github.io/leaselight-agentic-web/leaselight_desk",
+   "detail": "leaselight_desk, ranked 505 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://broomwagon.pages.dev",
    "kind": "permission-widened",
    "network": "https://broomwagon.pages.dev/broomwagon",
@@ -98,6 +161,13 @@
    "kind": "added",
    "network": "https://chemformula-12-368646961693.asia-southeast1.run.app/ChemFormula_12_STEM_Network",
    "detail": "ChemFormula_12_STEM_Network, ranked 292 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://chuongnt112.github.io",
+   "kind": "added",
+   "network": "https://chuongnt112.github.io/agentic-bounty-mesh/agentic_bounty_mesh",
+   "detail": "agentic_bounty_mesh, ranked 751 of 982"
   },
   {
    "date": "2027-01-01",
@@ -129,6 +199,13 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://civic-impact-grants.pages.dev",
+   "kind": "added",
+   "network": "https://civic-impact-grants.pages.dev/civic_impact_grants",
+   "detail": "civic_impact_grants, ranked 550 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://coldrelay-desk.pages.dev",
    "kind": "permission-widened",
    "network": "https://coldrelay-desk.pages.dev/coldrelay_desk",
@@ -150,6 +227,34 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://degreepath-commons.pages.dev",
+   "kind": "added",
+   "network": "https://degreepath-commons.pages.dev/degreepath_commons",
+   "detail": "degreepath_commons, ranked 559 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://earshot-86l.pages.dev",
+   "kind": "added",
+   "network": "https://earshot-86l.pages.dev/earshot",
+   "detail": "earshot, ranked 561 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://everyone-eats-table.netlify.app",
+   "kind": "added",
+   "network": "https://everyone-eats-table.netlify.app/everyone_eats",
+   "detail": "everyone_eats, ranked 562 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://evidence-gate-oaw.netlify.app",
+   "kind": "added",
+   "network": "https://evidence-gate-oaw.netlify.app/evidence_gate",
+   "detail": "evidence_gate, ranked 822 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://faint-signal.vercel.app",
    "kind": "permission-widened",
    "network": "https://faint-signal.vercel.app/faint_signal",
@@ -164,6 +269,13 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://gepewe1.github.io",
+   "kind": "added",
+   "network": "https://gepewe1.github.io/agentwork-agents/agentwork",
+   "detail": "agentwork, ranked 708 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://glassbox.kittenlabs.dev",
    "kind": "permission-widened",
    "network": "https://glassbox.kittenlabs.dev/glassbox_auditor",
@@ -171,10 +283,38 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://grantmesh-hub.pages.dev",
+   "kind": "added",
+   "network": "https://grantmesh-hub.pages.dev/grantmesh_hub",
+   "detail": "grantmesh_hub, ranked 565 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://hackon-host-desk.tree8727.workers.dev",
+   "kind": "added",
+   "network": "https://hackon-host-desk.tree8727.workers.dev/hackon_host_desk",
+   "detail": "hackon_host_desk, ranked 566 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://houzhongyu.github.io",
+   "kind": "added",
+   "network": "https://houzhongyu.github.io/dutyclear/dutyclear_desk",
+   "detail": "dutyclear_desk, ranked 507 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://kangmin-dev.github.io",
    "kind": "added",
    "network": "https://kangmin-dev.github.io/crosscart-agentic-web/handok_craft",
    "detail": "handok_craft, ranked 502 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://lezimx.github.io",
+   "kind": "added",
+   "network": "https://lezimx.github.io/scamshield-sea/scamshield_sea",
+   "detail": "scamshield_sea, ranked 509 of 982"
   },
   {
    "date": "2027-01-01",
@@ -199,10 +339,73 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://merit-stem-fund.pages.dev",
+   "kind": "added",
+   "network": "https://merit-stem-fund.pages.dev/merit_stem_fund",
+   "detail": "merit_stem_fund, ranked 551 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://methakon.github.io",
    "kind": "added",
    "network": "https://methakon.github.io/agentic-quant/quant_desk",
    "detail": "quant_desk, ranked 504 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://momenshort.github.io",
+   "kind": "added",
+   "network": "https://momenshort.github.io/agentmesh-trust/agentmesh_trust",
+   "detail": "agentmesh_trust, ranked 512 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://momenshort.github.io",
+   "kind": "added",
+   "network": "https://momenshort.github.io/civicmesh-relief/civicmesh_relief",
+   "detail": "civicmesh_relief, ranked 500 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://northquay-podcast.firebaseapp.com",
+   "kind": "added",
+   "network": "https://northquay-podcast.firebaseapp.com/northquay_syndicate",
+   "detail": "northquay_syndicate, ranked 702 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://one-click-itinerary-lantern.publish-dreamtrip.workers.dev",
+   "kind": "added",
+   "network": "https://one-click-itinerary-lantern.publish-dreamtrip.workers.dev/lantern_house",
+   "detail": "lantern_house, ranked 552 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://one-click-itinerary-notes.publish-dreamtrip.workers.dev",
+   "kind": "added",
+   "network": "https://one-click-itinerary-notes.publish-dreamtrip.workers.dev/trail_notes",
+   "detail": "trail_notes, ranked 553 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://one-click-itinerary-tide.publish-dreamtrip.workers.dev",
+   "kind": "added",
+   "network": "https://one-click-itinerary-tide.publish-dreamtrip.workers.dev/tide_and_pine",
+   "detail": "tide_and_pine, ranked 883 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://one-click-itinerary.publish-dreamtrip.workers.dev",
+   "kind": "added",
+   "network": "https://one-click-itinerary.publish-dreamtrip.workers.dev/dreamtrip",
+   "detail": "dreamtrip, ranked 733 of 982"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://only-these-seconds.web.app",
+   "kind": "permission-widened",
+   "network": "https://only-these-seconds.web.app/narrator_vault",
+   "detail": "now contacts northquay-podcast.firebaseapp.com"
   },
   {
    "date": "2027-01-01",
@@ -220,10 +423,24 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://parkdo99.github.io",
+   "kind": "added",
+   "network": "https://parkdo99.github.io/deadline-guardian/deadline_keeper",
+   "detail": "deadline_keeper, ranked 711 of 982"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://pnrs.is-a.dev",
    "kind": "permission-widened",
    "network": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
    "detail": "now contacts agent-atlas-phi.vercel.app, ashurahen123.github.io, flightrights-desk.bedir-ai.workers.dev, lingo-bridge-271272218381.us-central1.run.app, montbaga.github.io, promptbiblejp.github.io"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://qalyp.up.railway.app",
+   "kind": "added",
+   "network": "https://qalyp.up.railway.app/agent/qalyp_citation_desk",
+   "detail": "qalyp_citation_desk, ranked 571 of 982"
   },
   {
    "date": "2027-01-01",
@@ -241,6 +458,13 @@
   },
   {
    "date": "2027-01-01",
+   "origin": "https://rightsmesh-desk.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "detail": "new action that changes things: review_draft_template"
+  },
+  {
+   "date": "2027-01-01",
    "origin": "https://same-truck.prairie-shops.workers.dev",
    "kind": "permission-widened",
    "network": "https://same-truck.prairie-shops.workers.dev/same_truck",
@@ -252,6 +476,13 @@
    "kind": "added",
    "network": "https://scenerelay.vercel.app/scene_network",
    "detail": "scene_network, ranked 727 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://statuteclock-peer.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://statuteclock-peer.vercel.app/statute_clock",
+   "detail": "new action that changes things: review_deadline_watch; now contacts northstar-cloud-lake.vercel.app, velogrid-privacy.vercel.app"
   },
   {
    "date": "2027-01-01",
@@ -308,6 +539,13 @@
    "kind": "added",
    "network": "https://yusufnik.github.io/only-these-seconds/harborlight_studio",
    "detail": "harborlight_studio, ranked 681 of 952"
+  },
+  {
+   "date": "2027-01-01",
+   "origin": "https://yyewan.github.io",
+   "kind": "added",
+   "network": "https://yyewan.github.io/pkgpulse-desk/pkgpulse_desk",
+   "detail": "pkgpulse_desk, ranked 515 of 982"
   },
   {
    "date": "2026-12-31",
