@@ -57,6 +57,8 @@ jobs:
       # and to agentic-web PRs needs a token of the account the notes come from (classic PAT, public_repo
       # scope) in OUTREACH_TOKEN; GITHUB_TOKEN can only write to this repo. Skipped until it is set.
       - name: Write once to owners of new sites
+        # Paused while repeat notes are checked: set the repo variable OUTREACH_PAUSED to anything but 'true' to resume.
+        if: vars.OUTREACH_PAUSED != 'true'
         env:
           GH_TOKEN: ${{ secrets.OUTREACH_TOKEN }}
         run: |
