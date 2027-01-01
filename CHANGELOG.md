@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01
+
+- New: Rayo's assistant can ask Agent Customs (montbaga.github.io/agent-customs) to inspect a network's instructions when the visitor wants a second opinion before using it. The visitor allows each call first.
+- 23 sites from the challenge's Connections Map that no list, pull request or code search had led Rayo to are now in `data/seeds.txt`.
+
 ## 2026-12-26
 
 - New: Rayo's assistant can ask Brief Desk (agenticsystemcore.com/desk) for a passage when the visitor wants to know what a standard says about publishing for agents, or wants a source they can check. Brief Desk checks each passage against its published digest. As with other partner calls, the visitor allows it first (#7).

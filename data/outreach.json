@@ -1827,6 +1827,14 @@
     "https://yachouya.github.io/honest-catalog/peer/"
    ],
    "issue": "https://github.com/Yachouya/honest-catalog/issues/1"
+  },
+  {
+   "to": "gepewe1/agentwork-agents",
+   "date": "2027-01-01",
+   "sites": [
+    "https://gepewe1.github.io/agentwork-agents/"
+   ],
+   "issue": "https://github.com/gepewe1/agentwork-agents/issues/1"
   }
  ]
 }
