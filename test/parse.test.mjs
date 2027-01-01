@@ -76,6 +76,9 @@ test("bridge actions are read from source text, including imported modules", () 
     ["get_restaurant_state", "read"], ["place_order", "irreversible"],
   ]);
   assert.equal(b.publicCallers, false);
+  // The runtime throws on a string and the bridge never starts; in a comment it means nothing.
+  assert.equal(parseBridgeActions(['{ name: "s", effect: "read", callerOrigins: "*" }']).badCallers, true);
+  assert.equal(parseBridgeActions(['// callerOrigins: "*"\n{ name: "s", effect: "read", callerOrigins: ["*"] }']).badCallers, undefined);
   assert.equal(parseBridgeActions(['callerOrigins: ["*"], name: "s", effect: "read"']).publicCallers, true);
   assert.equal(parseBridgeActions(['const EVERY_SITE = ["*"];\n{ name: "s", effect: "read", callerOrigins: EVERY_SITE }']).publicCallers, true);
   assert.equal(parseBridgeActions(['const CALLERS = ["*"];\n{ name: "s", effect: "read", callerOrigins: CALLERS }']).publicCallers, true);

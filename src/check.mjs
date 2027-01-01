@@ -15,6 +15,7 @@ const ADVICE = {
   integrity: (d) => `The declared digest or claim does not hold: ${d}. Publish a fresh digest after each change.`,
   safety: (d) => `Remove text aimed at other agents, rankers or keys: ${d}. It cuts the rank to a third.`,
   live_for_callers: (d) => {
+    if (/fails to start/.test(d)) return `No agent site can reach your actions: a shared action sets callerOrigins to a string, so the runtime throws and your bridge never starts. Write a list, such as callerOrigins: ["*"] for a read of what your public page already shows.`;
     if (/does not answer/.test(d)) return `Other agent sites cannot reach your actions: your manifest names no actions.bridge, or that page never sends the "ready" message the runtime waits for, so each caller waits 10 seconds and then asks its visitor to open a window. Use the standard bridge/action-bridge.html, which loads runtime/action-bridge.js; build_network.mjs copies it.`;
     const pub = `If a read returns only what your public page already shows, such as hours, prices or a menu, its callerOrigins can be "*" so any agent site can call it. Keep exact origins for every other read and for all writes.`;
     return /named sites only/.test(d)

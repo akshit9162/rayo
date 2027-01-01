@@ -218,7 +218,9 @@ export function parseBridgeActions(sources) {
   const callers = [...text.matchAll(/callerOrigins:\s{0,300}([A-Za-z_$][\w$.]*|\[\s{0,300}["']\*["'])/g)].map((m) => m[1].split(".").pop());
   const opensAll = (v) => /^\[\s{0,300}["']\*["']\s{0,300}\]/.test(v) || everySite.has(v.split(".").pop());
   const publicCallers = callers.some((c) => c.startsWith("[") || everySite.has(c)) || callerChoices(text).some(opensAll);
-  return { actions: [...actions.values()], publicCallers, ...(unread && { unread }) };
+  // The runtime refuses a string such as callerOrigins: "*" and the whole bridge fails to start.
+  const badCallers = /(?<![\w$])callerOrigins["'`]?\s{0,300}:\s{0,300}["'`]/.test(maskSource(text));
+  return { actions: [...actions.values()], publicCallers, ...(unread && { unread }), ...(badCallers && { badCallers }) };
 }
 
 /**
