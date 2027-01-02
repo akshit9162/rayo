@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/stackguard.usesitemirror.com.xml</id>
   <title>Rayo: changes for https://stackguard.usesitemirror.com</title>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/stackguard.usesitemirror.com.xml"/>
   <link href="https://stackguard.usesitemirror.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/stackguard.usesitemirror.com.xml#2027-01-02-permission-widened-https://stackguard.usesitemirror.com/stackguard_auditor</id>
+    <title>Can do more: https://stackguard.usesitemirror.com</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://stackguard.usesitemirror.com/stackguard_auditor"/>
+    <summary>now contacts d3c7h3snp0n4hj.cloudfront.net, liren1011.github.io, montbaga.github.io</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/stackguard.usesitemirror.com.xml#2026-12-27-added-https://stackguard.usesitemirror.com/stackguard_auditor</id>
     <title>Added to Rayo: https://stackguard.usesitemirror.com</title>

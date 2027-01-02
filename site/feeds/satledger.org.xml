@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/satledger.org.xml</id>
+  <title>Rayo: changes for https://satledger.org</title>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/satledger.org.xml"/>
+  <link href="https://satledger.org"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/satledger.org.xml#2027-01-02-added-https://satledger.org/buy/satledger</id>
+    <title>Added to Rayo: https://satledger.org</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://satledger.org/buy/satledger"/>
+    <summary>satledger, ranked 524 of 1103</summary>
+  </entry>
+</feed>

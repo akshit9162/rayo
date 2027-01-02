@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/keyrook-labs.github.io.xml</id>
   <title>Rayo: changes for https://keyrook-labs.github.io</title>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/keyrook-labs.github.io.xml"/>
   <link href="https://keyrook-labs.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/keyrook-labs.github.io.xml#2027-01-02-permission-widened-https://keyrook-labs.github.io/beacongrid/beacongrid</id>
+    <title>Can do more: https://keyrook-labs.github.io</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://keyrook-labs.github.io/beacongrid/beacongrid"/>
+    <summary>now contacts harborquote-peer.pages.dev, kaushik-srinivasan.github.io, montbaga.github.io</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/keyrook-labs.github.io.xml#2027-01-02-permission-widened-https://keyrook-labs.github.io/portdesk/portdesk</id>
+    <title>Can do more: https://keyrook-labs.github.io</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://keyrook-labs.github.io/portdesk/portdesk"/>
+    <summary>now contacts mnbvcxzz1375.github.io, tariffbeacon-rules-peer.pinnaclefi-app.workers.dev</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/keyrook-labs.github.io.xml#2026-12-30-added-https://keyrook-labs.github.io/beacongrid/beacongrid</id>
     <title>Added to Rayo: https://keyrook-labs.github.io</title>

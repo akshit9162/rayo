@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/city.ijustus.com.xml</id>
+  <title>Rayo: changes for https://city.ijustus.com</title>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/city.ijustus.com.xml"/>
+  <link href="https://city.ijustus.com"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/city.ijustus.com.xml#2027-01-02-added-https://city.ijustus.com/city_desk</id>
+    <title>Added to Rayo: https://city.ijustus.com</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://city.ijustus.com/city_desk"/>
+    <summary>city_desk, ranked 758 of 1103</summary>
+  </entry>
+</feed>

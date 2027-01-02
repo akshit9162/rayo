@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/nijama.tnjobs.site.xml</id>
   <title>Rayo: changes for https://nijama.tnjobs.site</title>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/nijama.tnjobs.site.xml"/>
   <link href="https://nijama.tnjobs.site"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/nijama.tnjobs.site.xml#2027-01-02-permission-widened-https://nijama.tnjobs.site/nijama</id>
+    <title>Can do more: https://nijama.tnjobs.site</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://nijama.tnjobs.site/nijama"/>
+    <summary>now contacts check-before-you-pay.vercel.app</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/nijama.tnjobs.site.xml#2026-12-20-added-https://nijama.tnjobs.site/nijama</id>
     <title>Added to Rayo: https://nijama.tnjobs.site</title>

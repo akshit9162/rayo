@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/wayfareroasis.org.xml</id>
   <title>Rayo: changes for https://wayfareroasis.org</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/wayfareroasis.org.xml"/>
   <link href="https://wayfareroasis.org"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/wayfareroasis.org.xml#2027-01-02-added-https://wayfareroasis.org/pathfinder_briefdesk</id>
+    <title>Added to Rayo: https://wayfareroasis.org</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://wayfareroasis.org/pathfinder_briefdesk"/>
+    <summary>pathfinder_briefdesk, ranked 697 of 1103</summary>
+  </entry>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/wayfareroasis.org.xml#2027-01-02-permission-widened-https://wayfareroasis.org/wayfarer_oasis</id>
+    <title>Can do more: https://wayfareroasis.org</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://wayfareroasis.org/wayfarer_oasis"/>
+    <summary>now contacts agenticsystemcore.com</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/wayfareroasis.org.xml#2026-12-29-added-https://wayfareroasis.org/wayfarer_oasis</id>
     <title>Added to Rayo: https://wayfareroasis.org</title>

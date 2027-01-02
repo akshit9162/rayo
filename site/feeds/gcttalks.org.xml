@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/gcttalks.org.xml</id>
+  <title>Rayo: changes for https://gcttalks.org</title>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/gcttalks.org.xml"/>
+  <link href="https://gcttalks.org"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/gcttalks.org.xml#2027-01-02-added-https://gcttalks.org/gct_talks</id>
+    <title>Added to Rayo: https://gcttalks.org</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://gcttalks.org/gct_talks"/>
+    <summary>gct_talks, ranked 759 of 1103</summary>
+  </entry>
+</feed>

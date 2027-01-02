@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/lost-end-found.github.io.xml</id>
+  <title>Rayo: changes for https://lost-end-found.github.io</title>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/lost-end-found.github.io.xml"/>
+  <link href="https://lost-end-found.github.io"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/lost-end-found.github.io.xml#2027-01-02-permission-widened-https://lost-end-found.github.io/hiring-radar-europe/hiring_radar</id>
+    <title>Can do more: https://lost-end-found.github.io</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://lost-end-found.github.io/hiring-radar-europe/hiring_radar"/>
+    <summary>now contacts foxapis.com</summary>
+  </entry>
+</feed>

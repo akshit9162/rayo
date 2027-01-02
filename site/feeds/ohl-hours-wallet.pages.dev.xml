@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/ohl-hours-wallet.pages.dev.xml</id>
   <title>Rayo: changes for https://ohl-hours-wallet.pages.dev</title>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/ohl-hours-wallet.pages.dev.xml"/>
   <link href="https://ohl-hours-wallet.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/ohl-hours-wallet.pages.dev.xml#2027-01-02-permission-widened-https://ohl-hours-wallet.pages.dev/hours_wallet</id>
+    <title>Can do more: https://ohl-hours-wallet.pages.dev</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://ohl-hours-wallet.pages.dev/hours_wallet"/>
+    <summary>now contacts lingo-bridge-271272218381.us-central1.run.app</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/ohl-hours-wallet.pages.dev.xml#2026-12-30-added-https://ohl-hours-wallet.pages.dev/hours_wallet</id>
     <title>Added to Rayo: https://ohl-hours-wallet.pages.dev</title>

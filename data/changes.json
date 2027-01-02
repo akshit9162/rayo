@@ -1,6 +1,1063 @@
 {
- "updated": "2027-01-01T12:18:52.299Z",
+ "updated": "2027-01-02T10:31:42.981Z",
  "events": [
+  {
+   "date": "2027-01-02",
+   "origin": "https://ablepath-vault.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://ablepath-vault.pages.dev/ablepath_vault",
+   "detail": "now contacts agent-gate-five.vercel.app, oxitrust.vercel.app, symbiomesh-freight.vercel.app, symbiomesh-plant.vercel.app, symbiomesh-valorizer.vercel.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://agent-gate-five.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://agent-gate-five.vercel.app/agentgate_auditor",
+   "detail": "now contacts ablepath-commons.pages.dev, ablepath-vault.pages.dev, oxitrust.vercel.app, symbiomesh-freight.vercel.app, symbiomesh-plant.vercel.app, symbiomesh-valorizer.vercel.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://agentic-paper-verifier.pages.dev",
+   "kind": "check-fixed",
+   "network": "https://agentic-paper-verifier.pages.dev/paper_verifier",
+   "detail": "safety passes again"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://agenticsystemcore.com",
+   "kind": "permission-widened",
+   "network": "https://agenticsystemcore.com/desk/brief_desk",
+   "detail": "now contacts agent-atlas-phi.vercel.app, akshit9162.github.io, brandosabatini.github.io, citeguard-desk.netlify.app, connectknot.com, deadline-desk-agent.pages.dev, degreepath-commons.pages.dev, flightrights-desk.bedir-ai.workers.dev, kaushik-srinivasan.github.io, lex.banksyai.com, lingo-bridge-271272218381.us-central1.run.app, montbaga.github.io, news.packetwraith.site, replication-desk.pages.dev, retrofit.thecreativetoken.com, trial-readout.pages.dev, wayfareroasis.org, yyewan.github.io, zheniaterehanew-ui.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://agenttrust-desk.vercel.app",
+   "kind": "check-fixed",
+   "network": "https://agenttrust-desk.vercel.app/agenttrust_desk",
+   "detail": "safety passes again"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://airlock-agentic-web.vercel.app",
+   "kind": "added",
+   "network": "https://airlock-agentic-web.vercel.app/second_stream",
+   "detail": "second_stream, ranked 785 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://aphrogenes.com",
+   "kind": "permission-widened",
+   "network": "https://aphrogenes.com/holovessel/holovessel",
+   "detail": "new action that changes things: leave_observation"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://ashurahen123.github.io",
+   "kind": "permission-widened",
+   "network": "https://ashurahen123.github.io/allergylens-desk/allergylens_desk",
+   "detail": "now contacts agent-atlas-phi.vercel.app, everyone-eats-table.netlify.app, lingo-bridge-271272218381.us-central1.run.app, recalldesk-webin.pages.dev"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://ask-the-house.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://ask-the-house.vercel.app/confessing_house",
+   "detail": "now contacts mendby.pages.dev"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://billshield-desk-shenglin.pages.dev",
+   "kind": "added",
+   "network": "https://billshield-desk-shenglin.pages.dev/billshield_desk",
+   "detail": "billshield_desk, ranked 594 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://bramblewick-desk.vercel.app",
+   "kind": "added",
+   "network": "https://bramblewick-desk.vercel.app/bramblewick_desk",
+   "detail": "bramblewick_desk, ranked 240 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://city.ijustus.com",
+   "kind": "added",
+   "network": "https://city.ijustus.com/city_desk",
+   "detail": "city_desk, ranked 758 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://credence.davidpacheco.me",
+   "kind": "dropped",
+   "network": "https://credence.davidpacheco.me/credence",
+   "detail": "no longer linked from any crawled site or seed"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://credence.davidpacheco.me",
+   "kind": "dropped",
+   "network": "https://credence.davidpacheco.me/louver",
+   "detail": "no longer linked from any crawled site or seed"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt210.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt210.like-you.workers.dev/desk",
+   "detail": "desk, ranked 583 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt213.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt213.like-you.workers.dev/desk",
+   "detail": "desk, ranked 928 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt219.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt219.like-you.workers.dev/desk",
+   "detail": "desk, ranked 929 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt224.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt224.like-you.workers.dev/desk",
+   "detail": "desk, ranked 930 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt225.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt225.like-you.workers.dev/desk",
+   "detail": "desk, ranked 931 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt226.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt226.like-you.workers.dev/desk",
+   "detail": "desk, ranked 932 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt229.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt229.like-you.workers.dev/desk",
+   "detail": "desk, ranked 933 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt230.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt230.like-you.workers.dev/desk",
+   "detail": "desk, ranked 934 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt237.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt237.like-you.workers.dev/desk",
+   "detail": "desk, ranked 935 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt245.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt245.like-you.workers.dev/desk",
+   "detail": "desk, ranked 936 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt30a.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt30a.like-you.workers.dev/desk",
+   "detail": "desk, ranked 937 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt322.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt322.like-you.workers.dev/desk",
+   "detail": "desk, ranked 938 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt324.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt324.like-you.workers.dev/desk",
+   "detail": "desk, ranked 939 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt325.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt325.like-you.workers.dev/desk",
+   "detail": "desk, ranked 940 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt327.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt327.like-you.workers.dev/desk",
+   "detail": "desk, ranked 941 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt332.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt332.like-you.workers.dev/desk",
+   "detail": "desk, ranked 942 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt333.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt333.like-you.workers.dev/desk",
+   "detail": "desk, ranked 943 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt337.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt337.like-you.workers.dev/desk",
+   "detail": "desk, ranked 944 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt339.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt339.like-you.workers.dev/desk",
+   "detail": "desk, ranked 945 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt347.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt347.like-you.workers.dev/desk",
+   "detail": "desk, ranked 946 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt348.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt348.like-you.workers.dev/desk",
+   "detail": "desk, ranked 947 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt350.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt350.like-you.workers.dev/desk",
+   "detail": "desk, ranked 948 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt351.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt351.like-you.workers.dev/desk",
+   "detail": "desk, ranked 949 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt401.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt401.like-you.workers.dev/desk",
+   "detail": "desk, ranked 950 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt403.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt403.like-you.workers.dev/desk",
+   "detail": "desk, ranked 951 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt404.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt404.like-you.workers.dev/desk",
+   "detail": "desk, ranked 952 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt420.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt420.like-you.workers.dev/desk",
+   "detail": "desk, ranked 953 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt427.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt427.like-you.workers.dev/desk",
+   "detail": "desk, ranked 954 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt440.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt440.like-you.workers.dev/desk",
+   "detail": "desk, ranked 955 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt441.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt441.like-you.workers.dev/desk",
+   "detail": "desk, ranked 956 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt447.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt447.like-you.workers.dev/desk",
+   "detail": "desk, ranked 957 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt448.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt448.like-you.workers.dev/desk",
+   "detail": "desk, ranked 958 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt449.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt449.like-you.workers.dev/desk",
+   "detail": "desk, ranked 959 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt450.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt450.like-you.workers.dev/desk",
+   "detail": "desk, ranked 960 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nt457.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nt457.like-you.workers.dev/desk",
+   "detail": "desk, ranked 961 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nte02.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nte02.like-you.workers.dev/desk",
+   "detail": "desk, ranked 962 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-ntp13.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-ntp13.like-you.workers.dev/desk",
+   "detail": "desk, ranked 963 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc05.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc05.like-you.workers.dev/desk",
+   "detail": "desk, ranked 964 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc07.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc07.like-you.workers.dev/desk",
+   "detail": "desk, ranked 965 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc0r.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc0r.like-you.workers.dev/desk",
+   "detail": "desk, ranked 966 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc12.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc12.like-you.workers.dev/desk",
+   "detail": "desk, ranked 967 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc14.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc14.like-you.workers.dev/desk",
+   "detail": "desk, ranked 968 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc16.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc16.like-you.workers.dev/desk",
+   "detail": "desk, ranked 969 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc20.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc20.like-you.workers.dev/desk",
+   "detail": "desk, ranked 970 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc23.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc23.like-you.workers.dev/desk",
+   "detail": "desk, ranked 971 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc28.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc28.like-you.workers.dev/desk",
+   "detail": "desk, ranked 972 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvc40.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvc40.like-you.workers.dev/desk",
+   "detail": "desk, ranked 973 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-nvg01.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-nvg01.like-you.workers.dev/desk",
+   "detail": "desk, ranked 974 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-r0a.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-r0a.like-you.workers.dev/desk",
+   "detail": "desk, ranked 975 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-r0b.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-r0b.like-you.workers.dev/desk",
+   "detail": "desk, ranked 976 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rae.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rae.like-you.workers.dev/desk",
+   "detail": "desk, ranked 977 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rbl.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rbl.like-you.workers.dev/desk",
+   "detail": "desk, ranked 978 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rbn.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rbn.like-you.workers.dev/desk",
+   "detail": "desk, ranked 979 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rbt.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rbt.like-you.workers.dev/desk",
+   "detail": "desk, ranked 980 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rcb.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rcb.like-you.workers.dev/desk",
+   "detail": "desk, ranked 981 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rcd.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rcd.like-you.workers.dev/desk",
+   "detail": "desk, ranked 982 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rcf.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rcf.like-you.workers.dev/desk",
+   "detail": "desk, ranked 983 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rem.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rem.like-you.workers.dev/desk",
+   "detail": "desk, ranked 984 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rff.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rff.like-you.workers.dev/desk",
+   "detail": "desk, ranked 985 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rfr.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rfr.like-you.workers.dev/desk",
+   "detail": "desk, ranked 986 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rfs.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rfs.like-you.workers.dev/desk",
+   "detail": "desk, ranked 987 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rhq.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rhq.like-you.workers.dev/desk",
+   "detail": "desk, ranked 988 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rjl.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rjl.like-you.workers.dev/desk",
+   "detail": "desk, ranked 989 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rjn.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rjn.like-you.workers.dev/desk",
+   "detail": "desk, ranked 990 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rjr.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rjr.like-you.workers.dev/desk",
+   "detail": "desk, ranked 991 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rk5.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rk5.like-you.workers.dev/desk",
+   "detail": "desk, ranked 992 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rm3.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rm3.like-you.workers.dev/desk",
+   "detail": "desk, ranked 993 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rmc.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rmc.like-you.workers.dev/desk",
+   "detail": "desk, ranked 994 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rmp.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rmp.like-you.workers.dev/desk",
+   "detail": "desk, ranked 995 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rnn.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rnn.like-you.workers.dev/desk",
+   "detail": "desk, ranked 996 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rnq.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rnq.like-you.workers.dev/desk",
+   "detail": "desk, ranked 997 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rns.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rns.like-you.workers.dev/desk",
+   "detail": "desk, ranked 998 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rp5.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rp5.like-you.workers.dev/desk",
+   "detail": "desk, ranked 999 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rr7.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rr7.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1000 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rr8.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rr8.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1001 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rrf.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rrf.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1002 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rtd.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rtd.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1003 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rtf.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rtf.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1004 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rtg.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rtg.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1005 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rtr.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rtr.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1006 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rtx.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rtx.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1007 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rvw.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rvw.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1008 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rvy.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rvy.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1009 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rwa.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rwa.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1010 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rwd.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rwd.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1011 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rwe.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rwe.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1012 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rwj.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rwj.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1013 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rww.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rww.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1014 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rwy.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rwy.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1015 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rx1.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rx1.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1016 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rxf.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rxf.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1017 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rxl.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rxl.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1018 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rxn.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rxn.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1019 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rxp.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rxp.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1020 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk-rxr.like-you.workers.dev",
+   "kind": "added",
+   "network": "https://desk-rxr.like-you.workers.dev/desk",
+   "detail": "desk, ranked 1021 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://desk.alexproof.de",
+   "kind": "added",
+   "network": "https://desk.alexproof.de/alex_trust_desk",
+   "detail": "alex_trust_desk, ranked 734 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://feebench-oracle-shenglin.pages.dev",
+   "kind": "added",
+   "network": "https://feebench-oracle-shenglin.pages.dev/feebench_oracle",
+   "detail": "feebench_oracle, ranked 575 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://fernhollow-desk.vercel.app",
+   "kind": "added",
+   "network": "https://fernhollow-desk.vercel.app/fernhollow_desk",
+   "detail": "fernhollow_desk, ranked 846 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://gcttalks.org",
+   "kind": "added",
+   "network": "https://gcttalks.org/gct_talks",
+   "detail": "gct_talks, ranked 759 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://glossary.alexproof.de",
+   "kind": "added",
+   "network": "https://glossary.alexproof.de/agentic_trust_glossary",
+   "detail": "agentic_trust_glossary, ranked 505 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://hxrhsq.github.io",
+   "kind": "added",
+   "network": "https://hxrhsq.github.io/fairjd-hub/fairjd_hub",
+   "detail": "fairjd_hub, ranked 509 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://hxrhsq.github.io",
+   "kind": "added",
+   "network": "https://hxrhsq.github.io/ResumeLens/resumelens_desk",
+   "detail": "resumelens_desk, ranked 515 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://ifrahnaeem.github.io",
+   "kind": "added",
+   "network": "https://ifrahnaeem.github.io/empowerher/empowerher_desk",
+   "detail": "empowerher_desk, ranked 516 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://jiangonemm.github.io",
+   "kind": "added",
+   "network": "https://jiangonemm.github.io/agent-shaolin/shaolin",
+   "detail": "shaolin, ranked 517 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://kadhim-alawi.github.io",
+   "kind": "permission-widened",
+   "network": "https://kadhim-alawi.github.io/lineage/lineage",
+   "detail": "new cannot-undo action: compare_models"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://keepsake-table.onrender.com",
+   "kind": "added",
+   "network": "https://keepsake-table.onrender.com/keepsake_table",
+   "detail": "keepsake_table, ranked 519 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://keyrook-labs.github.io",
+   "kind": "permission-widened",
+   "network": "https://keyrook-labs.github.io/beacongrid/beacongrid",
+   "detail": "now contacts harborquote-peer.pages.dev, kaushik-srinivasan.github.io, montbaga.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://keyrook-labs.github.io",
+   "kind": "permission-widened",
+   "network": "https://keyrook-labs.github.io/portdesk/portdesk",
+   "detail": "now contacts mnbvcxzz1375.github.io, tariffbeacon-rules-peer.pinnaclefi-app.workers.dev"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://leaveword.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://leaveword.pages.dev/leave_word",
+   "detail": "now contacts next-of-kin-india.netlify.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://leesm9840.github.io",
+   "kind": "permission-widened",
+   "network": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
+   "detail": "now contacts flightrights-desk.bedir-ai.workers.dev"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://lost-end-found.github.io",
+   "kind": "permission-widened",
+   "network": "https://lost-end-found.github.io/hiring-radar-europe/hiring_radar",
+   "detail": "now contacts foxapis.com"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://maudie0308.github.io",
+   "kind": "added",
+   "network": "https://maudie0308.github.io/mcp-econ-desk/mcp_econ_desk",
+   "detail": "mcp_econ_desk, ranked 520 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://nadia-psi.vercel.app",
+   "kind": "added",
+   "network": "https://nadia-psi.vercel.app/nadia",
+   "detail": "nadia, ranked 818 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://nestward-ontario.vercel.app",
+   "kind": "added",
+   "network": "https://nestward-ontario.vercel.app/nestward",
+   "detail": "nestward, ranked 522 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://nijama.tnjobs.site",
+   "kind": "permission-widened",
+   "network": "https://nijama.tnjobs.site/nijama",
+   "detail": "now contacts check-before-you-pay.vercel.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://ohl-hours-wallet.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://ohl-hours-wallet.pages.dev/hours_wallet",
+   "detail": "now contacts lingo-bridge-271272218381.us-central1.run.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://only-these-seconds.web.app",
+   "kind": "permission-widened",
+   "network": "https://only-these-seconds.web.app/narrator_vault",
+   "detail": "now contacts creator-studio-pi-three.vercel.app, montbaga.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://open-docent.open-docent.workers.dev",
+   "kind": "permission-widened",
+   "network": "https://open-docent.open-docent.workers.dev/open_docent",
+   "detail": "now contacts lingo-bridge-271272218381.us-central1.run.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://oxitrust.vercel.app",
+   "kind": "added",
+   "network": "https://oxitrust.vercel.app/oxitrust_gateway",
+   "detail": "oxitrust_gateway, ranked 630 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://policyguard-buyer.vercel.app",
+   "kind": "added",
+   "network": "https://policyguard-buyer.vercel.app/policyguard_buyer",
+   "detail": "policyguard_buyer, ranked 735 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://policyguard-freight.vercel.app",
+   "kind": "added",
+   "network": "https://policyguard-freight.vercel.app/riftline_freight",
+   "detail": "riftline_freight, ranked 727 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://policyguard-supplier.vercel.app",
+   "kind": "added",
+   "network": "https://policyguard-supplier.vercel.app/meridian_supply",
+   "detail": "meridian_supply, ranked 728 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://r8momomo008890.github.io",
+   "kind": "added",
+   "network": "https://r8momomo008890.github.io/openagent-web-hub/openagent-hub",
+   "detail": "openagent-hub, ranked 819 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://recalldesk-webin.pages.dev",
+   "kind": "permission-widened",
+   "network": "https://recalldesk-webin.pages.dev/recall_desk",
+   "detail": "now contacts lingo-bridge-271272218381.us-central1.run.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://satledger.org",
+   "kind": "added",
+   "network": "https://satledger.org/buy/satledger",
+   "detail": "satledger, ranked 524 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://shopatlas.usesitemirror.com",
+   "kind": "permission-widened",
+   "network": "https://shopatlas.usesitemirror.com/shopatlas_advisor",
+   "detail": "now contacts duty-rules-oracle-desk.vercel.app, montbaga.github.io, tariffbridge-desk.vercel.app"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://spare-shift.web.app",
+   "kind": "added",
+   "network": "https://spare-shift.web.app/spare_shift",
+   "detail": "spare_shift, ranked 525 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://stackguard.usesitemirror.com",
+   "kind": "permission-widened",
+   "network": "https://stackguard.usesitemirror.com/stackguard_auditor",
+   "detail": "now contacts d3c7h3snp0n4hj.cloudfront.net, liren1011.github.io, montbaga.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://still-open-als.pages.dev",
+   "kind": "check-fixed",
+   "network": "https://still-open-als.pages.dev/still_open",
+   "detail": "safety passes again"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://suksma-alpha.vercel.app",
+   "kind": "added",
+   "network": "https://suksma-alpha.vercel.app/quantum_chem",
+   "detail": "quantum_chem, ranked 526 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://symbiomesh-freight.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight",
+   "detail": "now contacts agent-gate-five.vercel.app, ccfuture-lhy.github.io, duty-rules-oracle-desk.vercel.app, ghea12.github.io, kaushik-srinivasan.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://symbiomesh-plant.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger",
+   "detail": "now contacts ablepath-commons.pages.dev, ablepath-vault.pages.dev, agent-gate-five.vercel.app, ccfuture-lhy.github.io, duty-rules-oracle-desk.vercel.app, ghea12.github.io, kaushik-srinivasan.github.io, keyrook-labs.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://symbiomesh-valorizer.vercel.app",
+   "kind": "permission-widened",
+   "network": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub",
+   "detail": "now contacts ablepath-commons.pages.dev, agent-gate-five.vercel.app, duty-rules-oracle-desk.vercel.app, ghea12.github.io, keyrook-labs.github.io"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://vouch-checker.vercel.app",
+   "kind": "added",
+   "network": "https://vouch-checker.vercel.app/simple_checker",
+   "detail": "simple_checker, ranked 1094 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://vouch-web-eta.vercel.app",
+   "kind": "added",
+   "network": "https://vouch-web-eta.vercel.app/vouch_assistant",
+   "detail": "vouch_assistant, ranked 528 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://wayfareroasis.org",
+   "kind": "added",
+   "network": "https://wayfareroasis.org/pathfinder_briefdesk",
+   "detail": "pathfinder_briefdesk, ranked 697 of 1103"
+  },
+  {
+   "date": "2027-01-02",
+   "origin": "https://wayfareroasis.org",
+   "kind": "permission-widened",
+   "network": "https://wayfareroasis.org/wayfarer_oasis",
+   "detail": "now contacts agenticsystemcore.com"
+  },
   {
    "date": "2027-01-01",
    "origin": "https://2738777-ai.github.io",

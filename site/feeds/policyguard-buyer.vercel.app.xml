@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://akshit9162.github.io/rayo/feeds/policyguard-buyer.vercel.app.xml</id>
+  <title>Rayo: changes for https://policyguard-buyer.vercel.app</title>
+  <updated>2027-01-02T00:00:00Z</updated>
+  <link rel="self" href="https://akshit9162.github.io/rayo/feeds/policyguard-buyer.vercel.app.xml"/>
+  <link href="https://policyguard-buyer.vercel.app"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/policyguard-buyer.vercel.app.xml#2027-01-02-added-https://policyguard-buyer.vercel.app/policyguard_buyer</id>
+    <title>Added to Rayo: https://policyguard-buyer.vercel.app</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://policyguard-buyer.vercel.app/policyguard_buyer"/>
+    <summary>policyguard_buyer, ranked 735 of 1103</summary>
+  </entry>
+</feed>

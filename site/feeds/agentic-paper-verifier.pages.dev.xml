@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://akshit9162.github.io/rayo/feeds/agentic-paper-verifier.pages.dev.xml</id>
   <title>Rayo: changes for https://agentic-paper-verifier.pages.dev</title>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" href="https://akshit9162.github.io/rayo/feeds/agentic-paper-verifier.pages.dev.xml"/>
   <link href="https://agentic-paper-verifier.pages.dev"/>
+  <entry>
+    <id>https://akshit9162.github.io/rayo/feeds/agentic-paper-verifier.pages.dev.xml#2027-01-02-check-fixed-https://agentic-paper-verifier.pages.dev/paper_verifier</id>
+    <title>Check fixed: https://agentic-paper-verifier.pages.dev</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://agentic-paper-verifier.pages.dev/paper_verifier"/>
+    <summary>safety passes again</summary>
+  </entry>
   <entry>
     <id>https://akshit9162.github.io/rayo/feeds/agentic-paper-verifier.pages.dev.xml#2027-01-01-added-https://agentic-paper-verifier.pages.dev/paper_verifier</id>
     <title>Added to Rayo: https://agentic-paper-verifier.pages.dev</title>
